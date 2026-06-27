@@ -1,0 +1,29 @@
+Session_ID,User_ID,Sentence_ID,Target_Text,Speech_Text,Speech_Accuracy,Speech_WER,Voice_Duration_ms,Reading_Delay_ms,Audio_Peak,Audio_Average,Handwriting_Text,Handwriting_Accuracy,Handwriting_WER,Writing_Duration_ms,Touch_Count,Stroke_Count,Timestamp
+1,USER001,1,The cat sat on the mat.,chat sat on the mat,0,1,0,0,0,0,,0,0,0,0,0,25-06-2026 12:48
+1,USER001,2,The cat sat on the mat.,,0,1,2001,50,2610,1612,he &t_ on} tbe mt Sat,0,1,25250,1365,21,25-06-2026 13:04
+1,USER001,4,Birds fly high in the sky.,birds fly in the sky,33.33,0.667,14076,326,3003,1930,Birb Fly High in the sky,33.33,0.667,41305,2436,26,25-06-2026 13:08
+1,USER001,6,I like reading books.,i like reading books,100,0,8418,395,2999,2123,Like Jeading booksi,100,0,25385,2006,21,25-06-2026 13:09
+1,USER001,1,,,0,0,4294753537,188,2993,1728,Brrds Fly High 'n the sky,0,0,32185,2231,26,25-06-2026 13:36
+1,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,6486,326,2991,2063,he Suft on Ihe mt: Gat,0,1,25125,1474,18,25-06-2026 13:39
+1,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3450,1982,3005,1748,Rttsatmx _ pe-eaxd,0,1,18730,1146,16,25-06-2026 14:59
+1,USER001,2,Birds fly high in the sky.,fly high in the sky,0,1,4002,1361,3006,1974,kxkz',0,1,20155,986,18,25-06-2026 15:00
+1,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3312,2051,3010,1769,@e ct sct m the mat,33.33,0.667,24905,1625,19,25-06-2026 15:25
+1,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,11592,188,3011,1835,he Sat 0n Mat cc (ne,0,1,21855,1769,17,25-06-2026 21:52
+1,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,11109,1430,3009,1753,Birls Fly ligh m the sty,33.33,0.667,27210,2055,27,25-06-2026 21:53
+1,USER001,3,I like reading books.,,0,0,4294870457,1223,3010,1662,Live 7eading OOlcs,0,1,22890,1685,19,25-06-2026 21:54
+1,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,1,13524,395,3010,1863,hhe sum siiSes in te eost,16.67,0.833,27725,2027,23,25-06-2026 21:55
+1,USER001,5,Dogs are loyal animals.,dogs are loyal animals,100,0,10350,50,3005,1806,a2 Joyat Anrmals Dogs,0,1,18660,1712,20,25-06-2026 21:55
+1,USER001,6,We drink clean water.,we drink clean water,100,0,5934,464,3007,1788,we dsmk clean Wuate-,50,0.5,17660,1697,17,25-06-2026 21:56
+1,USER001,7,The boy plays football.,the boys play football,50,0.5,5313,464,3009,1973,le clay Bofbalt by,0,1,16485,1460,17,25-06-2026 21:56
+1,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,8556,1292,3007,1874,She Ekes k &rao Flosors,20,0.8,17740,1767,20,25-06-2026 21:57
+1,USER001,9,My school has a playground.,my school has a playground,100,0,5313,1430,3009,1886,My Sdcal hon & Playgranx .,20,0.8,20685,1981,23,25-06-2026 21:57
+1,USER001,10,Apples are good for health.,apples are good for health,100,0,12558,1292,3011,1898,axe Fon headtb AGxes Id,0,1,20220,1861,22,25-06-2026 21:58
+1,USER001,11,The train arrived on time.,,0,0,4294577499,119,3008,1956,hetran arvied &n time -,0,1,19505,1643,23,25-06-2026 21:59
+1,USER001,12,Children enjoy cartoons.,,0,0,4294535500,1982,3011,1973,Chilbsen erjy Coxtaon],0,1,18330,1340,22,25-06-2026 21:59
+1,USER001,13,The moon shines at night.,the moon shines at the night,80,0.4,4761,1844,3011,1982,lhe moo szines at {6e w8xt,20,1,17375,1648,24,25-06-2026 22:00
+1,USER001,14,Fish swim in the river.,fish swim in the river fish swim in the river,100,1,8004,671,3024,1969,Fish Smm in me 5(18,40,0.6,17000,1390,20,25-06-2026 22:01
+1,USER001,15,Open the window slowly.,open the window slowly,100,0,6210,671,3031,2090,Opem #be wmdws sloslyy,0,1,18720,1404,18,25-06-2026 22:01
+1,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,0,3.75,6072,671,3039,2005,The teachez Sled Happily,50,0.5,18615,1680,27,25-06-2026 22:02
+1,USER001,17,Books help us learn.,,0,0,4294351854,119,3030,1828,Bools hel? us leam,25,0.75,13505,1259,15,25-06-2026 22:02
+1,USER001,1,The cat sat on the mat.,the cat sat on the mat,100.0,0.0,12351,119,2991,1972,Fe Cat Sat m the mot,50.0,0.5,32235,2403,20,2026-06-26 22:31:59
+1,USER001,2,Birds fly high in the sky.,,0,0,4294852560,1085,2993,2098,Birds fly High In Sky the,66.67,0.333,30150,2389,25,2026-06-26 22:33:44

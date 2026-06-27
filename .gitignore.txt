@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# Build
+build/
+dist/
+
+# Arduino
+*.elf
+*.bin
+*.hex
+
+# Model Files
+*.pkl
+*.joblib
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Audio Recordings
+recordings/*.wav
+
+# Generated Images
+handwriting/*.png
+
+# CSV generated during testing
+features/*.csv
+
+# Python cache
+.pytest_cache/

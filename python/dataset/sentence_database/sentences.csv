@@ -1,0 +1,121 @@
+ID,Category,Difficulty,Sentence,Word_Count,Character_Count,Average_Word_Length,Difficulty_Score,Assessment_Type,Dyslexia_Feature
+S001,Easy,Easy,The cat sat on the mat.,6,23,3.17,2,Reading,Basic Reading
+S002,Easy,Easy,I like to play outside.,5,23,4,2,Reading,Basic Reading
+S003,Easy,Easy,The sun shines every day.,5,26,4.4,2,Reading,Basic Reading
+S004,Easy,Easy,My dog runs very fast.,5,22,3.8,2,Reading,Basic Reading
+S005,Easy,Easy,We eat fresh fruit daily.,5,24,4.2,2,Reading,Basic Reading
+S006,Easy,Easy,The bird sings every morning.,5,29,5,2,Reading,Basic Reading
+S007,Easy,Easy,She drinks warm milk daily.,5,28,4.6,2,Reading,Basic Reading
+S008,Easy,Easy,They walk to school together.,5,30,5.2,2,Reading,Basic Reading
+S009,Easy,Easy,The baby smiles at everyone.,5,28,4.8,2,Reading,Basic Reading
+S010,Easy,Easy,We love reading good books.,5,27,4.4,2,Reading,Basic Reading
+S011,Easy,Easy,The fish swims in clean water.,6,30,4,2,Reading,Basic Reading
+S012,Easy,Easy,My mother cooks tasty food.,5,27,4.6,2,Reading,Basic Reading
+S013,Easy,Easy,The stars shine at night.,5,25,4.2,2,Reading,Basic Reading
+S014,Easy,Easy,We play games after school.,5,27,4.6,2,Reading,Basic Reading
+S015,Easy,Easy,The rabbit jumps very high.,5,28,4.8,2,Reading,Basic Reading
+S016,Easy,Easy,Our teacher tells nice stories.,5,31,5.2,2,Reading,Basic Reading
+S017,Easy,Easy,The flowers bloom in spring.,5,29,5,2,Reading,Basic Reading
+S018,Easy,Easy,Children enjoy drawing pictures.,4,33,7.5,2,Reading,Basic Reading
+S019,Easy,Easy,The monkey climbs tall trees.,5,29,5,2,Reading,Basic Reading
+S020,Easy,Easy,We wash our hands before meals.,6,32,4.17,2,Reading,Basic Reading
+S021,Medium,Medium,The little boy enjoys reading colorful story books.,8,50,5.38,3,Reading,Reading Fluency
+S022,Medium,Medium,My grandmother prepares delicious meals every Sunday morning.,8,57,6.13,3,Reading,Working Memory
+S023,Medium,Medium,The children happily played together in the beautiful garden.,9,57,5.44,3,Reading,Reading Fluency
+S024,Medium,Medium,The bright moon illuminated the quiet village throughout the night.,10,61,5.2,3,Reading,Visual Processing
+S025,Medium,Medium,Every student completed the science experiment with great enthusiasm.,9,63,6.11,3,Reading,Attention
+S026,Medium,Medium,The young artist painted colorful flowers beside the peaceful river.,10,62,5.3,3,Reading,Visual Processing
+S027,Medium,Medium,My father carefully repaired the broken bicycle before dinner yesterday.,10,64,5.4,3,Reading,Working Memory
+S028,Medium,Medium,The friendly doctor explained every instruction with remarkable patience.,9,64,6,3,Reading,Reading Fluency
+S029,Medium,Medium,The cheerful birds welcomed the sunrise with beautiful songs every morning.,10,69,5.8,3,Reading,Attention
+S030,Medium,Medium,The school library contains many interesting books for curious students.,10,66,5.7,3,Reading,Reading Fluency
+S031,Medium,Medium,The clever fox escaped quickly through the dense green forest.,10,60,5.1,3,Reading,Attention
+S032,Medium,Medium,Every morning my sister practices piano before leaving for school.,10,63,5.4,3,Reading,Working Memory
+S033,Medium,Medium,The experienced farmer harvested fresh vegetables after heavy rainfall.,9,63,6,3,Reading,Reading Fluency
+S034,Medium,Medium,Our science teacher encouraged everyone to ask thoughtful questions today.,10,67,5.8,3,Reading,Attention
+S035,Medium,Medium,The little puppy followed its owner across the crowded playground happily.,10,68,5.7,3,Reading,Visual Processing
+S036,Medium,Medium,The hardworking students completed every assignment before the final examination.,10,73,6.3,3,Reading,Working Memory
+S037,Medium,Medium,The beautiful rainbow appeared immediately after the afternoon rain stopped.,10,70,5.9,3,Reading,Reading Fluency
+S038,Medium,Medium,The brave firefighter rescued every family from the burning building safely.,10,69,5.8,3,Reading,Attention
+S039,Medium,Medium,Our football team celebrated the exciting victory with joyful smiles together.,10,71,6,3,Reading,Working Memory
+S040,Medium,Medium,The young scientist carefully observed every result during the laboratory experiment.,10,76,6.5,3,Reading,Reading Fluency
+S041,Hard,Hard,The intelligent engineer carefully designed an efficient machine for sustainable energy production.,11,87,6.91,5,Reading,Working Memory
+S042,Hard,Hard,Every successful entrepreneur continuously improves innovative ideas through persistent learning and dedication.,12,94,6.75,5,Reading,Attention
+S043,Hard,Hard,The experienced surgeon performed the complicated operation with remarkable precision and confidence.,12,89,6.42,5,Reading,Reading Fluency
+S044,Hard,Hard,Modern technology enables scientists to analyze enormous amounts of environmental information efficiently.,12,92,6.58,5,Reading,Information Processing
+S045,Hard,Hard,The university professor encouraged students to develop critical thinking through practical research activities.,13,98,6.31,5,Reading,Cognitive Processing
+S046,Hard,Hard,The international conference attracted distinguished researchers from different countries to exchange valuable knowledge.,14,108,6.5,5,Reading,Working Memory
+S047,Hard,Hard,Environmental conservation requires responsible communities to protect forests rivers wildlife and natural resources.,14,106,6.21,5,Reading,Attention
+S048,Hard,Hard,The determined athlete maintained exceptional discipline despite challenging training schedules and difficult competitions.,13,104,6.77,5,Reading,Reading Fluency
+S049,Hard,Hard,Advanced medical research significantly improves patient treatment through accurate diagnosis and innovative therapies.,13,103,6.62,5,Reading,Cognitive Processing
+S050,Hard,Hard,Artificial intelligence assists healthcare professionals by providing faster analysis with reliable decision support.,13,101,6.46,5,Reading,Information Processing
+S051,Hard,Hard,The dedicated teacher inspired every student to achieve academic excellence through consistent practice and determination.,15,108,6.13,5,Reading,Cognitive Processing
+S052,Hard,Hard,Climate change demands immediate global cooperation to preserve biodiversity and protect future generations responsibly.,14,108,6.79,5,Reading,Information Processing
+S053,Hard,Hard,The skilled architect carefully planned modern buildings using sustainable materials and innovative engineering techniques.,14,112,6.93,5,Reading,Working Memory
+S054,Hard,Hard,Researchers continuously investigate neurological disorders to improve early diagnosis and effective rehabilitation methods.,13,109,7.46,5,Reading,Cognitive Processing
+S055,Hard,Hard,The enthusiastic volunteers organized community programs supporting education healthcare environmental awareness and social development.,14,118,7,5,Reading,Attention
+S056,Hard,Hard,Successful communication requires active listening clear expression emotional intelligence and respectful collaboration among individuals.,14,117,7.14,5,Reading,Reading Fluency
+S057,Hard,Hard,The experienced software developer optimized complex algorithms to improve application performance and reliability significantly.,14,111,6.79,5,Reading,Information Processing
+S058,Hard,Hard,Medical professionals carefully monitor patient recovery using advanced diagnostic equipment and evidence based treatment strategies.,15,117,6.4,5,Reading,Cognitive Processing
+S059,Hard,Hard,The ambitious research team successfully developed intelligent systems capable of solving challenging real world problems efficiently.,15,119,6.47,5,Reading,Working Memory
+S060,Hard,Hard,Engineers collaborated with environmental scientists to design innovative renewable energy solutions for sustainable development.,14,114,7.07,5,Reading,Information Processing
+S061,Phonetic,Hard,She sells fresh seashells beside the quiet seashore every sunny morning.,10,67,5.8,5,Speech,Phonological Awareness
+S062,Phonetic,Hard,Peter proudly picked perfectly polished purple pebbles near the peaceful pond.,10,72,6.2,5,Speech,Consonant Repetition
+S063,Phonetic,Hard,The cheerful child chose chocolate chips instead of crunchy cheese crackers.,11,73,5.73,5,Speech,CH Sound Recognition
+S064,Phonetic,Hard,Victor visited the vibrant village wearing a warm velvet vest yesterday.,11,69,5.27,5,Speech,V and W Differentiation
+S065,Phonetic,Hard,Three thoughtful thinkers thanked their teacher throughout the thrilling workshop.,10,76,6.6,5,Speech,TH Sound Recognition
+S066,Phonetic,Hard,The funny photographer found five fascinating forests filled with friendly foxes.,11,77,5.91,5,Speech,F and PH Recognition
+S067,Phonetic,Hard,The quick queen quietly questioned every curious student during the quiz competition.,11,80,6.09,5,Speech,Q Sound Recognition
+S068,Phonetic,Hard,Bright blue balloons floated above the black bridge before the breeze arrived.,11,77,5.73,5,Speech,B and BL Recognition
+S069,Phonetic,Hard,Several smiling zebras safely crossed the busy zoo without surprising anyone.,11,74,5.64,5,Speech,S and Z Differentiation
+S070,Phonetic,Hard,William wrote wonderful words while walking with willing wildlife workers.,10,72,6.2,5,Speech,W Sound Recognition
+S071,Phonetic,Hard,The thoughtful physician carefully examined every patient before prescribing proper physical therapy.,12,96,6.92,5,Speech,PH Sound Recognition
+S072,Phonetic,Hard,Charlotte cheerfully chased cheerful children carrying shiny chocolate chips together.,10,79,6.9,5,Speech,CH Sound Recognition
+S073,Phonetic,Hard,The brave knight quietly knocked before entering the old wooden kingdom gate.,11,75,5.91,5,Speech,Silent Letter Recognition
+S074,Phonetic,Hard,George gently gathered giant green grapes growing near the quiet garden.,11,73,5.64,5,Speech,G Soft and Hard Sound
+S075,Phonetic,Hard,The honest heir happily accepted the honorable award despite humble beginnings.,11,77,6.09,5,Speech,Silent H Recognition
+S076,Phonetic,Hard,Several musicians measured rhythm carefully before performing the difficult musical composition.,11,88,7,5,Speech,Complex Word Pronunciation
+S077,Phonetic,Hard,The curious scientist observed unusual chemical reactions during the laboratory experiment.,11,88,7,5,Speech,Complex Scientific Vocabulary
+S078,Phonetic,Hard,Every photographer appreciated phenomenal photographs despite challenging lighting conditions.,10,91,8.2,5,Speech,F and PH Recognition
+S079,Phonetic,Hard,The quick squirrel quietly squeezed through narrow branches searching for fresh acorns.,11,87,6.91,5,Speech,Consonant Cluster Recognition
+S080,Phonetic,Hard,Bright white whales swam gracefully while waves whispered across the peaceful shoreline.,11,82,6.27,5,Speech,WH Sound Recognition
+S081,Visual,Hard,The bad dog barked loudly beside the old wooden bridge.,10,55,4.6,4,Handwriting,b and d Confusion
+S082,Visual,Hard,David carried a blue bag before boarding the busy bus.,10,56,4.7,4,Handwriting,b and d Recognition
+S083,Visual,Hard,The patient packed the paper carefully inside the quiet pocket.,10,62,5.3,4,Handwriting,p and q Recognition
+S084,Visual,Hard,The quick rabbit jumped past the peaceful pond near the park.,11,61,4.82,4,Handwriting,p and q Differentiation
+S085,Visual,Hard,Modern farmers planted many small trees around the green farm.,10,61,5.1,4,Handwriting,m and n Recognition
+S086,Visual,Hard,The little child cleaned the classroom before closing the door.,10,64,5.4,4,Handwriting,cl and d Recognition
+S087,Visual,Hard,The brown bird returned from the forest before sunset yesterday.,10,63,5.3,4,Handwriting,rn and m Recognition
+S088,Visual,Hard,Several friendly animals wandered calmly across the open meadow together.,10,70,6,4,Handwriting,m and n Differentiation
+S089,Visual,Hard,The clever driver delivered fresh bread before breakfast every morning.,10,69,5.9,4,Handwriting,b and d Recognition
+S090,Visual,Hard,The playful puppy quietly pushed the blue ball across the playground.,11,71,5.55,4,Handwriting,p and b Recognition
+S091,Visual,Hard,The brave baker baked brown bread before breakfast every busy morning.,10,69,5.9,4,Handwriting,b and d Recognition
+S092,Visual,Hard,Daniel borrowed a blue notebook before boarding the daily school bus.,10,68,5.8,4,Handwriting,b and d Differentiation
+S093,Visual,Hard,The playful panda picked purple flowers near the peaceful park yesterday.,10,70,6,4,Handwriting,p and q Recognition
+S094,Visual,Hard,The queen quietly placed the paper beside the polished picture frame.,10,68,5.8,4,Handwriting,p and q Differentiation
+S095,Visual,Hard,Many modern machines manufacture numerous metal components every day.,9,67,6.44,4,Handwriting,m and n Recognition
+S096,Visual,Hard,The clever climber closed the classroom cupboard before leaving quietly.,9,70,6.78,4,Handwriting,cl and d Recognition
+S097,Visual,Hard,The burning candle produced warm light throughout the silent evening.,10,68,5.8,4,Handwriting,rn and m Recognition
+S098,Visual,Hard,Friendly neighbors normally maintain neat gardens throughout every season.,9,71,7,4,Handwriting,m and n Differentiation
+S099,Visual,Hard,The bright butterfly landed beside blooming blue flowers every afternoon.,10,72,6.1,4,Handwriting,b and d Recognition
+S100,Visual,Hard,The patient painter prepared perfect portraits using bright paint brushes.,10,72,6.2,4,Handwriting,p and b Recognition
+S101,Dyslexia,Hard,The beautiful butterfly landed quietly beside the colorful flowers yesterday.,10,73,6.3,5,Reading,Difficult Spelling
+S102,Dyslexia,Hard,Every student completed the necessary assignment before the important examination.,10,82,7.2,5,Reading,Difficult Spelling
+S103,Dyslexia,Hard,The psychologist carefully explained human behavior using practical examples today.,10,82,7.2,5,Reading,Complex Vocabulary
+S104,Dyslexia,Hard,Protecting the environment requires responsible decisions from every thoughtful citizen.,10,86,7.5,5,Reading,Complex Vocabulary
+S105,Dyslexia,Hard,Our family enjoyed dinner together at the famous restaurant near the river.,11,73,5.73,5,Reading,Difficult Spelling
+S106,Dyslexia,Hard,The musician practiced rhythm every morning before performing on the large stage.,11,77,6.09,5,Reading,Irregular Spelling
+S107,Dyslexia,Hard,Although the weather changed suddenly everyone completed the journey safely together.,11,84,6.64,5,Reading,Complex Reading
+S108,Dyslexia,Hard,The traveler walked through the ancient village before reaching the peaceful temple.,11,81,6.36,5,Reading,Irregular Pronunciation
+S109,Dyslexia,Hard,The teacher shared valuable knowledge with every curious learner during class.,10,73,6.2,5,Reading,Complex Vocabulary
+S110,Dyslexia,Hard,Everyone answered every difficult question with confidence during the science competition.,10,82,7.1,5,Reading,Silent Letter Recognition
+S111,Dyslexia,Hard,Wednesday always reminds students to organize their weekly assignments carefully.,9,73,7.11,5,Reading,Difficult Weekday Spelling
+S112,Dyslexia,Hard,February often brings pleasant weather and exciting school activities together.,10,71,6.2,5,Reading,Difficult Month Spelling
+S113,Dyslexia,Hard,Comfortable chairs helped every visitor enjoy the educational seminar peacefully.,10,77,6.7,5,Reading,Complex Vocabulary
+S114,Dyslexia,Hard,The successful business expanded rapidly through excellent customer relationships and trust.,11,84,6.64,5,Reading,Difficult Spelling
+S115,Dyslexia,Hard,The government announced important environmental policies supporting sustainable development nationwide.,11,91,7.18,5,Reading,Complex Vocabulary
+S116,Dyslexia,Hard,Everyone waited patiently in the queue before entering the examination hall together.,11,79,6.18,5,Reading,Irregular Spelling
+S117,Dyslexia,Hard,The retired colonel encouraged young cadets through inspiring leadership and discipline.,11,81,6.36,5,Reading,Irregular Pronunciation
+S118,Dyslexia,Hard,Always keep the receipt safely after purchasing valuable electronic equipment online.,10,77,6.8,5,Reading,Silent Letter Recognition
+S119,Dyslexia,Hard,The hotel confirmed accommodation arrangements before every international conference participant arrived.,11,98,7.91,5,Reading,Complex Vocabulary
+S120,Dyslexia,Hard,The young entrepreneur transformed innovative ideas into successful technology solutions through determination.,12,102,7.17,5,Reading,Advanced Vocabulary
