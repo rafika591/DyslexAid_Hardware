@@ -55,7 +55,7 @@ user_id = "USER001"
 print()
 print("Waiting for ESP32...")
 print()
-
+writing_processed = False
 # --------------------------------------------------
 # Main Loop
 # --------------------------------------------------
@@ -105,7 +105,12 @@ while True:
     # Writing Finished
     # --------------------------------------------------
 
-    elif "WRITING_END" in line:
+    elif line.strip() == "WRITING_END":
+        if writing_processed:
+            continue
+
+        writing_processed = True
+
     
         print("Number of strokes:", len(capture.get_strokes()))
 
@@ -124,7 +129,7 @@ while True:
 
         print_handwriting_report(hand_result)
 
-        capture.clear()
+        
 
         print("Rendering handwriting image...")
         
@@ -274,8 +279,10 @@ while True:
         print()
 
         current_sentence_number += 1
+        capture.clear()
 
         session.reset()
+        writing_processed = False
     
     # --------------------------------------------------
     # Other Serial Data

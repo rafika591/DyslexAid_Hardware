@@ -6,7 +6,7 @@ from feature_modules.dataset_utils import (
 def add_composite_features(df):
 
     # ---------------------------------------
-    # Cognitive Load Index
+    # Cognitive Load
     # ---------------------------------------
 
     df["Cognitive_Load_Index"] = (
@@ -24,7 +24,7 @@ def add_composite_features(df):
     ) / 3
 
     # ---------------------------------------
-    # Language Difficulty Index
+    # Language Difficulty
     # ---------------------------------------
 
     df["Language_Difficulty_Index"] = (
@@ -38,7 +38,7 @@ def add_composite_features(df):
     ) / 2
 
     # ---------------------------------------
-    # Motor Difficulty Index
+    # Motor Difficulty
     # ---------------------------------------
 
     df["Motor_Difficulty_Index"] = (
@@ -52,21 +52,17 @@ def add_composite_features(df):
     ) / 2
 
     # ---------------------------------------
-    # Reading Difficulty Index
+    # Reading Difficulty
     # ---------------------------------------
 
     df["Reading_Difficulty_Index"] = (
 
-        100
-
-        -
-
-        df["Reading_Efficiency"]
+        df["Reading_Difficulty"]
 
     )
 
     # ---------------------------------------
-    # Writing Difficulty Index
+    # Writing Difficulty
     # ---------------------------------------
 
     df["Writing_Difficulty_Index"] = (
@@ -76,39 +72,47 @@ def add_composite_features(df):
     )
 
     # ---------------------------------------
-    # Executive Function Index
+    # Executive Function
     # ---------------------------------------
 
     df["Executive_Function_Index"] = (
 
-        df["Processing_Consistency"]
+        (
+
+            df["Processing_Consistency"]
+
+            *100
+
+        )
 
         +
 
-        df["Motor_Control_Score"]
+        (
 
-    ) / 2
+            df["Motor_Control_Score"]
+
+            *100
+
+        )
+
+    ) /2
 
     # ---------------------------------------
-    # Overall Cognitive Score
+    # Overall Cognitive
     # ---------------------------------------
 
     df["Overall_Cognitive_Score"] = (
 
-        df["Multimodal_Accuracy"]
-
-        +
-
-        df["Processing_Consistency"]
+        df["Overall_Accuracy"]
 
         +
 
         df["Executive_Function_Index"]
 
-    ) / 3
+    ) /2
 
     # ---------------------------------------
-    # Dyslexia Severity Index
+    # Dyslexia Severity
     # ---------------------------------------
 
     df["Dyslexia_Severity_Index"] = (
@@ -123,15 +127,15 @@ def add_composite_features(df):
 
         df["Reading_Difficulty_Index"]
 
-    ) / 3
+    ) /3
 
     # ---------------------------------------
-    # Learning Efficiency Score
+    # Learning Efficiency
     # ---------------------------------------
 
     df["Learning_Efficiency_Score"] = (
 
-        df["Overall_Cognitive_Score"]
+        100
 
         -
 
@@ -140,21 +144,17 @@ def add_composite_features(df):
     )
 
     # ---------------------------------------
-    # Composite Performance Score
+    # Composite Performance
     # ---------------------------------------
 
     df["Composite_Performance_Score"] = (
 
-        df["Speech_Efficiency"]
+        df["Overall_Accuracy"]
 
         +
 
-        df["Writing_Efficiency"]
+        df["Learning_Efficiency_Score"]
 
-        +
-
-        df["Motor_Efficiency"]
-
-    ) / 3
+    ) /2
 
     return df

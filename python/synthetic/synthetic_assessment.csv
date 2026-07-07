@@ -1,0 +1,1001 @@
+Session_ID,User_ID,Sentence_ID,Target_Text,Speech_Text,Speech_Accuracy,Speech_WER,Voice_Duration_ms,Reading_Delay_ms,Audio_Peak,Audio_Average,Handwriting_Text,Handwriting_Accuracy,Handwriting_WER,Writing_Duration_ms,Touch_Count,Stroke_Count,Timestamp
+1000,USER001,1,The cat sat on the mat.,sat on the mat,0.334546391,0.997,3426,1164,3200,1803,The cat Sat on the Matt,82.71900075,0.173,28837,1818,18,28-06-2026 21:14
+1001,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,2.450708876,0.975,6416,720,3170,2137,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,25858,3056,47,29-06-2026 12:17
+1002,USER001,3,The sun rises in the east., there sun rises in the east,86.04234445,0.14,5192,2277,3080,2179,hhe Sam Sises M lhe easb,5.089134046,0.949,26309,1911,27,28-06-2026 22:43
+1003,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,8406,1235,2954,1908,She likes to draw flwers,80.54683498,0.195,16772,1764,19,25-06-2026 21:57
+1004,USER001,3,The sun rises in the east., there sun rises in the east,90.16803366,0.098,4244,2350,3194,2088,hhe Sam Sises M lhe easb,1.128605662,0.989,22536,1910,24,28-06-2026 22:43
+1005,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0,1,4277,1217,3322,2253,63 sevj bs *un teekv ~xe 0 8ay,0,1,58513,2039,22,29-06-2026 11:30
+1006,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,11181,1523,3013,1771,Birls Fly ligh m the sty,30.31808973,0.697,31773,2058,26,25-06-2026 21:53
+1007,USER001,4,Birds fly high in the sky.,birds fly in the sky,27.60088295,0.724,16627,341,3017,2034,Birb Fly High in the sky,34.73544844,0.653,45134,2437,26,25-06-2026 13:08
+1008,USER001,8,She likes to draw flowers.,she likes to draw flowers,99.20439856,0.008,10177,1477,3046,2019,She likes to draw flwers,81.0071445,0.19,18382,1766,18,25-06-2026 21:57
+1009,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,6143,1171,3207,2027,I enjoy drawing beafifu} pickovoi,54.40292544,0.456,23389,2150,37,28-06-2026 22:47
+1010,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0.756992351,0.992,5115,1691,3098,2313,Birds te Flyng (n blue the su8,8.110258334,0.919,19446,2136,31,28-06-2026 22:44
+1011,USER001,10,Apples are good for health.,apples are good for health,100,0,11691,1150,2984,1809,axe Fon headtb AGxes Id,0,1,19595,1861,20,25-06-2026 21:58
+1012,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,1.102321604,0.989,5986,648,3379,2155,Fnesh-fvui an Veaekok MS heahrd Keer,5.329574083,0.947,28731,3057,51,29-06-2026 12:17
+1013,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,12033,1484,3025,1593,Birls Fly ligh m the sty,34.39895644,0.656,23764,2058,24,25-06-2026 21:53
+1014,USER001,1,The cat sat on the mat.,the cat sat on the mat,98.73773876,0.013,6637,319,2992,2189,cat sat en mat ,47.44702953,0.526,25048,1476,20,25-06-2026 13:39
+1015,USER001,2,The cat sat on the mat.,,0.988428256,0.99,1891,200,2451,1691,he &t_ on} tbe mt Sat,0,1,25596,1366,20,25-06-2026 13:04
+1016,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,7871,1195,3085,1722,She likes to draw flwers,77.83511003,0.222,18715,1769,18,25-06-2026 21:57
+1017,USER001,11,The train arrived on time.,the train arrived in time,83.11172518,0.169,4511,200,2894,2071,the train arrived en tame,63.29885433,0.367,22253,1642,21,25-06-2026 21:59
+1018,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,71.09886955,0.289,4176,785,3290,2200,Birds &pe #liggh bhe sKa ~e,12.85232261,0.871,27298,2675,35,29-06-2026 11:52
+1019,USER001,1,The cat sat on the mat.,the cat sat on the mat,97.10443654,0.029,12156,200,2996,1860,he Sat 0n Mat cc (ne,0.07993936,0.999,24134,1770,16,25-06-2026 21:52
+1020,USER001,7,The little boy is drinking milk.,little boy is drinking milk,2.042378335,0.98,4860,1080,3115,2179,FFe liute by is dsinkig milk,28.95132331,0.71,19827,2093,34,28-06-2026 22:45
+1021,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,96.78981593,0.032,5850,952,3146,2282,I enjoy doctiog drawing flohfackji,60.03063356,0.4,35595,2599,40,29-06-2026 11:55
+1022,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,60.63036508,0.394,4468,622,3148,2353,Ne shoul bouch o7 teelh twice & dx,18.79567094,0.812,24583,2281,40,29-06-2026 11:53
+1023,USER001,5,Dogs are loyal animals.,dogs are loyal animals,100,0,9701,200,3103,1705,a2 Joyat Anrmals Dogs,2.803544975,0.972,17444,1715,17,25-06-2026 21:55
+1024,USER001,18,He bought a brand new bicycle yesterday.,he got a brand new bicycle yesterday,89.65892764,0.103,4903,1376,3378,2199,#He bochk & band nel bicsle Sest das,14.038621,0.86,37394,3154,34,29-06-2026 12:10
+1025,USER001,2,I like to play outside.,i like to play outside,94.70942446,0.053,4306,2642,3037,1783,I Liketo Play Outside,15.35784396,0.846,31707,1764,24,28-06-2026 21:16
+1026,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0,1,5405,1532,3135,2293,Birds te Flyng (n blue the su8,12.97218667,0.87,18757,2140,32,28-06-2026 22:44
+1027,USER001,12,Children enjoy cartoons.,,0,1,3992775153,2137,3155,1940,Chilbsen erjy Coxtaon],0,1,18492,1338,21,25-06-2026 21:59
+1028,USER001,3,I like reading books.,,0,1,4012833216,1115,2905,1524,I Like 7eading OOlcs,48.8179233,0.512,22615,1682,16,25-06-2026 21:54
+1029,USER001,6,My mother cooks delicious food.,,0,1,4417252200,200,3061,2472,"""b1achlftpk deieiuus fd coks",2.800682193,0.972,42536,3354,41,29-06-2026 11:28
+1030,USER001,17,Books are our best friends.,these are our best friends,71.91149462,0.281,3347,2703,3276,2090,Books & best Fsiiends,22.39787041,0.776,22079,1969,23,29-06-2026 12:09
+1031,USER001,2,I like to play outside.,i like to play outside,95.80872691,0.042,6815,665,3234,1950,Ilke+ Hot ouf side,6.040639362,0.94,17819,1516,36,29-06-2026 11:24
+1032,USER001,3,The sun rises in the east.,the sun rises in the east,99.24217452,0.008,5445,581,3069,2401,The Sun rises i east- #he,39.64760946,0.604,23062,1954,32,29-06-2026 11:25
+1033,USER001,6,We drink clean water.,we drink clean water,100,0,5621,445,3075,1704,we dsmk clean Wuate-,46.22123847,0.538,19229,1696,17,25-06-2026 21:56
+1034,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,62.82241844,0.372,5145,1097,3106,2313,My -islera lgecdf Sngng _ sond?,19.15373591,0.808,24833,3054,39,29-06-2026 12:16
+1035,USER001,15,Open the window slowly.,open the window slowly,98.05094669,0.019,5421,648,3060,2106,Open the window swloy,72.51325912,0.275,18523,1405,21,25-06-2026 22:01
+1036,USER001,2,The cat sat on the mat.,,0.948238954,0.991,2027,200,2653,1442,he &t_ on} tbe mt Sat,0,1,24591,1366,23,25-06-2026 13:04
+1037,USER001,1,The cat sat on the mat.,the cake set on the mat,71.47586376,0.285,9713,517,3035,1948,ett ston ~e mat The,17.18834947,0.828,22007,1625,29,29-06-2026 11:23
+1038,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,51.63935516,0.484,4489,761,3304,2774,@e Imre- 1S dsinbng ~l bouy,5.397633966,0.946,22596,1703,23,29-06-2026 11:29
+1039,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,4352,1220,3236,2188,Iha is {x ulosthil Howevs Jrden,0,1,39625,2574,37,29-06-2026 12:11
+1040,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,99.2885198,0.007,7098,1120,3211,2140,I enjoy doctiog drawing flohfackji,60.55607785,0.394,39123,2600,43,29-06-2026 11:55
+1041,USER001,1,The cat sat on the mat.,the cat sat on the mat,99.34800436,0.007,3704,1023,3213,2029,the cat sat in theugdj mette,60.77327847,0.392,33759,2059,42,29-06-2026 11:49
+1042,USER001,5,Dogs are loyal animals.,dogs are loyal animals,87.42756461,0.126,10825,200,3033,1753,a2 Joyat Anrmals Dogs,1.666514202,0.983,19145,1715,23,25-06-2026 21:55
+1043,USER001,6,We drink clean water.,we drink clean water,95.13080772,0.049,5756,429,2945,1797,we dsmk clean Wuate-,45.93145109,0.541,17353,1696,20,25-06-2026 21:56
+1044,USER001,6,I like reading books.,i like reading books,97.86528622,0.021,8544,368,2995,1988,Like Jeading booksi,100,0,24492,2005,24,25-06-2026 13:09
+1045,USER001,2,I like to play outside.,i like to play outside,93.49054388,0.065,4192,2844,3035,1837,I Liketo Play Outside,17.13933997,0.829,32734,1761,22,28-06-2026 21:16
+1046,USER001,14,Fish swim happily in clean water.,swine happily in clear water,0,1,8021,608,3163,2075,Fc sic hefy m club euate,1.406114475,0.986,44769,3021,63,29-06-2026 12:03
+1047,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,4025,925,3206,2314,the cat sat in theugdj mette,67.0711954,0.329,29645,2061,39,29-06-2026 11:49
+1048,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0,1,4095,1247,3220,2257,63 sevj bs *un teekv ~xe 0 8ay,0,1,59650,2039,27,29-06-2026 11:30
+1049,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,54.52428948,0.455,4056,902,3121,2650,@e Imre- 1S dsinbng ~l bouy,2.440474794,0.976,21812,1706,26,29-06-2026 11:29
+1050,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,0,1,5372,728,3098,2099,The teachez Sled Happily,48.67912086,0.513,17867,1683,28,25-06-2026 22:02
+1051,USER001,17,Books are our best friends.,these are our best friends,85.37048248,0.146,4040,3308,3392,1849,Books & best Fsiiends,18.00451687,0.82,21729,1973,27,29-06-2026 12:09
+1052,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,12045,200,3097,1940,Fe Cat Sat m the mot,43.72184716,0.563,34439,2405,22,26-06-2026 22:31
+1053,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,97.88310469,0.021,4498,368,3096,2232,birds are flying dwedsaf seeky,42.34386597,0.577,30882,2911,40,29-06-2026 11:27
+1054,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,100,0,4674,200,3313,2300,The dog barked at the stranger.,99.47600726,0.005,33815,2157,41,29-06-2026 11:32
+1055,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,86.66110093,0.133,4616,1571,3253,2505,My Father dsrs  uk every K9zinng,47.59548291,0.524,46259,3406,30,29-06-2026 12:08
+1056,USER001,7,The little boy is drinking milk.,little boy is drinking milk,1.414575903,0.986,5340,1379,2967,2153,FFe liute by is dsinkig milk,31.62148277,0.684,20580,2096,30,28-06-2026 22:45
+1057,USER001,1,,,0,1,4147427577,204,3003,1740,Brrds Fly High 'n the sky,0.097641069,0.999,33319,2232,23,25-06-2026 13:36
+1058,USER001,15,Open the window slowly.,open the window slowly,94.48075258,0.055,6273,749,2929,2048,Open the window swloy,70.15635451,0.298,16567,1405,19,25-06-2026 22:01
+1059,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,65.77240467,0.342,4271,523,3256,1854,the moon kcokdd bnianlt 1ight,40.02500646,0.6,18490,2051,33,29-06-2026 12:02
+1060,USER001,12,Children love playing in the park.,house playing in the park,4.76664613,0.952,5243,914,3102,2146,Chiltren ke playra _ ih #he Fuk:,0,1,28570,2154,44,29-06-2026 12:01
+1061,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,5875,1256,3231,2047,I enjoy drawing beafifu} pickovoi,60.59517124,0.394,19985,2152,32,28-06-2026 22:47
+1062,USER001,4,She is reading a story book.,is reading a storybook,4.864465003,0.951,3546,755,3125,2415,Sheis 4 story bsdk recding,3.379086329,0.966,23493,2069,36,29-06-2026 11:51
+1063,USER001,9,My school has a playground.,my school has a playground,100,0,5689,1386,3117,2007,My Sdcal hon & Playgranx .,26.34078227,0.737,25654,1981,22,25-06-2026 21:57
+1064,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3538,1408,3050,1905,The cat Sat on the Matt,78.78867382,0.212,26879,1816,17,28-06-2026 21:14
+1065,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,5.913470551,0.941,5875,779,3134,1985,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,25574,3054,48,29-06-2026 12:17
+1066,USER001,15,Please close the window gently.,please close the window gently ,100,0,4884,200,3289,1946,please close wednsoa gently ,62.42586695,0.376,21092,2256,37,29-06-2026 12:05
+1067,USER001,7,The boy plays football.,the boys play football,50.07730255,0.499,5856,481,2857,1982,le clay Bofbalt by,0,1,16544,1463,16,25-06-2026 21:56
+1068,USER001,17,Books are our best friends.,these are our best friends,80.36763606,0.196,3447,3342,3094,2053,Books & best Fsiiends,30.53458943,0.695,23485,1967,24,29-06-2026 12:09
+1069,USER001,6,My mother cooks delicious food., My mother cooks delicious food,93.78323967,0.062,6441,1245,3227,2028,My mothen Coolcs delcivos Food,40.88795147,0.591,18434,2119,27,28-06-2026 22:45
+1070,USER001,14,Fish swim in the river.,fish swim in the river ,100,0,3809,717,2959,1916,Fish Smm in me 5(18,48.28847644,0.517,15251,1393,17,25-06-2026 22:01
+1071,USER001,3,The sun rises in the east.,re theun rises in the east,62.6024737,0.374,3600,968,3193,2219,The suh Bses in -he east,58.15709479,0.418,26688,1823,29,29-06-2026 11:50
+1072,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,8600,1380,3078,1944,She likes to draw flwers,84.52605611,0.155,18599,1767,19,25-06-2026 21:57
+1073,USER001,13,The moon shines at night.,the moon shines at the night,74.35461393,0.256,5090,2049,2976,2075,lhe moo szines at {6e w8xt,21.77913816,0.782,16521,1645,23,25-06-2026 22:00
+1074,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,8.049314506,0.92,3989,817,3229,2169,My molee coks delitious food,38.31111864,0.617,21187,2236,31,29-06-2026 11:52
+1075,USER001,14,Fish swim in the river.,fish swim in the river ,96.56838362,0.034,3982,658,2984,1981,Fish Smm in me 5(18,40.62903908,0.594,18754,1388,22,25-06-2026 22:01
+1076,USER001,2,I like to play outside.,as efe to play outside,64.41790249,0.356,3317,897,3114,2017,Tlke+o pby Dutside,5.444257291,0.946,19022,1713,25,29-06-2026 11:49
+1077,USER001,18,He bought a brand new bicycle yesterday.,he got a brand new bicycle yesterday,97.50697647,0.025,4989,1634,3395,2403,#He bochk & band nel bicsle Sest das,12.88728964,0.871,36249,3153,36,29-06-2026 12:10
+1078,USER001,1,The cat sat on the mat.,the cat sat on the mat,92.81059613,0.072,6996,314,3040,1959,cat sat en mat ,48.52503013,0.515,27733,1474,20,25-06-2026 13:39
+1079,USER001,4,Birds fly high in the sky.,birds fly in the sky,34.44546041,0.656,15385,325,3019,1875,Birb Fly High in the sky,33.45770896,0.665,40821,2436,28,25-06-2026 13:08
+1080,USER001,12,Children enjoy cartoons.,,4.877016922,0.951,4388859844,1911,3080,2003,Chilbsen erjy Coxtaon],2.716617751,0.973,19883,1337,25,25-06-2026 21:59
+1081,USER001,7,The boy plays football.,the boys play football,53.8560102,0.461,5615,419,2966,2044,le clay Bofbalt by,5.044615315,0.95,17036,1458,17,25-06-2026 21:56
+1082,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,99.9445701,0.001,3957,502,3102,2168,ncw 'vneyckyf 4or,0.513263021,0.995,84703,3986,78,29-06-2026 12:15
+1083,USER001,7,The boy plays football.,the boys play football,60.68241863,0.393,5624,429,2942,1962,le clay Bofbalt by,2.758150358,0.972,15720,1459,18,25-06-2026 21:56
+1084,USER001,17,Books are our best friends.,these are our best friends,80.25295304,0.197,3656,3183,3218,1869,Books & best Fsiiends,19.42867534,0.806,23175,1972,21,29-06-2026 12:09
+1085,USER001,17,Books help us learn.,books helps us lrean,52.90724073,0.471,4257528122,200,3215,1782,Bools hel? us leam,32.80727908,0.672,12241,1261,15,25-06-2026 22:02
+1086,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0,1,4633,1459,3078,2201,Birds te Flyng (n blue the su8,6.802570033,0.932,25364,2141,32,28-06-2026 22:44
+1087,USER001,3,The sun rises in the east.,the sun rises in the east,100,0,5083,582,3060,2286,The Sun rises i east- #he,45.25847771,0.547,29837,1951,28,29-06-2026 11:25
+1088,USER001,3,The sun rises in the east., there sun rises in the east,73.06169463,0.269,4274,1884,3008,2055,hhe Sam Sises M lhe easb,0,1,24924,1909,24,28-06-2026 22:43
+1089,USER001,9,The dog barked at the stranger.,dog bird and the stranger,0,1,4743,1635,3265,2088,Dog barked a Che  Stvango Fe,33.50552664,0.665,17180,2002,30,28-06-2026 22:47
+1090,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,52.23880514,0.478,4738,842,3155,2777,@e Imre- 1S dsinbng ~l bouy,5.201216977,0.948,24937,1704,28,29-06-2026 11:29
+1091,USER001,14,Fish swim in the river.,fish swim in the river ,100,0,4061,706,2924,1912,Fish Smm in me 5(18,36.14000153,0.639,14778,1390,23,25-06-2026 22:01
+1092,USER001,9,The dog barked at the stranger.,dog bird and the stranger,1.828905507,0.982,5130,1687,3353,2018,Dog barked a Che  Stvango Fe,30.64007427,0.694,18462,1998,27,28-06-2026 22:47
+1093,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,13413,200,2894,1960,Fe Cat Sat m the mot,50.17434174,0.498,32947,2404,17,26-06-2026 22:31
+1094,USER001,10,Apples are good for health.,apples are good for health,98.63340019,0.014,11213,1219,2943,1846,axe Fon headtb AGxes Id,0,1,21128,1860,24,25-06-2026 21:58
+1095,USER001,1,The cat sat on the mat.,sat on the mat,5.26613601,0.947,3537,1284,3078,1847,The cat Sat on the Matt,77.53315023,0.225,29750,1820,16,28-06-2026 21:14
+1096,USER001,6,My mother cooks delicious food.,,5.101798381,0.949,4651017765,200,3203,2514,"""b1achlftpk deieiuus fd coks",0,1,45911,3354,47,29-06-2026 11:28
+1097,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,3.094657694,0.969,5431,1494,3145,2228,Birds te Flyng (n blue the su8,15.47947844,0.845,23746,2140,28,28-06-2026 22:44
+1098,USER001,17,Books are our best friends.,these are our best friends,73.19925468,0.268,3292,2828,3320,2067,Books & best Fsiiends,13.38812555,0.866,22170,1969,25,29-06-2026 12:09
+1099,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0.070019463,0.999,4729,1172,3213,2506,63 sevj bs *un teekv ~xe 0 8ay,2.373443008,0.976,59892,2037,24,29-06-2026 11:30
+1100,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,4.406111699,0.956,5079,551,3123,2130,Te Jued oven-he` len fente palsit Lvce,6.076177007,0.939,22996,2647,40,29-06-2026 12:15
+1101,USER001,7,The boy plays football.,the boys play football,47.00657361,0.53,4906,489,2957,1842,le clay Bofbalt by,0,1,16660,1462,14,25-06-2026 21:56
+1102,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,63.6094719,0.364,4425,613,3197,2298,Ne shoul bouch o7 teelh twice & dx,7.690772379,0.923,24276,2284,40,29-06-2026 11:53
+1103,USER001,1,The cat sat on the mat.,chat sat on the mat,2.869153792,0.971,200,200,61,0,,4.697085679,0.953,200,2,1,25-06-2026 12:48
+1104,USER001,6,I like reading books.,i like reading books,98.2951112,0.017,8239,421,3214,2209,Like Jeading booksi,100,0,24043,2003,20,25-06-2026 13:09
+1105,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,52.03162986,0.48,4844,623,3287,2163,The cbildnehWou Icugr7d ~he dwi Penic,11.36262435,0.886,36107,3122,48,29-06-2026 12:18
+1106,USER001,12,Children enjoy cartoons.,,1.668889012,0.983,4442792716,1996,3014,1981,Chilbsen erjy Coxtaon],0,1,17157,1341,20,25-06-2026 21:59
+1107,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,11609,1372,3003,1703,Birls Fly ligh m the sty,30.74945675,0.693,25691,2055,25,25-06-2026 21:53
+1108,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,100,0,5203,200,3298,2185,The dog barked at the stranger.,100,0,38906,2160,38,29-06-2026 11:32
+1109,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0,1,4084,797,3071,2268,My molee coks delitious food,39.51718774,0.605,21647,2238,32,29-06-2026 11:52
+1110,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,11146,1494,2999,1838,Birls Fly ligh m the sty,33.93699004,0.661,27316,2052,24,25-06-2026 21:53
+1111,USER001,1,The cat sat on the mat.,sat on the mat,6.257752685,0.937,3006,2220,3043,1775,@e ct sct m the mat,32.66776682,0.673,23362,1625,21,25-06-2026 15:25
+1112,USER001,2,I like to play outside.,i like to play outside,92.65840708,0.073,3552,2515,2914,1997,I Liketo Play Outside,18.59253951,0.814,31416,1766,26,28-06-2026 21:16
+1113,USER001,3,The sun rises in the east.,re theun rises in the east,72.25083338,0.277,4215,955,3394,2316,The suh Bses in -he east,47.84229778,0.522,25889,1822,29,29-06-2026 11:50
+1114,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,54.50309625,0.455,4607,468,3159,2275,The cbildnehWou Icugr7d ~he dwi Penic,12.54819878,0.875,40635,3122,45,29-06-2026 12:18
+1115,USER001,6,My mother cooks delicious food.,,8.095015125,0.919,3934359182,200,3092,2533,"""b1achlftpk deieiuus fd coks",0,1,46484,3353,45,29-06-2026 11:28
+1116,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,46.66461564,0.533,4480,857,3275,2745,@e Imre- 1S dsinbng ~l bouy,0,1,19045,1709,23,29-06-2026 11:29
+1117,USER001,1,The cat sat on the mat.,sat on the mat,3.640327898,0.964,4127,1332,3141,1933,The cat Sat on the Matt,80.84672438,0.192,32170,1815,17,28-06-2026 21:14
+1118,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,0,1,4526,740,3198,2137,Te Jued oven-he` len fente palsit Lvce,0,1,22561,2642,40,29-06-2026 12:15
+1119,USER001,4,Birds fly high in the sky.,birds fly in the sky,33.60612081,0.664,14934,338,3038,1980,Birb Fly High in the sky,30.500789,0.695,45151,2434,27,25-06-2026 13:08
+1120,USER001,1,The cat sat on the mat.,the cat sat on the mat,99.86643122,0.001,10535,200,3105,1820,he Sat 0n Mat cc (ne,1.035962551,0.99,22193,1771,20,25-06-2026 21:52
+1121,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,8936,1317,2931,1863,She likes to draw flwers,79.18943505,0.208,17863,1765,18,25-06-2026 21:57
+1122,USER001,12,Children enjoy cartoons.,,2.148585885,0.979,4820222862,1968,3000,1922,Chilbsen erjy Coxtaon],0.120812551,0.999,18342,1338,21,25-06-2026 21:59
+1123,USER001,15,Please close the window gently.,please close the window gently ,100,0,4405,200,3126,1911,please close wednsoa gently ,62.94631048,0.371,19925,2261,34,29-06-2026 12:05
+1124,USER001,5,Dogs are loyal animals.,dogs are loyal animals,99.36104511,0.006,11166,200,2952,1885,a2 Joyat Anrmals Dogs,0,1,18734,1715,19,25-06-2026 21:55
+1125,USER001,10,Apples are good for health.,apples are good for health,100,0,9985,1268,2865,1895,axe Fon headtb AGxes Id,6.218039715,0.938,18146,1864,19,25-06-2026 21:58
+1126,USER001,2,I like to play outside.,as efe to play outside,59.17456227,0.408,3183,970,3198,2034,Tlke+o pby Dutside,2.766157121,0.972,19787,1708,24,29-06-2026 11:49
+1127,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,6067,889,3365,2053,I enjoy doctiog drawing flohfackji,58.0515655,0.419,36949,2600,41,29-06-2026 11:55
+1128,USER001,4,Birds fly high in the sky.,birds fly in the sky,30.99969629,0.69,13487,316,3052,1856,Birb Fly High in the sky,33.11944066,0.669,36102,2439,26,25-06-2026 13:08
+1129,USER001,1,The cat sat on the mat.,the cake set on the mat,65.29697917,0.347,9786,572,3069,2194,ett ston ~e mat The,21.57651263,0.784,25803,1625,30,29-06-2026 11:23
+1130,USER001,9,My school has a playground.,my school has a playground,98.81930497,0.012,5495,1221,2868,1924,My Sdcal hon & Playgranx .,17.66355568,0.823,18782,1979,23,25-06-2026 21:57
+1131,USER001,2,Birds fly high in the sky.,birds fly high in the sky,94.80141985,0.052,3959,1502,2955,2008,kxkz',0,1,21911,983,20,25-06-2026 15:00
+1132,USER001,2,I like to play outside.,wefe like to play outside,81.56641731,0.184,5892,1447,2954,1929,I Like k oufsde Play,40.22671768,0.598,49076,1623,24,28-06-2026 22:42
+1133,USER001,3,The sun rises in the east.,re theun rises in the east,69.35516451,0.306,4546,916,2986,2319,The suh Bses in -he east,51.36492389,0.486,23419,1818,29,29-06-2026 11:50
+1134,USER001,3,The sun rises in the east.,re theun rises in the east,62.39238477,0.376,3890,900,3055,2194,The suh Bses in -he east,49.19172276,0.508,25307,1823,28,29-06-2026 11:50
+1135,USER001,7,The boy plays football.,the boys play football,47.60376296,0.524,4975,484,3024,1827,le clay Bofbalt by,0,1,16368,1457,14,25-06-2026 21:56
+1136,USER001,14,Fish swim happily in clean water.,swine happily in clear water,0,1,8027,625,3165,2055,Fc sic hefy m club euate,0,1,42405,3026,68,29-06-2026 12:03
+1137,USER001,1,The cat sat on the mat.,sat on the mat,0.581724236,0.994,4020,2204,2993,1778,sat on met ,36.49448391,0.635,16772,1146,13,25-06-2026 14:59
+1138,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,12830,411,3000,1972,hhe sum siiSes in te eost,19.09878147,0.809,24831,2026,24,25-06-2026 21:55
+1139,USER001,8,We should brush our teeth twice a day.,sounds of shooting,2.965951108,0.97,4576,1258,3345,2400,63 sevj bs *un teekv ~xe 0 8ay,0,1,71507,2038,27,29-06-2026 11:30
+1140,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,7.82038378,0.922,6826,2323,3175,2013,be shbold bwsh &rv teeth ~ice a dy,27.24821675,0.728,18812,2209,26,28-06-2026 22:46
+1141,USER001,3,The sun rises in the east.,re theun rises in the east,72.11441469,0.279,4310,967,3238,2250,The suh Bses in -he east,43.98421466,0.56,22395,1821,26,29-06-2026 11:50
+1142,USER001,12,Children love playing in the park.,house playing in the park,0,1,5087,896,3197,2014,Chiltren ke playra _ ih #he Fuk:,7.847622469,0.922,29528,2157,41,29-06-2026 12:01
+1143,USER001,2,I like to play outside.,as efe to play outside,61.36354922,0.386,3292,895,3182,1893,Tlke+o pby Dutside,0,1,19135,1713,24,29-06-2026 11:49
+1144,USER001,2,The cat sat on the mat.,,4.888178968,0.951,1961,200,2484,1680,he &t_ on} tbe mt Sat,7.151335671,0.928,24493,1362,23,25-06-2026 13:04
+1145,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,96.80318159,0.032,5534,371,3152,2163,birds are flying dwedsaf seeky,42.57315034,0.574,34016,2909,41,29-06-2026 11:27
+1146,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,2.120455116,0.979,6086,677,3147,2174,Te Jued oven-he` len fente palsit Lvce,0.567687755,0.994,27728,2644,44,29-06-2026 12:15
+1147,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,93.05164231,0.069,15220,364,2943,1643,hhe sum siiSes in te eost,22.86764308,0.771,29929,2024,24,25-06-2026 21:55
+1148,USER001,3,The sun rises in the east., there sun rises in the east,77.98854551,0.22,4941,2432,3105,2148,hhe Sam Sises M lhe easb,0,1,24649,1912,24,28-06-2026 22:43
+1149,USER001,9,The dog barked at the stranger.,dog bird and the stranger,0,1,5223,1593,3087,2107,Dog barked a Che  Stvango Fe,30.93140133,0.691,18234,2002,30,28-06-2026 22:47
+1150,USER001,15,Please close the window gently.,please close the window gently ,100,0,5139,200,3401,1892,please close wednsoa gently ,58.38789344,0.416,20588,2259,38,29-06-2026 12:05
+1151,USER001,2,I like to play outside.,i like to play outside,93.36145774,0.066,4254,3546,2880,1768,I Liketo Play Outside,16.03207527,0.84,28446,1766,24,28-06-2026 21:16
+1152,USER001,3,The sun rises in the east.,the sun rises in the east,100,0,3480,5100,2907,1764,TFe Sun in the Jises ea st _,20.82712054,0.792,30368,1865,25,28-06-2026 21:17
+1153,USER001,1,The cat sat on the mat.,the cat sat on the mat,97.17325325,0.028,6354,338,3022,2048,cat sat en mat ,45.08033374,0.549,23868,1477,20,25-06-2026 13:39
+1154,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,1.380707385,0.986,6382,584,3094,1999,The teachez Sled Happily,47.53169393,0.525,17552,1682,29,25-06-2026 22:02
+1155,USER001,15,Open the window slowly.,open the window slowly,100,0,6265,655,3061,2098,Open the window swloy,77.46121294,0.225,18780,1406,20,25-06-2026 22:01
+1156,USER001,1,The cat sat on the mat.,sat on the mat,1.260316163,0.987,3772,1438,3085,1971,The cat Sat on the Matt,87.04024599,0.13,27872,1820,19,28-06-2026 21:14
+1157,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,80.81202235,0.192,4329,1487,3215,2288,My Father dsrs  uk every K9zinng,41.24415186,0.588,49409,3401,32,29-06-2026 12:08
+1158,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,3895,1422,3013,2050,kxkz',0,1,21965,989,19,25-06-2026 15:00
+1159,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,96.66052973,0.033,6493,1234,3271,1976,I enjoy drawing beafifu} pickovoi,56.54415844,0.435,23012,2150,37,28-06-2026 22:47
+1160,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,88.41505381,0.116,3292,927,3157,2190,The Iilte ic erk chinldng,7.238056551,0.928,20088,2015,38,29-06-2026 11:53
+1161,USER001,17,Books help us learn.,books helps us lrean,54.1959072,0.458,4515276422,200,2933,1842,Bools hel? us leam,27.9127719,0.721,13612,1262,15,25-06-2026 22:02
+1162,USER001,17,Books are our best friends.,these are our best friends,81.96189427,0.18,3298,3113,3463,2152,Books & best Fsiiends,20.01894476,0.8,22387,1968,25,29-06-2026 12:09
+1163,USER001,18,He bought a brand new bicycle yesterday.,he got a brand new bicycle yesterday,89.07100862,0.109,4972,1334,3395,2374,#He bochk & band nel bicsle Sest das,16.06184252,0.839,32636,3156,39,29-06-2026 12:10
+1164,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,4.90218367,0.951,5051,650,3225,2147,Te Jued oven-he` len fente palsit Lvce,0,1,23946,2646,41,29-06-2026 12:15
+1165,USER001,1,The cat sat on the mat.,sat on the mat,4.263607726,0.957,3401,1875,3062,1872,@e ct sct m the mat,39.69750054,0.603,27154,1622,16,25-06-2026 15:25
+1166,USER001,17,Books help us learn.,books helps us lrean,49.66775031,0.503,3870381453,200,2933,1916,Bools hel? us leam,27.59145001,0.724,13794,1261,13,25-06-2026 22:02
+1167,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,0,1,8280,2020,3125,1939,be shbold bwsh &rv teeth ~ice a dy,16.37701754,0.836,18519,2207,27,28-06-2026 22:46
+1168,USER001,17,Books are our best friends.,these are our best friends,80.15882279,0.198,3556,3165,3357,1980,Books & best Fsiiends,20.19490594,0.798,23033,1973,25,29-06-2026 12:09
+1169,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,3512,1376,2876,1943,kxkz',1.395812467,0.986,21895,985,18,25-06-2026 15:00
+1170,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,6.36552625,0.936,6402,2374,3231,1890,be shbold bwsh &rv teeth ~ice a dy,14.59821584,0.854,17811,2207,25,28-06-2026 22:46
+1171,USER001,2,Birds fly high in the sky.,birds fly high in the sky,99.38154914,0.006,10997,1454,3115,1644,Birls Fly ligh m the sty,36.7901688,0.632,25834,2058,26,25-06-2026 21:53
+1172,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3599,1377,3053,1974,The cat Sat on the Matt,79.65130854,0.203,30606,1817,16,28-06-2026 21:14
+1173,USER001,17,Books help us learn.,books helps us lrean,50.24822048,0.498,4193482192,200,2991,1748,Bools hel? us leam,24.57342803,0.754,11383,1262,13,25-06-2026 22:02
+1174,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,60.4002502,0.396,4529,638,3270,2216,The cbildnehWou Icugr7d ~he dwi Penic,12.06313152,0.879,38302,3123,42,29-06-2026 12:18
+1175,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,13942,387,3091,1905,hhe sum siiSes in te eost,17.77035995,0.822,28214,2025,25,25-06-2026 21:55
+1176,USER001,14,Fish swim in the river.,fish swim in the river ,99.47939363,0.005,4371,659,2920,2018,Fish Smm in me 5(18,40.2669159,0.597,15544,1392,22,25-06-2026 22:01
+1177,USER001,2,I like to play outside.,wefe like to play outside,79.59148305,0.204,5479,1223,3111,1905,I Like k oufsde Play,34.71206882,0.653,54040,1622,22,28-06-2026 22:42
+1178,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,94.70451558,0.053,4252,475,2985,1999,ncw 'vneyckyf 4or,0,1,75742,3988,77,29-06-2026 12:15
+1179,USER001,2,I like to play outside.,as efe to play outside,56.95696664,0.43,3483,1121,3158,1973,Tlke+o pby Dutside,0,1,18522,1712,29,29-06-2026 11:49
+1180,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,5303,1201,2975,2028,I enjoy drawing beafifu} pickovoi,61.80870044,0.382,21084,2149,34,28-06-2026 22:47
+1181,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0,1,3774,795,3057,2217,My molee coks delitious food,34.58296526,0.654,22875,2234,32,29-06-2026 11:52
+1182,USER001,7,The boy plays football.,the boys play football,48.78871481,0.512,5413,422,2939,1845,le clay Bofbalt by,0,1,18627,1460,18,25-06-2026 21:56
+1183,USER001,9,The dog barked at the stranger.,dog bird and the stranger,0.725604773,0.993,5368,2042,3223,2055,Dog barked a Che  Stvango Fe,33.63304691,0.664,18863,2001,30,28-06-2026 22:47
+1184,USER001,4,Birds fly high in the sky.,birds fly in the sky,32.25080648,0.677,14413,381,3042,1864,Birb Fly High in the sky,35.03108463,0.65,37257,2437,28,25-06-2026 13:08
+1185,USER001,14,Fish swim happily in clean water.,swine happily in clear water,1.558261485,0.984,8037,616,3286,2139,Fc sic hefy m club euate,0,1,40248,3024,63,29-06-2026 12:03
+1186,USER001,9,My school has a playground.,my school has a playground,99.26747195,0.007,4629,1331,3027,1949,My Sdcal hon & Playgranx .,22.75691119,0.772,19803,1983,21,25-06-2026 21:57
+1187,USER001,2,Birds fly high in the sky.,birds fly high in the sky,98.32907035,0.017,4763,1414,2993,1845,kxkz',0.624198115,0.994,19303,986,21,25-06-2026 15:00
+1188,USER001,15,Please close the window gently.,please close the window gently ,92.78135136,0.072,4554,200,3174,1882,please close wednsoa gently ,67.51681766,0.325,21779,2256,36,29-06-2026 12:05
+1189,USER001,6,My mother cooks delicious food.,,2.310964899,0.977,4347076701,200,3242,2627,"""b1achlftpk deieiuus fd coks",4.497274596,0.955,37688,3350,46,29-06-2026 11:28
+1190,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,6324,286,3072,2130,cat sat en mat ,44.02334406,0.56,27155,1477,19,25-06-2026 13:39
+1191,USER001,4,She is reading a story book.,is reading a storybook,1.834769366,0.982,3627,855,3211,2296,Sheis 4 story bsdk recding,0,1,20743,2072,36,29-06-2026 11:51
+1192,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,100,0,4688,377,3141,2207,birds are flying dwedsaf seeky,47.14691317,0.529,32321,2912,38,29-06-2026 11:27
+1193,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,99.01006705,0.01,4036,501,3219,2312,ncw 'vneyckyf 4or,6.213914875,0.938,85659,3984,74,29-06-2026 12:15
+1194,USER001,4,She is reading a story book.,she is reading a story book,100,0,4754,1617,3129,2261, She is geadvg & stry book,48.15468696,0.518,29007,1903,23,28-06-2026 22:44
+1195,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,5155,1321,3484,2248,Iha is {x ulosthil Howevs Jrden,0.725304715,0.993,31980,2570,32,29-06-2026 12:11
+1196,USER001,15,Open the window slowly.,open the window slowly,96.33116102,0.037,6270,622,2947,2127,Open the window swloy,75.44824909,0.246,18157,1404,17,25-06-2026 22:01
+1197,USER001,6,My mother cooks delicious food., My mother cooks delicious food,100,0,5255,1139,3072,2021,My mothen Coolcs delcivos Food,41.49458911,0.585,19715,2118,32,28-06-2026 22:45
+1198,USER001,2,I like to play outside.,wefe like to play outside,80.68796886,0.193,4618,1269,3249,1788,I Like k oufsde Play,36.03823134,0.64,46802,1624,23,28-06-2026 22:42
+1199,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,4.482374019,0.955,4174,773,3070,2199,My molee coks delitious food,43.54846912,0.565,20533,2234,37,29-06-2026 11:52
+1200,USER001,5,Dogs are loyal animals.,dogs are loyal animals,100,0,11196,200,3134,1795,a2 Joyat Anrmals Dogs,10.12780345,0.899,18676,1709,21,25-06-2026 21:55
+1201,USER001,7,The boy plays football.,the boys play football,50.84350607,0.492,5459,513,3092,2097,le clay Bofbalt by,6.131509051,0.939,16298,1457,16,25-06-2026 21:56
+1202,USER001,3,I like reading books.,,0.298678882,0.997,4344961231,1129,2916,1738,I Like 7eading OOlcs,44.18508806,0.558,25582,1683,16,25-06-2026 21:54
+1203,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,64.65675532,0.353,4610,616,2945,2264,Ne shoul bouch o7 teelh twice & dx,16.06386804,0.839,25986,2286,41,29-06-2026 11:53
+1204,USER001,4,Birds fly high in the sky.,birds fly in the sky,35.86994911,0.641,13870,347,2967,1857,Birb Fly High in the sky,30.44122336,0.696,35974,2435,27,25-06-2026 13:08
+1205,USER001,15,Please close the window gently.,please close the window gently ,100,0,4765,200,3144,1842,please close wednsoa gently ,60.87289056,0.391,22498,2261,36,29-06-2026 12:05
+1206,USER001,17,Books help us learn.,books helps us lrean,51.09403538,0.489,3971462874,200,2942,1842,Bools hel? us leam,25.97044723,0.74,14169,1259,12,25-06-2026 22:02
+1207,USER001,1,The cat sat on the mat.,the cat sat on the mat,96.40043437,0.036,13050,200,2971,1945,Fe Cat Sat m the mot,54.29093746,0.457,24652,2400,23,26-06-2026 22:31
+1208,USER001,18,He bought a brand new bicycle yesterday.,he got a brand new bicycle yesterday,87.3599701,0.126,5066,1350,3370,2341,#He bochk & band nel bicsle Sest das,17.34910682,0.827,38157,3156,38,29-06-2026 12:10
+1209,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,4775,1193,3277,2190,Iha is {x ulosthil Howevs Jrden,0.04186508,1,31961,2575,38,29-06-2026 12:11
+1210,USER001,15,Please close the window gently.,please close the window gently ,98.12918964,0.019,4697,200,3118,1922,please close wednsoa gently ,52.02732343,0.48,19431,2260,33,29-06-2026 12:05
+1211,USER001,1,The cat sat on the mat.,sat on the mat,6.006115526,0.94,3219,1185,3019,1908,The cat Sat on the Matt,87.39062676,0.126,28658,1816,17,28-06-2026 21:14
+1212,USER001,4,She is reading a story book.,she is reading a storybook,65.02955613,0.35,4744,200,3138,2235,'c 4 bok She paudina sbrd,0,1,36053,2161,37,29-06-2026 11:26
+1213,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4093,462,3185,2069,ncw 'vneyckyf 4or,4.29676205,0.957,70528,3984,79,29-06-2026 12:15
+1214,USER001,1,,,2.727236718,0.973,4534116128,203,2853,1578,Brrds Fly High 'n the sky,0,1,33598,2230,25,25-06-2026 13:36
+1215,USER001,9,My school has a playground.,my school has a playground,100,0,5493,1622,2881,1987,My Sdcal hon & Playgranx .,15.6657186,0.843,20660,1979,22,25-06-2026 21:57
+1216,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,6249,1279,3166,2075,I enjoy drawing beafifu} pickovoi,61.0870309,0.389,20695,2152,31,28-06-2026 22:47
+1217,USER001,2,Birds fly high in the sky.,birds fly high in the sky,97.14844205,0.029,9973,1434,3015,1799,Birls Fly ligh m the sty,38.78042795,0.612,27120,2054,26,25-06-2026 21:53
+1218,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,3878,803,3084,2170,the cat sat in theugdj mette,62.72000872,0.373,24489,2064,42,29-06-2026 11:49
+1219,USER001,15,Open the window slowly.,open the window slowly,100,0,6300,609,3157,2007,Open the window swloy,79.03465492,0.21,17743,1401,21,25-06-2026 22:01
+1220,USER001,14,Fish swim in the river.,fish swim in the river ,100,0,3310,746,3096,1950,Fish Smm in me 5(18,36.71894339,0.633,17468,1389,22,25-06-2026 22:01
+1221,USER001,6,My mother cooks delicious food., My mother cooks delicious food,100,0,6269,1263,3264,1988,My mothen Coolcs delcivos Food,36.21916464,0.638,19658,2117,30,28-06-2026 22:45
+1222,USER001,2,I like to play outside.,wefe like to play outside,75.94029426,0.241,4797,1568,3156,1962,I Like k oufsde Play,39.94190536,0.601,40714,1625,21,28-06-2026 22:42
+1223,USER001,2,I like to play outside.,wefe like to play outside,87.60726235,0.124,5823,1548,3106,2017,I Like k oufsde Play,41.71615937,0.583,40114,1622,23,28-06-2026 22:42
+1224,USER001,13,The moon shines at night.,the moon shines at the night,87.01738834,0.13,4586,2020,2962,2031,lhe moo szines at {6e w8xt,19.30151282,0.807,18883,1649,26,25-06-2026 22:00
+1225,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,85.46728659,0.145,3531,834,3164,2215,The Iilte ic erk chinldng,18.87137024,0.811,19903,2021,37,29-06-2026 11:53
+1226,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,9.49463797,0.905,5866,640,3039,1954,The teachez Sled Happily,56.24304212,0.438,18553,1682,26,25-06-2026 22:02
+1227,USER001,6,My mother cooks delicious food.,,2.373043634,0.976,4459001862,200,3138,2420,"""b1achlftpk deieiuus fd coks",0,1,46605,3350,44,29-06-2026 11:28
+1228,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,54.2096696,0.458,4958,613,3160,2182,The cbildnehWou Icugr7d ~he dwi Penic,16.89164506,0.831,38558,3124,45,29-06-2026 12:18
+1229,USER001,17,Books help us learn.,books helps us lrean,50.59676581,0.494,4265909471,200,3001,1907,Bools hel? us leam,32.72444764,0.673,13272,1259,14,25-06-2026 22:02
+1230,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,12169,465,2908,1906,hhe sum siiSes in te eost,17.09324826,0.829,27091,2028,23,25-06-2026 21:55
+1231,USER001,13,The moon shines at night.,the moon shines at the night,82.18412095,0.178,4374,1857,2930,1881,lhe moo szines at {6e w8xt,12.45068723,0.875,19194,1646,22,25-06-2026 22:00
+1232,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,95.20531714,0.048,12222,349,2967,1870,hhe sum siiSes in te eost,17.54110378,0.825,27409,2025,25,25-06-2026 21:55
+1233,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0.469419335,0.995,4220,842,3174,2256,My molee coks delitious food,40.39327273,0.596,23521,2234,31,29-06-2026 11:52
+1234,USER001,2,I like to play outside.,wefe like to play outside,86.11618464,0.139,4973,1473,3039,1854,I Like k oufsde Play,42.25361016,0.577,54160,1626,25,28-06-2026 22:42
+1235,USER001,14,Fish swim in the river.,fish swim in the river ,99.23024833,0.008,3842,647,3006,1829,Fish Smm in me 5(18,40.09762462,0.599,17570,1393,22,25-06-2026 22:01
+1236,USER001,3,The sun rises in the east., there sun rises in the east,77.06544423,0.229,5156,2462,3164,2107,hhe Sam Sises M lhe easb,0,1,22727,1914,23,28-06-2026 22:43
+1237,USER001,6,My mother cooks delicious food., My mother cooks delicious food,98.98482419,0.01,6079,1233,3011,1876,My mothen Coolcs delcivos Food,39.69073379,0.603,19282,2121,30,28-06-2026 22:45
+1238,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,76.91630596,0.231,3954,698,3107,2376,Birds &pe #liggh bhe sKa ~e,11.95409304,0.88,23764,2676,39,29-06-2026 11:52
+1239,USER001,1,The cat sat on the mat.,the cat sat on the mat,95.27347532,0.047,10493,200,2810,1833,Fe Cat Sat m the mot,51.11799967,0.489,33184,2404,19,26-06-2026 22:31
+1240,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,5825,700,2999,2146,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,32718,3058,50,29-06-2026 12:17
+1241,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,3332,790,3240,2209,the cat sat in theugdj mette,67.37481593,0.326,27514,2062,40,29-06-2026 11:49
+1242,USER001,12,Children love playing in the park.,house playing in the park,0,1,4999,827,3271,1994,Chiltren ke playra _ ih #he Fuk:,0,1,31691,2153,41,29-06-2026 12:01
+1243,USER001,6,My mother cooks delicious food.,,2.664759309,0.973,4160351876,200,3198,2433,"""b1achlftpk deieiuus fd coks",3.685332995,0.963,48423,3349,43,29-06-2026 11:28
+1244,USER001,13,The moon shines at night.,the moon shines at the night,77.86136132,0.221,4544,1721,3054,1921,lhe moo szines at {6e w8xt,21.67507434,0.783,16722,1651,24,25-06-2026 22:00
+1245,USER001,12,Children enjoy cartoons.,,1.399114217,0.986,4372621800,2156,2979,1911,Chilbsen erjy Coxtaon],3.419167537,0.966,17942,1340,24,25-06-2026 21:59
+1246,USER001,15,Please close the window gently.,please close the window gently ,98.98133248,0.01,4774,200,3211,1963,please close wednsoa gently ,56.25598442,0.437,20280,2255,38,29-06-2026 12:05
+1247,USER001,17,Books are our best friends.,these are our best friends,81.96485073,0.18,3575,3027,3183,1938,Books & best Fsiiends,22.00940586,0.78,22337,1970,25,29-06-2026 12:09
+1248,USER001,13,The moon shines at night.,the moon shines at the night,74.42565969,0.256,4687,1857,2974,1972,lhe moo szines at {6e w8xt,25.29327788,0.747,17102,1647,23,25-06-2026 22:00
+1249,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,97.74058642,0.023,13153,366,3007,1826,hhe sum siiSes in te eost,8.872134189,0.911,28259,2029,23,25-06-2026 21:55
+1250,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3501,1117,3074,1968,The cat Sat on the Matt,85.05700834,0.149,31446,1820,16,28-06-2026 21:14
+1251,USER001,4,She is reading a story book.,she is reading a storybook,64.94670424,0.351,5271,200,3074,2093,'c 4 bok She paudina sbrd,0,1,36502,2159,33,29-06-2026 11:26
+1252,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,12864,200,2921,1950,Fe Cat Sat m the mot,49.82527901,0.502,30788,2400,18,26-06-2026 22:31
+1253,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,80.5220162,0.195,4153,792,3210,2336,Birds &pe #liggh bhe sKa ~e,15.5916999,0.844,29081,2679,38,29-06-2026 11:52
+1254,USER001,3,The sun rises in the east.,the sun rises in the east,93.77485571,0.062,3523,4550,3075,1800,TFe Sun in the Jises ea st _,18.89531329,0.811,33647,1869,26,28-06-2026 21:17
+1255,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,95.52043493,0.045,3955,1501,3199,2186,My Father dsrs  uk every K9zinng,35.88277763,0.641,49499,3406,30,29-06-2026 12:08
+1256,USER001,8,She likes to draw flowers.,she likes to draw flowers,97.31401369,0.027,7324,1391,3008,1893,She likes to draw flwers,74.55921638,0.254,17938,1767,19,25-06-2026 21:57
+1257,USER001,1,The cat sat on the mat.,chat sat on the mat,0.107363206,0.999,200,200,0,0,,0,1,200,1,1,25-06-2026 12:48
+1258,USER001,1,The cat sat on the mat.,the cat sat on the mat,90.50670735,0.095,3428,1033,3269,2232,the cat sat in theugdj mette,64.15760032,0.358,31227,2064,39,29-06-2026 11:49
+1259,USER001,7,The little boy is drinking milk.,little boy is drinking milk,4.150149433,0.958,4617,1442,3078,2233,FFe liute by is dsinkig milk,29.9265445,0.701,17972,2094,34,28-06-2026 22:45
+1260,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,85.75445311,0.142,3015,770,3224,2203,The Iilte ic erk chinldng,9.507033306,0.905,18576,2017,40,29-06-2026 11:53
+1261,USER001,1,The cat sat on the mat.,chat sat on the mat,0.428916519,0.996,200,200,0,0,,1.545387776,0.985,200,1,1,25-06-2026 12:48
+1262,USER001,6,My mother cooks delicious food.,,0,1,4264825142,200,3128,2511,"""b1achlftpk deieiuus fd coks",0,1,44662,3348,41,29-06-2026 11:28
+1263,USER001,17,Books help us learn.,books helps us lrean,51.44695036,0.486,3998021921,200,3123,1931,Bools hel? us leam,34.12243266,0.659,13933,1260,16,25-06-2026 22:02
+1264,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,68.73503246,0.313,5454,1075,3349,2185,My -islera lgecdf Sngng _ sond?,19.15659547,0.808,26099,3053,43,29-06-2026 12:16
+1265,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,12374,1669,2977,1700,Birls Fly ligh m the sty,33.45459254,0.665,25296,2056,24,25-06-2026 21:53
+1266,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,99.75316949,0.002,14026,400,3027,1814,hhe sum siiSes in te eost,24.80864539,0.752,28330,2024,21,25-06-2026 21:55
+1267,USER001,11,The train arrived on time.,the train arrived in time,81.64964601,0.184,4020,200,3053,1986,the train arrived en tame,54.0214884,0.46,18942,1642,25,25-06-2026 21:59
+1268,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,51.06515586,0.489,4500,850,3194,2667,@e Imre- 1S dsinbng ~l bouy,0,1,20214,1705,29,29-06-2026 11:29
+1269,USER001,1,The cat sat on the mat.,chat sat on the mat,0,1,200,200,0,0,,0,1,200,1,1,25-06-2026 12:48
+1270,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,55.95153008,0.44,5525,576,3183,2248,The cbildnehWou Icugr7d ~he dwi Penic,17.98308086,0.82,36427,3122,47,29-06-2026 12:18
+1271,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,77.87550223,0.221,4151,1535,3140,2273,My Father dsrs  uk every K9zinng,43.91193201,0.561,48778,3404,34,29-06-2026 12:08
+1272,USER001,2,Birds fly high in the sky.,birds fly high in the sky,96.88009117,0.031,4074,1236,2897,2096,kxkz',0,1,20621,987,18,25-06-2026 15:00
+1273,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,6252,747,3221,2217,Fnesh-fvui an Veaekok MS heahrd Keer,6.236009724,0.938,32353,3057,50,29-06-2026 12:17
+1274,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,84.24684042,0.158,4542,1778,3170,2151,My Father dsrs  uk every K9zinng,37.79564824,0.622,48241,3406,29,29-06-2026 12:08
+1275,USER001,3,The sun rises in the east.,the sun rises in the east,97.57905888,0.024,5694,578,3085,2221,The Sun rises i east- #he,58.39306531,0.416,27330,1956,34,29-06-2026 11:25
+1276,USER001,9,My school has a playground.,my school has a playground,99.86086117,0.001,5252,1109,2901,1766,My Sdcal hon & Playgranx .,21.16526278,0.788,21769,1978,20,25-06-2026 21:57
+1277,USER001,15,Please close the window gently.,please close the window gently ,97.86068646,0.021,4372,200,3195,1874,please close wednsoa gently ,63.18769997,0.368,18829,2256,37,29-06-2026 12:05
+1278,USER001,15,Please close the window gently.,please close the window gently ,97.34804778,0.027,5448,200,3125,1996,please close wednsoa gently ,51.2436294,0.488,23880,2259,37,29-06-2026 12:05
+1279,USER001,11,The train arrived on time.,the train arrived in time,84.01552738,0.16,4054,200,3091,1964,the train arrived en tame,58.80595733,0.412,19080,1641,25,25-06-2026 21:59
+1280,USER001,1,The cat sat on the mat.,the cake set on the mat,70.76267773,0.292,9228,485,3059,1893,ett ston ~e mat The,12.39881909,0.876,23927,1620,27,29-06-2026 11:23
+1281,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0.00592592,1,4808,1235,3256,2246,63 sevj bs *un teekv ~xe 0 8ay,0.190461722,0.998,62063,2037,23,29-06-2026 11:30
+1282,USER001,15,Open the window slowly.,open the window slowly,100,0,6865,648,3012,2239,Open the window swloy,77.2511911,0.227,18194,1402,17,25-06-2026 22:01
+1283,USER001,6,I like reading books.,i like reading books,97.27203132,0.027,9012,394,2972,2181,Like Jeading booksi,100,0,21657,2007,18,25-06-2026 13:09
+1284,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,88.4000551,0.116,4180,1376,3251,2155,My Father dsrs  uk every K9zinng,40.34193006,0.597,56300,3406,34,29-06-2026 12:08
+1285,USER001,2,Birds fly high in the sky.,birds fly high in the sky,95.45924978,0.045,10993,1442,3030,1762,Birls Fly ligh m the sty,33.27899318,0.667,28202,2056,25,25-06-2026 21:53
+1286,USER001,2,The cat sat on the mat.,,0,1,2207,200,2629,1524,he &t_ on} tbe mt Sat,0,1,23806,1368,21,25-06-2026 13:04
+1287,USER001,14,Fish swim in the river.,fish swim in the river ,100,0,4442,621,3120,2003,Fish Smm in me 5(18,35.89595108,0.641,15863,1389,18,25-06-2026 22:01
+1288,USER001,3,The sun rises in the east.,the sun rises in the east,97.53951961,0.025,3572,4713,2970,1912,TFe Sun in the Jises ea st _,18.06193862,0.819,37637,1866,28,28-06-2026 21:17
+1289,USER001,17,Books help us learn.,books helps us lrean,54.81995252,0.452,4269393175,200,2961,1857,Bools hel? us leam,24.0706839,0.759,13805,1259,13,25-06-2026 22:02
+1290,USER001,3,The sun rises in the east.,the sun rises in the east,97.80577087,0.022,5522,605,3187,2223,The Sun rises i east- #he,56.37971463,0.436,22825,1956,34,29-06-2026 11:25
+1291,USER001,2,Birds fly high in the sky.,birds fly high in the sky,99.81682049,0.002,11448,1547,3109,1883,Birls Fly ligh m the sty,32.00182,0.68,23086,2052,24,25-06-2026 21:53
+1292,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,69.98674398,0.3,5659,1224,3153,2243,My -islera lgecdf Sngng _ sond?,20.87434911,0.791,28998,3051,45,29-06-2026 12:16
+1293,USER001,14,Fish swim in the river.,fish swim in the river ,98.82363902,0.012,3966,616,2983,1936,Fish Smm in me 5(18,34.34097282,0.657,16250,1389,21,25-06-2026 22:01
+1294,USER001,7,The little boy is drinking milk.,little boy is drinking milk,0,1,5303,1299,3109,2369,FFe liute by is dsinkig milk,33.57379672,0.664,22144,2093,30,28-06-2026 22:45
+1295,USER001,4,Birds fly high in the sky.,birds fly in the sky,29.22075397,0.708,14492,302,3058,1839,Birb Fly High in the sky,37.53333749,0.625,37633,2433,26,25-06-2026 13:08
+1296,USER001,1,The cat sat on the mat.,the cake set on the mat,61.43561006,0.386,8527,588,2962,2044,ett ston ~e mat The,15.77503826,0.842,27151,1620,32,29-06-2026 11:23
+1297,USER001,12,Children enjoy cartoons.,,0,1,4739900571,2060,3025,2042,Chilbsen erjy Coxtaon],0,1,16396,1341,22,25-06-2026 21:59
+1298,USER001,1,The cat sat on the mat.,chat sat on the mat,0,1,200,200,0,0,,0,1,200,1,1,25-06-2026 12:48
+1299,USER001,1,,,1.652274495,0.983,3397709843,200,2968,1896,Brrds Fly High 'n the sky,0,1,34887,2231,27,25-06-2026 13:36
+1300,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,88.1276577,0.119,3741,921,3210,2318,The Iilte ic erk chinldng,13.33745883,0.867,17552,2019,38,29-06-2026 11:53
+1301,USER001,18,He bought a brand new bicycle yesterday.,he got a brand new bicycle yesterday,87.80613837,0.122,5493,1441,3319,2198,#He bochk & band nel bicsle Sest das,16.2758622,0.837,38915,3153,40,29-06-2026 12:10
+1302,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,66.8459393,0.332,4468,988,3243,2128,The Jankod & the stranger d_,51.74251965,0.483,20289,2099,34,29-06-2026 11:54
+1303,USER001,4,Birds fly high in the sky.,birds fly in the sky,26.70062055,0.733,14979,348,2965,1986,Birb Fly High in the sky,30.47109207,0.695,37321,2437,24,25-06-2026 13:08
+1304,USER001,2,The cat sat on the mat.,,0,1,2206,200,2593,1451,he &t_ on} tbe mt Sat,2.924867571,0.971,25033,1367,19,25-06-2026 13:04
+1305,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,5.129667108,0.949,5464,700,3123,2246,Te Jued oven-he` len fente palsit Lvce,0,1,23371,2644,44,29-06-2026 12:15
+1306,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0,1,4230,790,3077,2107,My molee coks delitious food,35.90830211,0.641,20067,2240,34,29-06-2026 11:52
+1307,USER001,9,My school has a playground.,my school has a playground,100,0,5282,1381,3049,1754,My Sdcal hon & Playgranx .,20.19160789,0.798,21812,1984,20,25-06-2026 21:57
+1308,USER001,1,The cat sat on the mat.,the cake set on the mat,67.47160099,0.325,7298,584,3169,2008,ett ston ~e mat The,19.68789758,0.803,21959,1624,30,29-06-2026 11:23
+1309,USER001,1,The cat sat on the mat.,the cat sat on the mat,94.93363837,0.051,3536,777,3206,2194,the cat sat in theugdj mette,75.16001341,0.248,31301,2059,38,29-06-2026 11:49
+1310,USER001,1,The cat sat on the mat.,the cake set on the mat,74.27273019,0.257,10030,576,3031,2029,ett ston ~e mat The,18.38434141,0.816,24575,1623,29,29-06-2026 11:23
+1311,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,7.26683762,0.927,6051,830,3201,2247,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,32885,3057,51,29-06-2026 12:17
+1312,USER001,3,The sun rises in the east., there sun rises in the east,81.15317482,0.188,5228,2008,3036,2089,hhe Sam Sises M lhe easb,0,1,23468,1909,21,28-06-2026 22:43
+1313,USER001,2,I like to play outside.,i like to play outside,95.83325697,0.042,4522,3095,3108,1877,I Liketo Play Outside,19.25218944,0.807,29727,1767,22,28-06-2026 21:16
+1314,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,0,1,4913,784,3108,2122,Te Jued oven-he` len fente palsit Lvce,0,1,28196,2643,44,29-06-2026 12:15
+1315,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,3672,724,3117,2177,the cat sat in theugdj mette,63.22817286,0.368,25984,2062,43,29-06-2026 11:49
+1316,USER001,4,Birds fly high in the sky.,birds fly in the sky,38.04008511,0.62,13063,331,2945,1929,Birb Fly High in the sky,35.48552853,0.645,42388,2434,26,25-06-2026 13:08
+1317,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,3.418761746,0.966,6568,2356,3238,1810,be shbold bwsh &rv teeth ~ice a dy,25.63646626,0.744,20112,2206,24,28-06-2026 22:46
+1318,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,6509,968,3207,2020,I enjoy doctiog drawing flohfackji,59.64839737,0.404,32661,2599,43,29-06-2026 11:55
+1319,USER001,7,The little boy is drinking milk.,little boy is drinking milk,8.267444441,0.917,5100,1307,3129,2156,FFe liute by is dsinkig milk,27.11616277,0.729,25087,2096,33,28-06-2026 22:45
+1320,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,0.209689468,0.998,5592,611,3037,2058,The teachez Sled Happily,52.14052589,0.479,17369,1682,24,25-06-2026 22:02
+1321,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4303,465,3336,2190,ncw 'vneyckyf 4or,1.110266037,0.989,74479,3984,76,29-06-2026 12:15
+1322,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,60.21688505,0.398,4618,615,3230,2352,The cbildnehWou Icugr7d ~he dwi Penic,10.43908286,0.896,33267,3125,43,29-06-2026 12:18
+1323,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,59.81012599,0.402,4531,639,3233,2247,The cbildnehWou Icugr7d ~he dwi Penic,13.65143857,0.863,34843,3124,44,29-06-2026 12:18
+1324,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,4307,1221,3049,1940,kxkz',3.208413267,0.968,19739,988,18,25-06-2026 15:00
+1325,USER001,4,She is reading a story book.,she is reading a story book,99.01220005,0.01,3837,1410,3127,2224, She is geadvg & stry book,53.61551531,0.464,24209,1907,24,28-06-2026 22:44
+1326,USER001,15,Open the window slowly.,open the window slowly,98.26489053,0.017,6112,761,3062,2128,Open the window swloy,71.15739673,0.288,20731,1401,15,25-06-2026 22:01
+1327,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,13314,445,2995,1884,hhe sum siiSes in te eost,15.74262941,0.843,28939,2028,21,25-06-2026 21:55
+1328,USER001,6,I like reading books.,i like reading books,100,0,8929,406,2994,2029,Like Jeading booksi,99.59013144,0.004,27785,2008,20,25-06-2026 13:09
+1329,USER001,4,She is reading a story book.,she is reading a story book,100,0,4907,1427,2944,2276, She is geadvg & stry book,54.66845799,0.453,26760,1904,22,28-06-2026 22:44
+1330,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,64.78440638,0.352,5142,580,3287,2394,Ne shoul bouch o7 teelh twice & dx,11.69308404,0.883,25845,2282,42,29-06-2026 11:53
+1331,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,55.09335128,0.449,4554,587,3158,2074,the moon kcokdd bnianlt 1ight,40.75163307,0.592,19554,2052,37,29-06-2026 12:02
+1332,USER001,6,My mother cooks delicious food., My mother cooks delicious food,97.74564804,0.023,6324,1269,3239,2005,My mothen Coolcs delcivos Food,39.98388332,0.6,18841,2117,26,28-06-2026 22:45
+1333,USER001,11,The teacher explained the lesson clearly.,,0,1,4114,611,3220,2107,Relate oat #e pEeon clea},8.184548797,0.918,347458,5878,119,29-06-2026 12:00
+1334,USER001,6,We drink clean water.,we drink clean water,97.17505357,0.028,5477,576,2974,1823,we dsmk clean Wuate-,56.94474542,0.431,18913,1695,17,25-06-2026 21:56
+1335,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,100,0,5460,200,3246,2182,The dog barked at the stranger.,100,0,33120,2156,41,29-06-2026 11:32
+1336,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,69.45621134,0.305,4020,1004,3173,2173,The Jankod & the stranger d_,51.2901718,0.487,16399,2103,33,29-06-2026 11:54
+1337,USER001,3,The sun rises in the east.,the sun rises in the east,100,0,3417,4598,3189,1895,TFe Sun in the Jises ea st _,15.42449906,0.846,31182,1865,23,28-06-2026 21:17
+1338,USER001,4,She is reading a story book.,is reading a storybook,0,1,4171,707,3155,2313,Sheis 4 story bsdk recding,0,1,20916,2071,33,29-06-2026 11:51
+1339,USER001,4,She is reading a story book.,is reading a storybook,0.947595205,0.991,3340,650,3185,2118,Sheis 4 story bsdk recding,2.193639218,0.978,22134,2070,32,29-06-2026 11:51
+1340,USER001,13,The moon shines at night.,the moon shines at the night,83.82472064,0.162,4685,1662,3110,1935,lhe moo szines at {6e w8xt,14.23483213,0.858,17591,1649,21,25-06-2026 22:00
+1341,USER001,12,Children love playing in the park.,house playing in the park,0.057970212,0.999,5245,897,3158,1907,Chiltren ke playra _ ih #he Fuk:,0,1,31775,2154,43,29-06-2026 12:01
+1342,USER001,10,Apples are good for health.,apples are good for health,100,0,14032,1496,3082,1867,axe Fon headtb AGxes Id,4.655705056,0.953,20848,1861,22,25-06-2026 21:58
+1343,USER001,15,Open the window slowly.,open the window slowly,100,0,6978,618,3147,2168,Open the window swloy,78.30326663,0.217,20144,1406,20,25-06-2026 22:01
+1344,USER001,14,Fish swim in the river.,fish swim in the river ,100,0,4209,611,2965,2040,Fish Smm in me 5(18,36.59465832,0.634,17374,1390,17,25-06-2026 22:01
+1345,USER001,5,Dogs are loyal animals.,dogs are loyal animals,99.7860303,0.002,10347,200,3021,1713,a2 Joyat Anrmals Dogs,5.438676923,0.946,18834,1710,21,25-06-2026 21:55
+1346,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,67.80245664,0.322,4751,590,3145,2471,Ne shoul bouch o7 teelh twice & dx,5.927976573,0.941,21143,2284,43,29-06-2026 11:53
+1347,USER001,4,Birds fly high in the sky.,birds fly in the sky,34.83166222,0.652,14733,353,3027,1956,Birb Fly High in the sky,31.92220656,0.681,41516,2439,28,25-06-2026 13:08
+1348,USER001,2,I like to play outside.,i like to play outside,95.33621895,0.047,7435,701,3021,2064,Ilke+ Hot ouf side,9.656485073,0.903,22018,1518,31,29-06-2026 11:24
+1349,USER001,1,The cat sat on the mat.,chat sat on the mat,1.002526078,0.99,200,200,60,0,,2.930152034,0.971,200,1,1,25-06-2026 12:48
+1350,USER001,2,I like to play outside.,as efe to play outside,61.17792858,0.388,3718,838,3239,1936,Tlke+o pby Dutside,0,1,20300,1713,25,29-06-2026 11:49
+1351,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,80.61832594,0.194,4123,980,3077,2274,The Iilte ic erk chinldng,17.51639605,0.825,18340,2015,36,29-06-2026 11:53
+1352,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,94.47922223,0.055,3973,509,3267,2164,ncw 'vneyckyf 4or,0,1,69298,3984,76,29-06-2026 12:15
+1353,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,71.54347143,0.285,4000,1071,3297,2219,The Jankod & the stranger d_,49.17524137,0.508,17329,2097,32,29-06-2026 11:54
+1354,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,5940,655,3189,2151,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,29017,3052,52,29-06-2026 12:17
+1355,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,2.530924447,0.975,6119,535,2996,2063,The teachez Sled Happily,53.86295029,0.461,16579,1677,28,25-06-2026 22:02
+1356,USER001,18,He bought a brand new bicycle yesterday.,he got a brand new bicycle yesterday,85.50492108,0.145,5003,1393,3354,2306,#He bochk & band nel bicsle Sest das,11.19074117,0.888,39914,3159,39,29-06-2026 12:10
+1357,USER001,17,Books are our best friends.,these are our best friends,79.47522094,0.205,3308,2921,3260,2033,Books & best Fsiiends,18.33067318,0.817,24784,1968,23,29-06-2026 12:09
+1358,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,7046,1298,2990,1841,She likes to draw flwers,76.39882775,0.236,18018,1768,18,25-06-2026 21:57
+1359,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,0,1,6054,613,3109,1977,The teachez Sled Happily,50.38121816,0.496,20113,1681,29,25-06-2026 22:02
+1360,USER001,3,The sun rises in the east.,the sun rises in the east,96.16920389,0.038,3841,5006,2947,1698,TFe Sun in the Jises ea st _,12.90259045,0.871,34966,1864,29,28-06-2026 21:17
+1361,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,60.4865763,0.395,4591,565,3241,1976,the moon kcokdd bnianlt 1ight,41.8442634,0.582,21330,2054,39,29-06-2026 12:02
+1362,USER001,3,The sun rises in the east.,re theun rises in the east,69.94590697,0.301,4403,868,3226,2368,The suh Bses in -he east,54.97725163,0.45,27575,1819,25,29-06-2026 11:50
+1363,USER001,1,The cat sat on the mat.,the cat sat on the mat,99.4623847,0.005,11160,200,3049,1917,he Sat 0n Mat cc (ne,3.254321461,0.967,22516,1771,20,25-06-2026 21:52
+1364,USER001,2,I like to play outside.,as efe to play outside,59.52301906,0.405,4099,1153,3161,2138,Tlke+o pby Dutside,0,1,16476,1709,24,29-06-2026 11:49
+1365,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,12726,368,3048,1804,hhe sum siiSes in te eost,17.1372462,0.829,25405,2029,24,25-06-2026 21:55
+1366,USER001,5,Dogs are loyal animals.,dogs are loyal animals,100,0,10632,200,3015,1794,a2 Joyat Anrmals Dogs,0,1,20987,1714,17,25-06-2026 21:55
+1367,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,7341,1444,3019,1811,She likes to draw flwers,84.02612452,0.16,18865,1764,18,25-06-2026 21:57
+1368,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,4873,1341,3231,2215,Iha is {x ulosthil Howevs Jrden,6.481377293,0.935,35724,2572,33,29-06-2026 12:11
+1369,USER001,1,,,5.872269043,0.941,4032125073,200,3013,1723,Brrds Fly High 'n the sky,4.327630294,0.957,31937,2231,29,25-06-2026 13:36
+1370,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3449,1770,3071,1742,@e ct sct m the mat,40.37167113,0.596,24407,1625,16,25-06-2026 15:25
+1371,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,0,1,7245,2401,3185,1915,be shbold bwsh &rv teeth ~ice a dy,22.96774055,0.77,20808,2203,30,28-06-2026 22:46
+1372,USER001,1,The cat sat on the mat.,the cat sat on the mat,95.69960991,0.043,10975,200,3004,1973,Fe Cat Sat m the mot,40.53554829,0.595,31797,2403,20,26-06-2026 22:31
+1373,USER001,3,The sun rises in the east.,the sun rises in the east,100,0,4969,705,3079,2253,The Sun rises i east- #he,54.68565314,0.453,24753,1952,32,29-06-2026 11:25
+1374,USER001,6,I like reading books.,i like reading books,100,0,8242,450,3029,2134,Like Jeading booksi,100,0,26642,2008,21,25-06-2026 13:09
+1375,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,3.729174667,0.963,7580,2451,3219,2008,be shbold bwsh &rv teeth ~ice a dy,19.47966614,0.805,18697,2204,27,28-06-2026 22:46
+1376,USER001,12,Children enjoy cartoons.,,0,1,4811323242,1758,3004,1727,Chilbsen erjy Coxtaon],0,1,14027,1337,20,25-06-2026 21:59
+1377,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,64.93574825,0.351,3689,557,3196,2059,the moon kcokdd bnianlt 1ight,42.90183674,0.571,18313,2052,33,29-06-2026 12:02
+1378,USER001,1,The cat sat on the mat.,sat on the mat,1.073563859,0.989,3387,1857,3115,1696,sat on met ,33.17118893,0.668,17722,1143,19,25-06-2026 14:59
+1379,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,95.15699383,0.048,4884,1239,2962,2087,I enjoy drawing beafifu} pickovoi,60.27446949,0.397,20302,2152,34,28-06-2026 22:47
+1380,USER001,17,Books help us learn.,books helps us lrean,48.39040981,0.516,4269543872,200,2999,1828,Bools hel? us leam,29.27267132,0.707,12515,1258,15,25-06-2026 22:02
+1381,USER001,17,Books are our best friends.,these are our best friends,78.38452396,0.216,3418,2929,3223,2118,Books & best Fsiiends,24.48727115,0.755,22679,1969,27,29-06-2026 12:09
+1382,USER001,1,The cat sat on the mat.,the cake set on the mat,67.23194266,0.328,9008,543,2980,2070,ett ston ~e mat The,17.5133818,0.825,23218,1619,27,29-06-2026 11:23
+1383,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,0,1,5321,672,3092,2226,Te Jued oven-he` len fente palsit Lvce,0,1,24433,2648,43,29-06-2026 12:15
+1384,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,4513,2209,3033,2009,hhe cdt Sat 0 mat #he,16.95224006,0.83,29047,1841,18,28-06-2026 22:41
+1385,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,6011,274,3114,2026,cat sat en mat ,41.18023683,0.588,22450,1477,16,25-06-2026 13:39
+1386,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,95.85304852,0.041,13779,381,3108,1933,hhe sum siiSes in te eost,15.32578199,0.847,29433,2030,21,25-06-2026 21:55
+1387,USER001,15,Please close the window gently.,please close the window gently ,100,0,4194,200,3290,1853,please close wednsoa gently ,58.64624405,0.414,22063,2259,37,29-06-2026 12:05
+1388,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0,1,4723,1664,3190,2273,Birds te Flyng (n blue the su8,13.76878215,0.862,25586,2139,32,28-06-2026 22:44
+1389,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4061,499,3219,2280,ncw 'vneyckyf 4or,2.844957026,0.972,77752,3987,78,29-06-2026 12:15
+1390,USER001,1,The cat sat on the mat.,the cat sat on the mat,98.05430878,0.019,12124,200,3171,1896,he Sat 0n Mat cc (ne,2.558668058,0.974,22273,1771,20,25-06-2026 21:52
+1391,USER001,4,She is reading a story book.,is reading a storybook,0,1,3915,733,3184,2296,Sheis 4 story bsdk recding,0,1,24054,2070,36,29-06-2026 11:51
+1392,USER001,15,Please close the window gently.,please close the window gently ,100,0,4794,200,3108,1904,please close wednsoa gently ,59.63355153,0.404,23701,2257,33,29-06-2026 12:05
+1393,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,0,1,5417,642,3050,2107,Te Jued oven-he` len fente palsit Lvce,0,1,25917,2643,41,29-06-2026 12:15
+1394,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,66.00040437,0.34,4326,1007,3150,2205,The Jankod & the stranger d_,52.18651586,0.478,18408,2101,30,29-06-2026 11:54
+1395,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,0,1,7128,2248,3159,1965,be shbold bwsh &rv teeth ~ice a dy,24.32318786,0.757,20637,2205,28,28-06-2026 22:46
+1396,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,60.66607483,0.393,4945,515,3204,1911,the moon kcokdd bnianlt 1ight,43.63537292,0.564,23336,2053,34,29-06-2026 12:02
+1397,USER001,10,Apples are good for health.,apples are good for health,95.48655332,0.045,11328,1239,3114,1862,axe Fon headtb AGxes Id,4.69968294,0.953,21209,1862,21,25-06-2026 21:58
+1398,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0,1,5437,1657,3294,2186,Birds te Flyng (n blue the su8,12.92959473,0.871,18310,2138,33,28-06-2026 22:44
+1399,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,2.27567922,0.977,6088,671,3097,2036,The teachez Sled Happily,56.05575816,0.439,20083,1677,24,25-06-2026 22:02
+1400,USER001,8,We should brush our teeth twice a day.,sounds of shooting,5.902350359,0.941,4793,1196,3229,2261,63 sevj bs *un teekv ~xe 0 8ay,4.595512436,0.954,57151,2040,22,29-06-2026 11:30
+1401,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,66.66569908,0.333,5691,1240,3278,2197,My -islera lgecdf Sngng _ sond?,12.78280262,0.872,27744,3050,45,29-06-2026 12:16
+1402,USER001,12,Children enjoy cartoons.,,6.423516704,0.936,4012191652,1652,2913,2024,Chilbsen erjy Coxtaon],0,1,16205,1340,21,25-06-2026 21:59
+1403,USER001,6,My mother cooks delicious food., My mother cooks delicious food,100,0,5365,1186,3051,1998,My mothen Coolcs delcivos Food,35.50234563,0.645,18946,2117,26,28-06-2026 22:45
+1404,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0,1,5716,1449,2964,2135,Birds te Flyng (n blue the su8,8.673763069,0.913,19974,2141,28,28-06-2026 22:44
+1405,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,3602,420,3160,2162,ncw 'vneyckyf 4or,0,1,73171,3986,76,29-06-2026 12:15
+1406,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,68.73357334,0.313,4214,576,3138,2395,Ne shoul bouch o7 teelh twice & dx,20.04263486,0.8,23916,2284,39,29-06-2026 11:53
+1407,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,98.65438046,0.013,4974,200,3334,2289,The dog barked at the stranger.,93.99065835,0.06,31161,2160,42,29-06-2026 11:32
+1408,USER001,2,I like to play outside.,as efe to play outside,68.18171621,0.318,3307,1004,3203,2128,Tlke+o pby Dutside,0,1,18505,1710,27,29-06-2026 11:49
+1409,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0,1,4240,867,3213,2062,My molee coks delitious food,38.43844427,0.616,22644,2238,33,29-06-2026 11:52
+1410,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,65.66074847,0.343,3786,852,3173,2056,The Jankod & the stranger d_,55.41520193,0.446,17958,2100,34,29-06-2026 11:54
+1411,USER001,4,She is reading a story book.,she is reading a storybook,68.91267268,0.311,5078,200,3271,2089,'c 4 bok She paudina sbrd,2.114486583,0.979,41120,2161,32,29-06-2026 11:26
+1412,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,54.86306719,0.451,4655,565,3296,2269,The cbildnehWou Icugr7d ~he dwi Penic,10.17319913,0.898,37125,3126,42,29-06-2026 12:18
+1413,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,1.581898696,0.984,5663,1549,3275,2266,Birds te Flyng (n blue the su8,14.93306802,0.851,21077,2135,32,28-06-2026 22:44
+1414,USER001,1,The cat sat on the mat.,sat on the mat,2.474140365,0.975,3148,1239,3032,1985,The cat Sat on the Matt,78.09475469,0.219,26422,1814,19,28-06-2026 21:14
+1415,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,99.76160816,0.002,7447,1218,3220,2116,I enjoy drawing beafifu} pickovoi,57.64237265,0.424,20711,2153,32,28-06-2026 22:47
+1416,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,95.46657754,0.045,13706,386,3017,1858,hhe sum siiSes in te eost,17.37770428,0.826,26211,2026,26,25-06-2026 21:55
+1417,USER001,17,Books help us learn.,books helps us lrean,50.83234928,0.492,4311761432,200,2975,1836,Bools hel? us leam,32.96424528,0.67,15025,1257,17,25-06-2026 22:02
+1418,USER001,1,The cat sat on the mat.,chat sat on the mat,1.870879737,0.981,200,200,23,0,,3.517534294,0.965,200,1,1,25-06-2026 12:48
+1419,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,74.36451138,0.256,4176,681,3258,2313,Birds &pe #liggh bhe sKa ~e,10.48331457,0.895,26967,2675,36,29-06-2026 11:52
+1420,USER001,12,Children love playing in the park.,house playing in the park,1.263771077,0.987,5120,829,3169,2298,Chiltren ke playra _ ih #he Fuk:,0,1,29163,2157,43,29-06-2026 12:01
+1421,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0,1,3911,832,3179,2310,My molee coks delitious food,38.87057982,0.611,21765,2236,33,29-06-2026 11:52
+1422,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,3817,1433,3068,2031,kxkz',0,1,20605,987,17,25-06-2026 15:00
+1423,USER001,3,The sun rises in the east., there sun rises in the east,80.64584989,0.194,4582,2563,3120,2155,hhe Sam Sises M lhe easb,0,1,25973,1912,24,28-06-2026 22:43
+1424,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,5688,1222,3232,1978,I enjoy drawing beafifu} pickovoi,63.72299625,0.363,19796,2150,31,28-06-2026 22:47
+1425,USER001,15,Open the window slowly.,open the window slowly,97.68695068,0.023,5999,706,3255,2004,Open the window swloy,85.6073198,0.144,18533,1405,16,25-06-2026 22:01
+1426,USER001,1,The cat sat on the mat.,the cake set on the mat,68.32130955,0.317,8014,536,3033,1975,ett ston ~e mat The,18.67667431,0.813,29117,1625,28,29-06-2026 11:23
+1427,USER001,15,Open the window slowly.,open the window slowly,98.94359271,0.011,5631,613,2989,2096,Open the window swloy,76.85046964,0.231,18138,1402,21,25-06-2026 22:01
+1428,USER001,2,Birds fly high in the sky.,birds fly high in the sky,97.95831878,0.02,4372,1335,3031,1995,kxkz',0,1,21639,989,17,25-06-2026 15:00
+1429,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4378,469,3271,2246,ncw 'vneyckyf 4or,0,1,88362,3983,77,29-06-2026 12:15
+1430,USER001,1,The cat sat on the mat.,the cake set on the mat,63.34669083,0.367,9532,543,3126,2132,ett ston ~e mat The,13.0085342,0.87,27484,1623,26,29-06-2026 11:23
+1431,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,100,0,4550,391,3193,2316,birds are flying dwedsaf seeky,41.17829416,0.588,29303,2907,38,29-06-2026 11:27
+1432,USER001,1,The cat sat on the mat.,the cat sat on the mat,97.14203037,0.029,13332,200,3108,2050,Fe Cat Sat m the mot,52.06112031,0.479,33308,2406,20,26-06-2026 22:31
+1433,USER001,9,The dog barked at the stranger.,dog bird and the stranger,0.233389427,0.998,5047,1744,3224,2067,Dog barked a Che  Stvango Fe,30.78174494,0.692,19443,1998,25,28-06-2026 22:47
+1434,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,58.23803634,0.418,5398,1196,3181,2409,My -islera lgecdf Sngng _ sond?,17.37438529,0.826,23431,3052,44,29-06-2026 12:16
+1435,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,6239,720,3093,2128,Fnesh-fvui an Veaekok MS heahrd Keer,9.72712313,0.903,30445,3056,50,29-06-2026 12:17
+1436,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,11383,200,3013,1899,he Sat 0n Mat cc (ne,0,1,21617,1766,15,25-06-2026 21:52
+1437,USER001,1,The cat sat on the mat.,the cake set on the mat,55.13741876,0.449,8330,502,3018,2058,ett ston ~e mat The,21.08807859,0.789,23391,1619,30,29-06-2026 11:23
+1438,USER001,1,The cat sat on the mat.,the cat sat on the mat,93.69145239,0.063,4304,2376,3214,1957,hhe cdt Sat 0 mat #he,18.7485969,0.813,27788,1841,18,28-06-2026 22:41
+1439,USER001,3,I like reading books.,,0.282093227,0.997,4253500158,1353,3036,1556,I Like 7eading OOlcs,52.49189606,0.475,27101,1687,16,25-06-2026 21:54
+1440,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,95.10036493,0.049,3836,426,3073,2094,ncw 'vneyckyf 4or,0,1,71733,3985,79,29-06-2026 12:15
+1441,USER001,1,The cat sat on the mat.,the cake set on the mat,68.64723447,0.314,9875,600,3062,1985,ett ston ~e mat The,16.91243607,0.831,25312,1624,28,29-06-2026 11:23
+1442,USER001,2,I like to play outside.,i like to play outside,99.65047451,0.003,7500,639,3085,2011,Ilke+ Hot ouf side,0.021058464,1,20302,1517,35,29-06-2026 11:24
+1443,USER001,2,I like to play outside.,as efe to play outside,65.96427164,0.34,3717,1156,3369,2034,Tlke+o pby Dutside,0,1,20244,1709,27,29-06-2026 11:49
+1444,USER001,8,We should brush our teeth twice a day.,sounds of shooting,1.049537886,0.99,4241,1122,3183,2369,63 sevj bs *un teekv ~xe 0 8ay,3.277105456,0.967,61886,2041,22,29-06-2026 11:30
+1445,USER001,14,Fish swim happily in clean water.,swine happily in clear water,0,1,8713,573,3321,2269,Fc sic hefy m club euate,0,1,45807,3026,69,29-06-2026 12:03
+1446,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0,1,5518,1534,3142,2201,Birds te Flyng (n blue the su8,12.79279583,0.872,21856,2136,30,28-06-2026 22:44
+1447,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,5.345590038,0.947,7443,2317,3191,1887,be shbold bwsh &rv teeth ~ice a dy,21.54944797,0.785,18760,2204,29,28-06-2026 22:46
+1448,USER001,2,I like to play outside.,as efe to play outside,60.72899196,0.393,3165,1001,3207,2039,Tlke+o pby Dutside,0.002034752,1,21105,1709,24,29-06-2026 11:49
+1449,USER001,1,The cat sat on the mat.,sat on the mat,7.429242913,0.926,3519,2197,3057,1694,@e ct sct m the mat,36.53732889,0.635,24067,1622,22,25-06-2026 15:25
+1450,USER001,11,The train arrived on time.,the train arrived in time,82.4953692,0.175,4716,200,3110,1943,the train arrived en tame,53.36213624,0.466,20399,1645,22,25-06-2026 21:59
+1451,USER001,15,Please close the window gently.,please close the window gently ,100,0,4580,200,3123,1778,please close wednsoa gently ,56.74600342,0.433,19928,2257,37,29-06-2026 12:05
+1452,USER001,1,The cat sat on the mat.,the cake set on the mat,71.96327598,0.28,8755,547,3145,1876,ett ston ~e mat The,14.92132704,0.851,22471,1623,27,29-06-2026 11:23
+1453,USER001,1,,,0,1,4545295903,207,2928,1682,Brrds Fly High 'n the sky,1.677063879,0.983,29327,2228,29,25-06-2026 13:36
+1454,USER001,2,I like to play outside.,i like to play outside,96.22078709,0.038,4172,2910,2775,1832,I Liketo Play Outside,15.850494,0.841,31026,1765,23,28-06-2026 21:16
+1455,USER001,17,Books are our best friends.,these are our best friends,88.39036987,0.116,3827,3181,3180,1993,Books & best Fsiiends,20.47006974,0.795,21969,1969,23,29-06-2026 12:09
+1456,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,72.16295376,0.278,4065,766,3117,2327,Birds &pe #liggh bhe sKa ~e,6.251921189,0.937,28133,2678,40,29-06-2026 11:52
+1457,USER001,1,The cat sat on the mat.,sat on the mat,1.660809795,0.983,3837,1116,3027,1997,The cat Sat on the Matt,79.82067727,0.202,29688,1814,19,28-06-2026 21:14
+1458,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,11646,204,2922,1960,he Sat 0n Mat cc (ne,3.174164663,0.968,19294,1771,20,25-06-2026 21:52
+1459,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,54.50114859,0.455,4971,575,3122,2118,The cbildnehWou Icugr7d ~he dwi Penic,11.51660753,0.885,34286,3123,42,29-06-2026 12:18
+1460,USER001,3,I like reading books.,,0,1,4128166137,1216,3008,1529,I Like 7eading OOlcs,47.96504499,0.52,20240,1684,19,25-06-2026 21:54
+1461,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,0,1,4965,634,3030,2257,Te Jued oven-he` len fente palsit Lvce,0.679034736,0.993,22352,2646,43,29-06-2026 12:15
+1462,USER001,15,Open the window slowly.,open the window slowly,100,0,5523,662,2947,2044,Open the window swloy,73.33611455,0.267,21634,1403,20,25-06-2026 22:01
+1463,USER001,15,Open the window slowly.,open the window slowly,100,0,4877,641,2952,2034,Open the window swloy,76.45195142,0.235,16418,1406,17,25-06-2026 22:01
+1464,USER001,3,The sun rises in the east.,the sun rises in the east,100,0,5597,723,3068,2292,The Sun rises i east- #he,42.30245607,0.577,28663,1952,29,29-06-2026 11:25
+1465,USER001,7,The little boy is drinking milk.,little boy is drinking milk,0,1,5315,1402,3158,2150,FFe liute by is dsinkig milk,32.03046599,0.68,22517,2096,33,28-06-2026 22:45
+1466,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,64.46963568,0.355,4116,1054,3220,2009,The Jankod & the stranger d_,52.47699412,0.475,21289,2100,35,29-06-2026 11:54
+1467,USER001,14,Fish swim happily in clean water.,swine happily in clear water,0.2861304,0.997,8427,536,3238,2274,Fc sic hefy m club euate,0,1,49366,3025,67,29-06-2026 12:03
+1468,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,6.181394172,0.938,6155,758,3052,1950,The teachez Sled Happily,52.74842677,0.473,20315,1679,28,25-06-2026 22:02
+1469,USER001,3,The sun rises in the east.,re theun rises in the east,67.39518083,0.326,3914,966,3168,2272,The suh Bses in -he east,50.67552579,0.493,21488,1823,27,29-06-2026 11:50
+1470,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,6.722914958,0.933,6603,659,3111,2135,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,32191,3055,51,29-06-2026 12:17
+1471,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,65.38179199,0.346,3780,1081,3284,2157,The Jankod & the stranger d_,45.98403839,0.54,20970,2102,35,29-06-2026 11:54
+1472,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,97.53741772,0.025,4165,446,3189,2242,birds are flying dwedsaf seeky,44.06986643,0.559,33398,2908,39,29-06-2026 11:27
+1473,USER001,11,The train arrived on time.,the train arrived in time,74.25091004,0.257,4208,200,2948,1996,the train arrived en tame,59.94339189,0.401,21028,1643,22,25-06-2026 21:59
+1474,USER001,1,The cat sat on the mat.,the cat sat on the mat,99.82586993,0.002,3728,888,3281,2179,the cat sat in theugdj mette,74.77901901,0.252,28003,2059,38,29-06-2026 11:49
+1475,USER001,1,The cat sat on the mat.,the cake set on the mat,71.92881127,0.281,8716,524,3260,2045,ett ston ~e mat The,10.27950622,0.897,24658,1619,31,29-06-2026 11:23
+1476,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,81.40102559,0.186,3528,820,3123,2180,The Iilte ic erk chinldng,18.46250647,0.815,17232,2020,37,29-06-2026 11:53
+1477,USER001,11,The teacher explained the lesson clearly.,,0,1,4148,693,3068,2301,Relate oat #e pEeon clea},0,1,329977,5878,118,29-06-2026 12:00
+1478,USER001,9,The dog barked at the stranger.,dog bird and the stranger,0,1,5492,1872,3089,2127,Dog barked a Che  Stvango Fe,31.11858146,0.689,16759,1998,26,28-06-2026 22:47
+1479,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,80.8764532,0.191,3617,846,3145,2234,The Iilte ic erk chinldng,8.57181381,0.914,20415,2018,39,29-06-2026 11:53
+1480,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,0.492280391,0.995,6010,601,3048,1945,The teachez Sled Happily,50.48906202,0.495,16536,1679,26,25-06-2026 22:02
+1481,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,11451,1432,2985,1822,Birls Fly ligh m the sty,28.57389043,0.714,25659,2056,26,25-06-2026 21:53
+1482,USER001,4,She is reading a story book.,is reading a storybook,1.409290743,0.986,3859,740,3104,2184,Sheis 4 story bsdk recding,0,1,19369,2069,36,29-06-2026 11:51
+1483,USER001,6,We drink clean water.,we drink clean water,100,0,5667,454,3004,1789,we dsmk clean Wuate-,47.66687199,0.523,17887,1695,19,25-06-2026 21:56
+1484,USER001,17,Books help us learn.,books helps us lrean,47.54032788,0.525,4121853314,200,3110,1766,Bools hel? us leam,18.62501358,0.814,14282,1261,12,25-06-2026 22:02
+1485,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,3.194173627,0.968,4759,598,3085,2167,Te Jued oven-he` len fente palsit Lvce,0,1,26151,2646,45,29-06-2026 12:15
+1486,USER001,6,We drink clean water.,we drink clean water,98.25392028,0.017,6312,515,3140,1831,we dsmk clean Wuate-,48.13373246,0.519,17972,1695,17,25-06-2026 21:56
+1487,USER001,1,The cat sat on the mat.,the cake set on the mat,65.20674601,0.348,7646,586,3250,2049,ett ston ~e mat The,19.74067312,0.803,22595,1625,31,29-06-2026 11:23
+1488,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,85.39009208,0.146,4681,1732,3168,2145,My Father dsrs  uk every K9zinng,42.17947293,0.578,45659,3404,29,29-06-2026 12:08
+1489,USER001,1,The cat sat on the mat.,sat on the mat,3.90894761,0.961,2935,2047,3033,1844,sat on met ,32.04551458,0.68,20533,1143,15,25-06-2026 14:59
+1490,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0,1,4646,1260,3169,2338,63 sevj bs *un teekv ~xe 0 8ay,1.378837205,0.986,61408,2037,27,29-06-2026 11:30
+1491,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,3.352696267,0.966,4847,704,3173,2142,Te Jued oven-he` len fente palsit Lvce,10.70138906,0.893,22761,2645,45,29-06-2026 12:15
+1492,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,63.61727618,0.364,5175,1165,3257,2235,My -islera lgecdf Sngng _ sond?,11.04190934,0.89,27820,3050,43,29-06-2026 12:16
+1493,USER001,2,I like to play outside.,as efe to play outside,65.61818292,0.344,3860,1017,3161,2045,Tlke+o pby Dutside,0.067950321,0.999,16943,1714,29,29-06-2026 11:49
+1494,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3409,1861,2989,1723,sat on met ,31.60638736,0.684,18168,1149,14,25-06-2026 14:59
+1495,USER001,2,I like to play outside.,wefe like to play outside,75.10350744,0.249,5149,1151,3149,1943,I Like k oufsde Play,42.86166832,0.571,51298,1625,22,28-06-2026 22:42
+1496,USER001,2,The cat sat on the mat.,,0,1,1844,200,2654,1678,he &t_ on} tbe mt Sat,0,1,26306,1366,21,25-06-2026 13:04
+1497,USER001,13,The moon shines at night.,the moon shines at the night,82.54432955,0.175,4981,1852,2955,2080,lhe moo szines at {6e w8xt,13.1327596,0.869,17882,1649,21,25-06-2026 22:00
+1498,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,62.0251737,0.38,5090,552,3346,1997,the moon kcokdd bnianlt 1ight,41.1706345,0.588,19764,2051,33,29-06-2026 12:02
+1499,USER001,15,Open the window slowly.,open the window slowly,92.21342668,0.078,6243,644,2865,2078,Open the window swloy,70.56413171,0.294,17234,1407,16,25-06-2026 22:01
+1500,USER001,1,The cat sat on the mat.,the cat sat on the mat,96.55315614,0.034,10783,211,2957,1807,he Sat 0n Mat cc (ne,1.067388316,0.989,23194,1766,20,25-06-2026 21:52
+1501,USER001,1,The cat sat on the mat.,sat on the mat,0.739078988,0.993,3499,2060,3051,1650,sat on met ,46.7088027,0.533,18732,1149,19,25-06-2026 14:59
+1502,USER001,5,Dogs are loyal animals.,dogs are loyal animals,96.80509604,0.032,9898,200,3002,1954,a2 Joyat Anrmals Dogs,1.528287757,0.985,17368,1713,23,25-06-2026 21:55
+1503,USER001,15,Open the window slowly.,open the window slowly,99.9530913,0,7015,658,3050,2059,Open the window swloy,77.83544938,0.222,18143,1404,17,25-06-2026 22:01
+1504,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,67.48078975,0.325,4480,1135,3262,2174,The Jankod & the stranger d_,48.0120148,0.52,19143,2100,36,29-06-2026 11:54
+1505,USER001,12,Children enjoy cartoons.,,0,1,4381543992,2061,2882,1954,Chilbsen erjy Coxtaon],5.041038236,0.95,18893,1340,19,25-06-2026 21:59
+1506,USER001,9,The dog barked at the stranger.,dog bird and the stranger,3.375579679,0.966,4944,1712,3184,2182,Dog barked a Che  Stvango Fe,31.97984163,0.68,20009,2003,24,28-06-2026 22:47
+1507,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4433,443,3156,2287,ncw 'vneyckyf 4or,0,1,67168,3984,78,29-06-2026 12:15
+1508,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,93.6501891,0.063,5187,200,3275,2291,The dog barked at the stranger.,98.39693194,0.016,32174,2156,40,29-06-2026 11:32
+1509,USER001,14,Fish swim happily in clean water.,swine happily in clear water,0,1,7429,544,3348,2293,Fc sic hefy m club euate,1.001134447,0.99,43254,3027,65,29-06-2026 12:03
+1510,USER001,4,She is reading a story book.,is reading a storybook,4.402639582,0.956,3431,825,3194,2367,Sheis 4 story bsdk recding,0.279917411,0.997,22168,2074,35,29-06-2026 11:51
+1511,USER001,3,I like reading books.,,0.448256112,0.996,4192927053,1154,3079,1546,I Like 7eading OOlcs,58.4640131,0.415,23351,1685,22,25-06-2026 21:54
+1512,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,90.30650461,0.097,4199,1494,3299,2216,My Father dsrs  uk every K9zinng,42.7384416,0.573,47330,3401,34,29-06-2026 12:08
+1513,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,98.70084434,0.013,5962,1038,3407,2062,I enjoy doctiog drawing flohfackji,52.3845152,0.476,37106,2595,39,29-06-2026 11:55
+1514,USER001,1,The cat sat on the mat.,sat on the mat,2.874968285,0.971,3492,2205,2959,1770,@e ct sct m the mat,27.30281047,0.727,21378,1624,16,25-06-2026 15:25
+1515,USER001,4,She is reading a story book.,she is reading a storybook,63.7476766,0.363,4555,200,3083,2327,'c 4 bok She paudina sbrd,0,1,39116,2157,31,29-06-2026 11:26
+1516,USER001,1,The cat sat on the mat.,the cat sat on the mat,90.17661415,0.098,3868,2197,3148,1954,hhe cdt Sat 0 mat #he,16.33094234,0.837,26674,1843,19,28-06-2026 22:41
+1517,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0,1,4884,1703,3115,2357,Birds te Flyng (n blue the su8,11.78484446,0.882,21339,2136,28,28-06-2026 22:44
+1518,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,70.25258929,0.297,5937,989,3112,2323,My -islera lgecdf Sngng _ sond?,20.2694319,0.797,27430,3051,45,29-06-2026 12:16
+1519,USER001,7,The boy plays football.,the boys play football,54.42263727,0.456,5195,456,2989,2101,le clay Bofbalt by,0,1,15751,1462,17,25-06-2026 21:56
+1520,USER001,6,I like reading books.,i like reading books,96.7686415,0.032,8390,416,3079,2182,Like Jeading booksi,100,0,26957,2006,21,25-06-2026 13:09
+1521,USER001,17,Books help us learn.,books helps us lrean,46.58805324,0.534,4784163524,200,3173,1729,Bools hel? us leam,37.72663485,0.623,13818,1258,16,25-06-2026 22:02
+1522,USER001,2,I like to play outside.,wefe like to play outside,80.71484985,0.193,5108,1233,3259,1968,I Like k oufsde Play,46.98948347,0.53,53052,1625,24,28-06-2026 22:42
+1523,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,13807,396,2978,1882,hhe sum siiSes in te eost,8.694536882,0.913,29030,2024,22,25-06-2026 21:55
+1524,USER001,5,Dogs are loyal animals.,dogs are loyal animals,92.04806076,0.08,10330,200,3103,1878,a2 Joyat Anrmals Dogs,7.620137116,0.924,17950,1710,18,25-06-2026 21:55
+1525,USER001,6,My mother cooks delicious food., My mother cooks delicious food,96.74771362,0.033,5705,1227,3204,1938,My mothen Coolcs delcivos Food,38.91565304,0.611,19576,2116,31,28-06-2026 22:45
+1526,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,3795,984,3334,2180,the cat sat in theugdj mette,71.74432654,0.283,26919,2061,42,29-06-2026 11:49
+1527,USER001,1,The cat sat on the mat.,sat on the mat,4.601740866,0.954,2926,1946,2983,1760,@e ct sct m the mat,29.18158614,0.708,25032,1622,16,25-06-2026 15:25
+1528,USER001,2,I like to play outside.,i like to play outside,100,0,4791,2406,3057,1829,I Liketo Play Outside,23.66155572,0.763,29317,1761,23,28-06-2026 21:16
+1529,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,100,0,5522,200,3210,2368,The dog barked at the stranger.,100,0,33268,2160,43,29-06-2026 11:32
+1530,USER001,9,My school has a playground.,my school has a playground,92.36905901,0.076,4551,1394,2973,1998,My Sdcal hon & Playgranx .,16.3347986,0.837,20431,1981,22,25-06-2026 21:57
+1531,USER001,2,I like to play outside.,as efe to play outside,60.37422214,0.396,3912,1001,3178,2008,Tlke+o pby Dutside,0,1,19049,1709,29,29-06-2026 11:49
+1532,USER001,1,The cat sat on the mat.,sat on the mat,0.903607873,0.991,2825,2147,2975,1684,@e ct sct m the mat,24.12026709,0.759,25991,1622,20,25-06-2026 15:25
+1533,USER001,15,Please close the window gently.,please close the window gently ,100,0,4597,200,3119,1900,please close wednsoa gently ,49.22300575,0.508,21648,2255,33,29-06-2026 12:05
+1534,USER001,3,I like reading books.,,4.607660174,0.954,4433802133,1207,3000,1583,I Like 7eading OOlcs,47.6777801,0.523,23688,1682,17,25-06-2026 21:54
+1535,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,97.53911085,0.025,4152,466,3308,2116,ncw 'vneyckyf 4or,0,1,85401,3982,78,29-06-2026 12:15
+1536,USER001,12,Children love playing in the park.,house playing in the park,0,1,5154,867,3231,1972,Chiltren ke playra _ ih #he Fuk:,2.10095314,0.979,29681,2151,43,29-06-2026 12:01
+1537,USER001,12,Children enjoy cartoons.,,0,1,4592199898,1918,3048,1850,Chilbsen erjy Coxtaon],0,1,19534,1343,21,25-06-2026 21:59
+1538,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,97.68418451,0.023,5819,1052,3192,2250,I enjoy doctiog drawing flohfackji,59.89631109,0.401,33329,2601,40,29-06-2026 11:55
+1539,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,5081,703,3181,2052,Fnesh-fvui an Veaekok MS heahrd Keer,1.611089912,0.984,27834,3054,51,29-06-2026 12:17
+1540,USER001,3,The sun rises in the east.,re theun rises in the east,69.59956789,0.304,4098,825,3263,2239,The suh Bses in -he east,61.52125451,0.385,26328,1822,25,29-06-2026 11:50
+1541,USER001,6,My mother cooks delicious food.,,0,1,4204274502,200,3091,2461,"""b1achlftpk deieiuus fd coks",2.364401538,0.976,45027,3349,46,29-06-2026 11:28
+1542,USER001,3,I like reading books.,,2.181164608,0.978,5151302873,1208,3022,1784,I Like 7eading OOlcs,48.18668217,0.518,22197,1684,19,25-06-2026 21:54
+1543,USER001,3,The sun rises in the east.,re theun rises in the east,68.74771628,0.313,3629,1027,3267,2202,The suh Bses in -he east,56.11209042,0.439,25877,1818,24,29-06-2026 11:50
+1544,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,12736,415,2976,1923,hhe sum siiSes in te eost,14.37870482,0.856,24929,2028,23,25-06-2026 21:55
+1545,USER001,14,Fish swim happily in clean water.,swine happily in clear water,2.952762373,0.97,8543,542,3308,2149,Fc sic hefy m club euate,1.858001226,0.981,37557,3022,65,29-06-2026 12:03
+1546,USER001,2,I like to play outside.,wefe like to play outside,84.86215621,0.151,5064,1470,2997,1759,I Like k oufsde Play,40.48074133,0.595,50085,1623,26,28-06-2026 22:42
+1547,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,6405,348,2947,1954,cat sat en mat ,46.52088745,0.535,22843,1473,21,25-06-2026 13:39
+1548,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,6199,721,3146,2035,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,24582,3054,46,29-06-2026 12:17
+1549,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,53.47094773,0.465,4092,492,3099,1987,the moon kcokdd bnianlt 1ight,43.11010431,0.569,19269,2048,37,29-06-2026 12:02
+1550,USER001,14,Fish swim happily in clean water.,swine happily in clear water,0,1,7983,576,3238,2169,Fc sic hefy m club euate,1.698485502,0.983,44665,3025,66,29-06-2026 12:03
+1551,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,0,1,6802,2398,3124,2037,be shbold bwsh &rv teeth ~ice a dy,22.44308285,0.776,17627,2207,26,28-06-2026 22:46
+1552,USER001,13,The moon shines at night.,the moon shines at the night,78.81269041,0.212,5084,1727,3104,1929,lhe moo szines at {6e w8xt,23.33427417,0.767,18156,1649,27,25-06-2026 22:00
+1553,USER001,17,Books are our best friends.,these are our best friends,82.4486127,0.176,3600,2674,3273,2239,Books & best Fsiiends,22.75312286,0.772,19657,1968,23,29-06-2026 12:09
+1554,USER001,11,The train arrived on time.,the train arrived in time,84.53757956,0.155,4141,200,2986,2064,the train arrived en tame,56.39428702,0.436,18924,1644,24,25-06-2026 21:59
+1555,USER001,3,I like reading books.,,9.340170793,0.907,4520269903,1216,3208,1546,I Like 7eading OOlcs,55.30041005,0.447,21351,1683,20,25-06-2026 21:54
+1556,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,60.54590866,0.395,4450,528,3225,2083,the moon kcokdd bnianlt 1ight,34.51556519,0.655,21045,2050,33,29-06-2026 12:02
+1557,USER001,4,She is reading a story book.,she is reading a storybook,60.27620877,0.397,5589,200,3019,2232,'c 4 bok She paudina sbrd,4.530733128,0.955,34540,2160,36,29-06-2026 11:26
+1558,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,91.34841839,0.087,4350,1571,3237,2192,My Father dsrs  uk every K9zinng,42.20647247,0.578,45841,3400,33,29-06-2026 12:08
+1559,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,0,1,5565,641,3028,1915,The teachez Sled Happily,48.25388186,0.517,19869,1679,30,25-06-2026 22:02
+1560,USER001,6,My mother cooks delicious food., My mother cooks delicious food,100,0,7329,1448,3127,1869,My mothen Coolcs delcivos Food,38.34792026,0.617,21347,2121,32,28-06-2026 22:45
+1561,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,6120,336,2919,2069,cat sat en mat ,53.7988048,0.462,23424,1473,16,25-06-2026 13:39
+1562,USER001,4,She is reading a story book.,is reading a storybook,0,1,3748,773,3317,2288,Sheis 4 story bsdk recding,0,1,18806,2072,30,29-06-2026 11:51
+1563,USER001,11,The teacher explained the lesson clearly.,,0,1,4060,686,3299,2191,Relate oat #e pEeon clea},11.1629517,0.888,302923,5884,116,29-06-2026 12:00
+1564,USER001,6,My mother cooks delicious food., My mother cooks delicious food,96.46043665,0.035,6167,1302,3121,1865,My mothen Coolcs delcivos Food,36.81907471,0.632,21157,2122,28,28-06-2026 22:45
+1565,USER001,13,The moon shines at night.,the moon shines at the night,81.62979064,0.184,5035,1918,2945,2107,lhe moo szines at {6e w8xt,24.49834698,0.755,17078,1651,26,25-06-2026 22:00
+1566,USER001,2,I like to play outside.,as efe to play outside,61.45480424,0.385,3928,1141,3182,1991,Tlke+o pby Dutside,0,1,20357,1711,29,29-06-2026 11:49
+1567,USER001,13,The moon shines at night.,the moon shines at the night,78.21431639,0.218,4928,1898,2786,1912,lhe moo szines at {6e w8xt,18.42519133,0.816,16646,1646,26,25-06-2026 22:00
+1568,USER001,12,Children enjoy cartoons.,,1.321428047,0.987,4568790444,1885,2936,2030,Chilbsen erjy Coxtaon],0,1,19492,1338,22,25-06-2026 21:59
+1569,USER001,12,Children love playing in the park.,house playing in the park,0,1,5110,807,3194,1994,Chiltren ke playra _ ih #he Fuk:,0,1,27312,2151,45,29-06-2026 12:01
+1570,USER001,11,The train arrived on time.,the train arrived in time,80.30176451,0.197,4117,200,3074,2015,the train arrived en tame,61.59183937,0.384,16080,1644,23,25-06-2026 21:59
+1571,USER001,9,My school has a playground.,my school has a playground,93.4871606,0.065,5297,1389,3114,1835,My Sdcal hon & Playgranx .,19.12997887,0.809,21921,1980,22,25-06-2026 21:57
+1572,USER001,2,I like to play outside.,wefe like to play outside,74.97649461,0.25,6048,1385,3175,1932,I Like k oufsde Play,40.16735402,0.598,47835,1623,22,28-06-2026 22:42
+1573,USER001,15,Please close the window gently.,please close the window gently ,100,0,4330,200,3086,1884,please close wednsoa gently ,58.2075064,0.418,24037,2257,32,29-06-2026 12:05
+1574,USER001,3,I like reading books.,,2.522395112,0.975,4247943074,1358,2930,1635,I Like 7eading OOlcs,51.36241967,0.486,24577,1682,17,25-06-2026 21:54
+1575,USER001,1,The cat sat on the mat.,the cat sat on the mat,99.06835112,0.009,3665,837,3114,2189,the cat sat in theugdj mette,69.55570936,0.304,26838,2065,37,29-06-2026 11:49
+1576,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,12043,200,3038,1806,he Sat 0n Mat cc (ne,4.497940834,0.955,23615,1767,15,25-06-2026 21:52
+1577,USER001,15,Please close the window gently.,please close the window gently ,100,0,3916,200,3241,2021,please close wednsoa gently ,62.37429617,0.376,20617,2258,35,29-06-2026 12:05
+1578,USER001,4,She is reading a story book.,she is reading a storybook,68.71956117,0.313,4966,200,3093,2315,'c 4 bok She paudina sbrd,0,1,34109,2162,37,29-06-2026 11:26
+1579,USER001,3,The sun rises in the east.,re theun rises in the east,63.6887059,0.363,3431,950,3167,2207,The suh Bses in -he east,48.20607586,0.518,19022,1822,24,29-06-2026 11:50
+1580,USER001,6,My mother cooks delicious food.,,0,1,3969022277,200,3114,2504,"""b1achlftpk deieiuus fd coks",0.799419008,0.992,39806,3354,43,29-06-2026 11:28
+1581,USER001,1,The cat sat on the mat.,chat sat on the mat,0,1,200,200,239,11,,4.762447618,0.952,200,1,2,25-06-2026 12:48
+1582,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,4100,1436,2971,1953,kxkz',2.974973881,0.97,21104,985,19,25-06-2026 15:00
+1583,USER001,2,I like to play outside.,as efe to play outside,69.92004498,0.301,3529,923,3262,2128,Tlke+o pby Dutside,2.479855089,0.975,19019,1712,29,29-06-2026 11:49
+1584,USER001,3,The sun rises in the east.,the sun rises in the east,95.14870131,0.049,4603,566,3057,2354,The Sun rises i east- #he,48.15571982,0.518,26693,1955,32,29-06-2026 11:25
+1585,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,4.572531127,0.954,6499,696,2960,2063,The teachez Sled Happily,50.35980395,0.496,17926,1681,29,25-06-2026 22:02
+1586,USER001,2,I like to play outside.,i like to play outside,100,0,6553,676,3092,2060,Ilke+ Hot ouf side,0,1,19152,1517,33,29-06-2026 11:24
+1587,USER001,4,She is reading a story book.,is reading a storybook,0.561973083,0.994,4046,669,3275,2429,Sheis 4 story bsdk recding,0.332609782,0.997,19608,2072,35,29-06-2026 11:51
+1588,USER001,2,I like to play outside.,i like to play outside,99.83208931,0.002,3920,2749,3012,1841,I Liketo Play Outside,21.44296948,0.786,29239,1763,24,28-06-2026 21:16
+1589,USER001,2,I like to play outside.,as efe to play outside,57.37586801,0.426,3557,1073,3205,2058,Tlke+o pby Dutside,0,1,18144,1714,24,29-06-2026 11:49
+1590,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,48.98657012,0.51,3810,919,3235,2741,@e Imre- 1S dsinbng ~l bouy,0,1,24195,1709,28,29-06-2026 11:29
+1591,USER001,6,My mother cooks delicious food.,,2.677842473,0.973,4817935462,200,2987,2532,"""b1achlftpk deieiuus fd coks",0,1,41656,3352,43,29-06-2026 11:28
+1592,USER001,18,He bought a brand new bicycle yesterday.,he got a brand new bicycle yesterday,90.32015659,0.097,4675,1367,3286,2299,#He bochk & band nel bicsle Sest das,16.25864817,0.837,36448,3159,40,29-06-2026 12:10
+1593,USER001,4,She is reading a story book.,she is reading a story book,100,0,4619,1517,3045,2196, She is geadvg & stry book,51.05557573,0.489,26857,1907,22,28-06-2026 22:44
+1594,USER001,13,The moon shines at night.,the moon shines at the night,75.0758773,0.249,4886,1827,2991,2070,lhe moo szines at {6e w8xt,25.17316467,0.748,18990,1648,22,25-06-2026 22:00
+1595,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,5619,750,3193,2264,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,33100,3053,46,29-06-2026 12:17
+1596,USER001,2,I like to play outside.,i like to play outside,100,0,4674,2983,3094,1652,I Liketo Play Outside,30.74636973,0.693,28161,1764,25,28-06-2026 21:16
+1597,USER001,13,The moon shines at night.,the moon shines at the night,80.33764447,0.197,4487,1825,2953,2077,lhe moo szines at {6e w8xt,22.68635576,0.773,17726,1645,21,25-06-2026 22:00
+1598,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3269,2031,3034,1756,@e ct sct m the mat,28.24124875,0.718,26712,1628,17,25-06-2026 15:25
+1599,USER001,6,I like reading books.,i like reading books,100,0,7951,376,3093,2245,Like Jeading booksi,100,0,24870,2006,24,25-06-2026 13:09
+1600,USER001,1,,,0,1,4580519147,210,2924,1570,Brrds Fly High 'n the sky,0.713005202,0.993,31544,2229,27,25-06-2026 13:36
+1601,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,13469,426,2953,1779,hhe sum siiSes in te eost,15.43489337,0.846,30227,2030,21,25-06-2026 21:55
+1602,USER001,1,The cat sat on the mat.,chat sat on the mat,0,1,200,200,0,0,,0,1,200,1,3,25-06-2026 12:48
+1603,USER001,11,The train arrived on time.,the train arrived in time,79.80361418,0.202,3966,200,3078,1944,the train arrived en tame,61.39630587,0.386,20408,1646,24,25-06-2026 21:59
+1604,USER001,11,The train arrived on time.,the train arrived in time,85.90048342,0.141,4572,200,3090,1950,the train arrived en tame,60.4240831,0.396,20162,1641,21,25-06-2026 21:59
+1605,USER001,14,Fish swim happily in clean water.,swine happily in clear water,3.252409514,0.967,6885,681,3279,1996,Fc sic hefy m club euate,4.283943261,0.957,44180,3022,67,29-06-2026 12:03
+1606,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,96.1298061,0.039,3924,480,3033,2187,ncw 'vneyckyf 4or,0,1,74370,3983,74,29-06-2026 12:15
+1607,USER001,1,,,1.453765186,0.985,4550377397,200,2964,1730,Brrds Fly High 'n the sky,2.004178057,0.98,32068,2228,29,25-06-2026 13:36
+1608,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,2.268831725,0.977,5454,1642,3176,2145,Birds te Flyng (n blue the su8,13.07072372,0.869,20325,2138,32,28-06-2026 22:44
+1609,USER001,12,Children love playing in the park.,house playing in the park,6.313528654,0.937,5499,870,3198,2044,Chiltren ke playra _ ih #he Fuk:,0,1,31836,2151,40,29-06-2026 12:01
+1610,USER001,3,I like reading books.,,0,1,4346865891,1282,2945,1647,I Like 7eading OOlcs,39.15070917,0.608,19194,1683,19,25-06-2026 21:54
+1611,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,62.5049238,0.375,4810,578,3314,2435,Ne shoul bouch o7 teelh twice & dx,15.32339213,0.847,24803,2285,41,29-06-2026 11:53
+1612,USER001,10,Apples are good for health.,apples are good for health,98.72363537,0.013,13469,1474,3062,2060,axe Fon headtb AGxes Id,0,1,19798,1862,24,25-06-2026 21:58
+1613,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,3349,862,3293,2259,the cat sat in theugdj mette,74.17714204,0.258,29058,2062,42,29-06-2026 11:49
+1614,USER001,2,The cat sat on the mat.,,1.658697011,0.983,2098,200,2750,1514,he &t_ on} tbe mt Sat,0,1,23807,1364,24,25-06-2026 13:04
+1615,USER001,15,Please close the window gently.,please close the window gently ,100,0,4681,200,3231,1933,please close wednsoa gently ,62.40438022,0.376,22097,2260,33,29-06-2026 12:05
+1616,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,0,1,7798,1916,3135,1940,be shbold bwsh &rv teeth ~ice a dy,29.40216464,0.706,19965,2209,29,28-06-2026 22:46
+1617,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,6476,347,3010,2138,cat sat en mat ,54.34336334,0.457,25862,1474,18,25-06-2026 13:39
+1618,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,58.53749291,0.415,5029,609,3168,2217,The cbildnehWou Icugr7d ~he dwi Penic,16.26409871,0.837,39274,3122,43,29-06-2026 12:18
+1619,USER001,1,The cat sat on the mat.,sat on the mat,5.787048265,0.942,3026,2040,2982,1767,sat on met ,31.40421957,0.686,17249,1149,17,25-06-2026 14:59
+1620,USER001,4,She is reading a story book.,she is reading a storybook,65.35388302,0.346,4582,200,3145,2281,'c 4 bok She paudina sbrd,0.413723632,0.996,31363,2158,34,29-06-2026 11:26
+1621,USER001,2,Birds fly high in the sky.,birds fly high in the sky,95.43265993,0.046,10842,1561,3133,1704,Birls Fly ligh m the sty,30.88616509,0.691,26698,2054,26,25-06-2026 21:53
+1622,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,1.811995584,0.982,5497,1243,3119,2148,Iha is {x ulosthil Howevs Jrden,0,1,36810,2570,38,29-06-2026 12:11
+1623,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,68.03030177,0.32,4930,1212,2986,2219,My -islera lgecdf Sngng _ sond?,15.37655791,0.846,24759,3054,44,29-06-2026 12:16
+1624,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,6215,751,3107,2191,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,31247,3053,50,29-06-2026 12:17
+1625,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0,1,4104,819,3258,2200,My molee coks delitious food,38.61468015,0.614,22273,2238,31,29-06-2026 11:52
+1626,USER001,14,Fish swim happily in clean water.,swine happily in clear water,5.406253027,0.946,7110,616,3345,1953,Fc sic hefy m club euate,0,1,40524,3026,68,29-06-2026 12:03
+1627,USER001,2,I like to play outside.,i like to play outside,95.53716804,0.045,7817,839,3084,2030,Ilke+ Hot ouf side,0.798184911,0.992,22673,1514,36,29-06-2026 11:24
+1628,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,55.55567535,0.444,4163,481,3326,1880,the moon kcokdd bnianlt 1ight,38.01640744,0.62,19117,2048,33,29-06-2026 12:02
+1629,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,1.157868959,0.988,5861,621,3110,1772,The teachez Sled Happily,50.94525014,0.491,15262,1677,29,25-06-2026 22:02
+1630,USER001,12,Children love playing in the park.,house playing in the park,0,1,5229,868,3163,2072,Chiltren ke playra _ ih #he Fuk:,3.263734673,0.967,28585,2156,42,29-06-2026 12:01
+1631,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,3.406762507,0.966,5467,677,3162,2073,The teachez Sled Happily,49.52012337,0.505,18887,1679,26,25-06-2026 22:02
+1632,USER001,4,She is reading a story book.,is reading a storybook,0,1,3508,918,3157,2244,Sheis 4 story bsdk recding,1.020589261,0.99,21040,2073,34,29-06-2026 11:51
+1633,USER001,3,The sun rises in the east.,re theun rises in the east,66.97116529,0.33,4189,932,3170,2310,The suh Bses in -he east,50.10214532,0.499,29776,1822,26,29-06-2026 11:50
+1634,USER001,9,The dog barked at the stranger.,dog bird and the stranger,0,1,5034,1636,3217,2012,Dog barked a Che  Stvango Fe,33.93227679,0.661,17546,2002,29,28-06-2026 22:47
+1635,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4461,438,3122,2071,ncw 'vneyckyf 4or,0,1,83989,3984,73,29-06-2026 12:15
+1636,USER001,2,I like to play outside.,as efe to play outside,60.61194038,0.394,3537,1067,3180,2123,Tlke+o pby Dutside,0,1,21952,1709,30,29-06-2026 11:49
+1637,USER001,7,The little boy is drinking milk.,little boy is drinking milk,0,1,4779,1282,2996,2291,FFe liute by is dsinkig milk,37.05068648,0.629,20793,2092,28,28-06-2026 22:45
+1638,USER001,6,We drink clean water.,we drink clean water,94.979761,0.05,5845,502,2836,1756,we dsmk clean Wuate-,48.10062634,0.519,17994,1700,19,25-06-2026 21:56
+1639,USER001,17,Books help us learn.,books helps us lrean,51.80504859,0.482,4143409409,200,3132,1904,Bools hel? us leam,26.60139292,0.734,11213,1262,15,25-06-2026 22:02
+1640,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,6.953044021,0.93,6918,596,3043,2044,The teachez Sled Happily,54.53484442,0.455,18211,1679,28,25-06-2026 22:02
+1641,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3780,1991,3085,1775,sat on met ,41.27594866,0.587,20605,1149,16,25-06-2026 14:59
+1642,USER001,13,The moon shines at night.,the moon shines at the night,89.06078508,0.109,4374,1772,3008,2041,lhe moo szines at {6e w8xt,22.75240603,0.772,17530,1649,27,25-06-2026 22:00
+1643,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3582,1163,2942,1882,The cat Sat on the Matt,81.76345216,0.182,27068,1820,21,28-06-2026 21:14
+1644,USER001,6,My mother cooks delicious food., My mother cooks delicious food,97.92188549,0.021,6612,1246,3069,1804,My mothen Coolcs delcivos Food,39.09608381,0.609,19247,2117,31,28-06-2026 22:45
+1645,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3568,2102,2953,1838,@e ct sct m the mat,29.24336801,0.708,24877,1622,16,25-06-2026 15:25
+1646,USER001,4,She is reading a story book.,is reading a storybook,0,1,4115,768,3225,2262,Sheis 4 story bsdk recding,0,1,20326,2068,32,29-06-2026 11:51
+1647,USER001,6,I like reading books.,i like reading books,98.38420287,0.016,7882,370,3169,2007,Like Jeading booksi,100,0,24078,2008,21,25-06-2026 13:09
+1648,USER001,4,Birds fly high in the sky.,birds fly in the sky,29.32476691,0.707,16496,334,2989,1821,Birb Fly High in the sky,31.61887728,0.684,42332,2435,28,25-06-2026 13:08
+1649,USER001,4,Birds fly high in the sky.,birds fly in the sky,31.50870349,0.685,14464,298,3076,1859,Birb Fly High in the sky,31.32516895,0.687,39948,2438,24,25-06-2026 13:08
+1650,USER001,5,Dogs are loyal animals.,dogs are loyal animals,96.17301955,0.038,10594,200,2970,1805,a2 Joyat Anrmals Dogs,0.181188195,0.998,18531,1709,20,25-06-2026 21:55
+1651,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,4074,2142,3045,1886,hhe cdt Sat 0 mat #he,13.83477528,0.862,30502,1846,20,28-06-2026 22:41
+1652,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,66.16760819,0.338,4164,1057,3147,2163,The Jankod & the stranger d_,44.2855,0.557,18924,2099,33,29-06-2026 11:54
+1653,USER001,2,I like to play outside.,wefe like to play outside,85.94016391,0.141,5416,1396,3140,1984,I Like k oufsde Play,37.16060466,0.628,48915,1628,22,28-06-2026 22:42
+1654,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0.485638062,0.995,5505,667,3102,2241,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,31314,3056,51,29-06-2026 12:17
+1655,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,86.00330174,0.14,3828,874,3218,2090,The Iilte ic erk chinldng,21.5352263,0.785,21821,2015,37,29-06-2026 11:53
+1656,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,69.52028207,0.305,3834,788,3267,2218,Birds &pe #liggh bhe sKa ~e,15.61700972,0.844,25606,2679,40,29-06-2026 11:52
+1657,USER001,2,I like to play outside.,i like to play outside,99.80607022,0.002,4204,2858,2987,1766,I Liketo Play Outside,22.65573388,0.773,29109,1762,22,28-06-2026 21:16
+1658,USER001,12,Children enjoy cartoons.,,0,1,4585743654,2026,3005,2022,Chilbsen erjy Coxtaon],0,1,16948,1343,24,25-06-2026 21:59
+1659,USER001,2,I like to play outside.,i like to play outside,100,0,6810,742,3180,2058,Ilke+ Hot ouf side,4.15847109,0.958,19611,1517,30,29-06-2026 11:24
+1660,USER001,17,Books are our best friends.,these are our best friends,87.81044382,0.122,3794,3270,3110,1815,Books & best Fsiiends,13.15391813,0.868,23771,1968,26,29-06-2026 12:09
+1661,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0.791373092,0.992,4838,1580,3177,2277,Birds te Flyng (n blue the su8,13.41594771,0.866,22697,2138,27,28-06-2026 22:44
+1662,USER001,3,I like reading books.,,0.224833063,0.998,4152344565,1199,2923,1742,I Like 7eading OOlcs,51.96547662,0.48,20312,1684,20,25-06-2026 21:54
+1663,USER001,7,The boy plays football.,the boys play football,50.17449983,0.498,5099,501,2966,1962,le clay Bofbalt by,0,1,16196,1462,17,25-06-2026 21:56
+1664,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,9172,1205,3000,1862,She likes to draw flwers,78.49314715,0.215,16545,1766,21,25-06-2026 21:57
+1665,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,12332,200,2900,1954,Fe Cat Sat m the mot,47.75538683,0.522,34226,2404,20,26-06-2026 22:31
+1666,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,9.952310525,0.9,4663,686,3174,2274,Te Jued oven-he` len fente palsit Lvce,6.915442431,0.931,27072,2645,43,29-06-2026 12:15
+1667,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,4.17701271,0.958,5212,1158,3249,2181,Iha is {x ulosthil Howevs Jrden,0,1,37475,2575,36,29-06-2026 12:11
+1668,USER001,3,I like reading books.,,0,1,4214134164,1295,3026,1621,I Like 7eading OOlcs,48.72149151,0.513,25500,1682,19,25-06-2026 21:54
+1669,USER001,3,The sun rises in the east.,re theun rises in the east,61.41638311,0.386,3704,852,3242,2128,The suh Bses in -he east,48.56875794,0.514,22581,1823,29,29-06-2026 11:50
+1670,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,0,1,5655,646,3108,2010,The teachez Sled Happily,54.45724937,0.455,19947,1682,29,25-06-2026 22:02
+1671,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,0,1,6125,678,3079,1911,The teachez Sled Happily,54.77153867,0.452,22575,1682,29,25-06-2026 22:02
+1672,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,3956,2477,3077,1976,hhe cdt Sat 0 mat #he,9.649667491,0.904,29048,1842,23,28-06-2026 22:41
+1673,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0,1,4669,1241,3235,2346,63 sevj bs *un teekv ~xe 0 8ay,0.987764982,0.99,65908,2040,25,29-06-2026 11:30
+1674,USER001,6,I like reading books.,i like reading books,100,0,8409,383,2810,2186,Like Jeading booksi,100,0,24675,2009,22,25-06-2026 13:09
+1675,USER001,6,We drink clean water.,we drink clean water,90.8123082,0.092,6278,506,3061,1887,we dsmk clean Wuate-,48.37338656,0.516,19460,1698,16,25-06-2026 21:56
+1676,USER001,6,My mother cooks delicious food.,,3.369895953,0.966,4433193948,200,3127,2507,"""b1achlftpk deieiuus fd coks",3.259473064,0.967,39816,3354,46,29-06-2026 11:28
+1677,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4601,448,3149,2233,ncw 'vneyckyf 4or,0,1,78151,3988,76,29-06-2026 12:15
+1678,USER001,5,Dogs are loyal animals.,dogs are loyal animals,100,0,10174,200,3055,1726,a2 Joyat Anrmals Dogs,6.36600612,0.936,20073,1713,21,25-06-2026 21:55
+1679,USER001,2,I like to play outside.,i like to play outside,97.56017066,0.024,4156,3263,3042,1770,I Liketo Play Outside,20.06823513,0.799,27958,1763,23,28-06-2026 21:16
+1680,USER001,6,My mother cooks delicious food.,,0,1,4336866679,200,3013,2552,"""b1achlftpk deieiuus fd coks",0,1,40387,3349,41,29-06-2026 11:28
+1681,USER001,10,Apples are good for health.,apples are good for health,100,0,11359,1311,3002,1796,axe Fon headtb AGxes Id,6.455630524,0.935,19280,1864,20,25-06-2026 21:58
+1682,USER001,4,She is reading a story book.,she is reading a storybook,60.79161957,0.392,4907,200,3142,2208,'c 4 bok She paudina sbrd,0,1,34931,2161,33,29-06-2026 11:26
+1683,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,43.51381974,0.565,4712,972,3048,2740,@e Imre- 1S dsinbng ~l bouy,0,1,23348,1708,26,29-06-2026 11:29
+1684,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,54.96329098,0.45,5064,543,3274,1917,the moon kcokdd bnianlt 1ight,33.55091054,0.664,24333,2052,33,29-06-2026 12:02
+1685,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,4714,1317,3313,2127,Iha is {x ulosthil Howevs Jrden,3.979383377,0.96,40483,2575,33,29-06-2026 12:11
+1686,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,100,0,5100,200,3291,2362,The dog barked at the stranger.,100,0,32957,2155,43,29-06-2026 11:32
+1687,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,98.78499984,0.012,5206,200,3222,2311,The dog barked at the stranger.,98.44209934,0.016,29117,2158,43,29-06-2026 11:32
+1688,USER001,13,The moon shines at night.,the moon shines at the night,81.25333888,0.187,4389,1776,3050,2031,lhe moo szines at {6e w8xt,19.68228546,0.803,15778,1646,24,25-06-2026 22:00
+1689,USER001,2,The cat sat on the mat.,,1.533060696,0.985,2297,200,2561,1736,he &t_ on} tbe mt Sat,0,1,30635,1363,24,25-06-2026 13:04
+1690,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0.368084685,0.996,4477,1240,3213,2029,Iha is {x ulosthil Howevs Jrden,0.941592225,0.991,29802,2571,32,29-06-2026 12:11
+1691,USER001,2,I like to play outside.,as efe to play outside,63.81672139,0.362,3528,1044,3056,2065,Tlke+o pby Dutside,0,1,18995,1711,30,29-06-2026 11:49
+1692,USER001,6,My mother cooks delicious food.,,0.721595304,0.993,4989252856,200,3071,2494,"""b1achlftpk deieiuus fd coks",1.727699611,0.983,35791,3351,41,29-06-2026 11:28
+1693,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,72.3627189,0.276,5218,1330,3232,2299,My -islera lgecdf Sngng _ sond?,13.78978692,0.862,25068,3053,45,29-06-2026 12:16
+1694,USER001,3,The sun rises in the east.,re theun rises in the east,59.69019705,0.403,3364,939,3222,2065,The suh Bses in -he east,46.70091923,0.533,22057,1818,27,29-06-2026 11:50
+1695,USER001,5,Dogs are loyal animals.,dogs are loyal animals,99.5147241,0.005,10456,200,3055,1626,a2 Joyat Anrmals Dogs,0,1,19315,1709,18,25-06-2026 21:55
+1696,USER001,9,My school has a playground.,my school has a playground,97.62689335,0.024,5204,1332,2961,1807,My Sdcal hon & Playgranx .,17.07628739,0.829,21764,1981,22,25-06-2026 21:57
+1697,USER001,3,The sun rises in the east.,the sun rises in the east,95.69396586,0.043,5565,636,3175,2240,The Sun rises i east- #he,45.09564776,0.549,21506,1952,29,29-06-2026 11:25
+1698,USER001,2,Birds fly high in the sky.,birds fly high in the sky,97.01594342,0.03,4876,1461,3030,1941,kxkz',5.637907366,0.944,19940,984,17,25-06-2026 15:00
+1699,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,96.44147399,0.036,12428,348,2989,1912,hhe sum siiSes in te eost,20.55408117,0.794,27005,2030,23,25-06-2026 21:55
+1700,USER001,15,Open the window slowly.,open the window slowly,100,0,6786,750,2991,2185,Open the window swloy,78.3694389,0.216,20067,1405,17,25-06-2026 22:01
+1701,USER001,11,The train arrived on time.,the train arrived in time,79.65574698,0.203,3983,200,2980,1960,the train arrived en tame,55.453685,0.445,19794,1644,24,25-06-2026 21:59
+1702,USER001,3,I like reading books.,,0,1,4367187349,1078,2970,1720,I Like 7eading OOlcs,54.92640806,0.451,20385,1684,22,25-06-2026 21:54
+1703,USER001,6,My mother cooks delicious food., My mother cooks delicious food,100,0,5063,1255,3026,1908,My mothen Coolcs delcivos Food,38.18746761,0.618,19724,2119,32,28-06-2026 22:45
+1704,USER001,2,The cat sat on the mat.,,0,1,1792,200,2659,1582,he &t_ on} tbe mt Sat,0,1,25369,1365,19,25-06-2026 13:04
+1705,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,75.42999494,0.246,4717,715,3174,2307,Birds &pe #liggh bhe sKa ~e,14.84267557,0.852,27886,2679,37,29-06-2026 11:52
+1706,USER001,15,Please close the window gently.,please close the window gently ,98.65452519,0.013,4690,200,3116,2113,please close wednsoa gently ,59.91378195,0.401,19565,2258,38,29-06-2026 12:05
+1707,USER001,4,She is reading a story book.,is reading a storybook,0,1,3721,738,3052,2420,Sheis 4 story bsdk recding,4.87455588,0.951,19284,2071,34,29-06-2026 11:51
+1708,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4620,529,3156,2080,ncw 'vneyckyf 4or,5.977586324,0.94,74517,3982,77,29-06-2026 12:15
+1709,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,3.163287284,0.968,6105,617,2940,2099,The teachez Sled Happily,56.68466183,0.433,14520,1678,29,25-06-2026 22:02
+1710,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,88.66666501,0.113,3948,1309,3096,2091,My Father dsrs  uk every K9zinng,40.52421316,0.595,60329,3404,31,29-06-2026 12:08
+1711,USER001,11,The teacher explained the lesson clearly.,,10.38860989,0.896,4208,670,3137,2214,Relate oat #e pEeon clea},0.515735079,0.995,331364,5882,117,29-06-2026 12:00
+1712,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,100,0,4929,435,3190,2289,birds are flying dwedsaf seeky,46.99238103,0.53,34772,2907,40,29-06-2026 11:27
+1713,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,100,0,5231,372,3130,2324,birds are flying dwedsaf seeky,42.46558584,0.575,35250,2908,42,29-06-2026 11:27
+1714,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,4809,1335,3212,2189,Iha is {x ulosthil Howevs Jrden,0,1,32954,2575,33,29-06-2026 12:11
+1715,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,12530,1372,3030,1681,Birls Fly ligh m the sty,25.23595794,0.748,30757,2056,24,25-06-2026 21:53
+1716,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,64.43914929,0.356,4401,1175,3252,2137,The Jankod & the stranger d_,45.58686127,0.544,18067,2098,34,29-06-2026 11:54
+1717,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,3980,460,3140,2273,ncw 'vneyckyf 4or,0,1,76472,3987,78,29-06-2026 12:15
+1718,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,13657,200,3085,1963,Fe Cat Sat m the mot,52.45676125,0.475,32400,2404,19,26-06-2026 22:31
+1719,USER001,3,The sun rises in the east.,the sun rises in the east,97.25106457,0.027,5011,622,3079,2477,The Sun rises i east- #he,53.73488966,0.463,24405,1952,29,29-06-2026 11:25
+1720,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,10765,200,3092,1833,he Sat 0n Mat cc (ne,7.416992385,0.926,22419,1772,17,25-06-2026 21:52
+1721,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,60.26044861,0.397,4084,529,3358,1970,the moon kcokdd bnianlt 1ight,41.68650857,0.583,19162,2050,33,29-06-2026 12:02
+1722,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,96.97293564,0.03,4796,462,3197,2276,birds are flying dwedsaf seeky,45.87573754,0.541,34076,2906,42,29-06-2026 11:27
+1723,USER001,3,The sun rises in the east.,the sun rises in the east,96.16782104,0.038,5748,619,3217,2377,The Sun rises i east- #he,50.12890815,0.499,25581,1951,34,29-06-2026 11:25
+1724,USER001,15,Please close the window gently.,please close the window gently ,99.39561963,0.006,4826,200,3245,1806,please close wednsoa gently ,58.78634903,0.412,22233,2259,38,29-06-2026 12:05
+1725,USER001,2,I like to play outside.,wefe like to play outside,81.70532422,0.183,5349,1352,3244,1839,I Like k oufsde Play,47.41627425,0.526,44982,1627,25,28-06-2026 22:42
+1726,USER001,12,Children enjoy cartoons.,,0,1,4662693771,1767,2993,1924,Chilbsen erjy Coxtaon],0,1,17014,1343,20,25-06-2026 21:59
+1727,USER001,4,She is reading a story book.,is reading a storybook,0,1,3500,738,3263,2219,Sheis 4 story bsdk recding,0,1,21988,2068,32,29-06-2026 11:51
+1728,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,12529,221,3045,1869,he Sat 0n Mat cc (ne,0.267854317,0.997,22150,1770,18,25-06-2026 21:52
+1729,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,89.26749497,0.107,3715,797,3313,2182,The Iilte ic erk chinldng,19.34113538,0.807,20555,2016,40,29-06-2026 11:53
+1730,USER001,17,Books help us learn.,books helps us lrean,54.4347173,0.456,4187534801,200,3057,1722,Bools hel? us leam,24.5506117,0.754,14185,1261,13,25-06-2026 22:02
+1731,USER001,3,The sun rises in the east.,re theun rises in the east,69.67223678,0.303,3984,900,3047,2313,The suh Bses in -he east,43.59233233,0.564,25219,1820,29,29-06-2026 11:50
+1732,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,99.49537894,0.005,4535,200,3428,2325,The dog barked at the stranger.,99.63289695,0.004,32319,2157,42,29-06-2026 11:32
+1733,USER001,1,The cat sat on the mat.,the cat sat on the mat,93.07387759,0.069,11131,200,2964,2032,Fe Cat Sat m the mot,47.20822646,0.528,31903,2401,18,26-06-2026 22:31
+1734,USER001,15,Open the window slowly.,open the window slowly,100,0,6493,737,3045,2009,Open the window swloy,77.4017754,0.226,17057,1401,20,25-06-2026 22:01
+1735,USER001,2,The cat sat on the mat.,,6.319875528,0.937,2002,200,2700,1603,he &t_ on} tbe mt Sat,0,1,25690,1368,19,25-06-2026 13:04
+1736,USER001,1,The cat sat on the mat.,the cake set on the mat,63.83525063,0.362,8510,411,3096,1993,ett ston ~e mat The,12.58458986,0.874,20841,1621,32,29-06-2026 11:23
+1737,USER001,14,Fish swim happily in clean water.,swine happily in clear water,0,1,8317,548,3102,2132,Fc sic hefy m club euate,3.326463643,0.967,33363,3022,65,29-06-2026 12:03
+1738,USER001,7,The boy plays football.,the boys play football,52.07941675,0.479,4770,512,2904,1986,le clay Bofbalt by,1.1062294,0.989,17923,1457,15,25-06-2026 21:56
+1739,USER001,8,She likes to draw flowers.,she likes to draw flowers,97.41510892,0.026,9228,1270,2985,1908,She likes to draw flwers,81.9478555,0.181,16393,1766,17,25-06-2026 21:57
+1740,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,84.95480614,0.15,4695,1575,3325,2218,My Father dsrs  uk every K9zinng,44.17898093,0.558,48940,3404,32,29-06-2026 12:08
+1741,USER001,10,Apples are good for health.,apples are good for health,100,0,14679,1297,3060,2006,axe Fon headtb AGxes Id,0,1,20456,1862,21,25-06-2026 21:58
+1742,USER001,5,Birds are flying in the blue sky.,birds are flying in the blue sky,100,0,5205,471,3170,2461,birds are flying dwedsaf seeky,40.93063047,0.591,35997,2909,39,29-06-2026 11:27
+1743,USER001,1,The cat sat on the mat.,the cat sat on the mat,98.51207767,0.015,6253,313,2858,2004,cat sat en mat ,43.02880318,0.57,29286,1471,15,25-06-2026 13:39
+1744,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,5.687002155,0.943,5344,1263,3190,2162,Iha is {x ulosthil Howevs Jrden,4.815937423,0.952,35469,2573,38,29-06-2026 12:11
+1745,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,0,1,6674,1967,3116,2025,be shbold bwsh &rv teeth ~ice a dy,18.11457736,0.819,21167,2204,24,28-06-2026 22:46
+1746,USER001,7,The little boy is drinking milk.,little boy is drinking milk,0,1,5020,1314,3080,2245,FFe liute by is dsinkig milk,36.65542838,0.633,19010,2096,28,28-06-2026 22:45
+1747,USER001,5,Dogs are loyal animals.,dogs are loyal animals,97.20473846,0.028,10114,200,2976,2000,a2 Joyat Anrmals Dogs,0,1,18603,1715,22,25-06-2026 21:55
+1748,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,41.23528293,0.588,4456,938,3157,2784,@e Imre- 1S dsinbng ~l bouy,0,1,20935,1706,25,29-06-2026 11:29
+1749,USER001,3,I like reading books.,,0,1,4317924221,1219,3010,1709,I Like 7eading OOlcs,49.48898719,0.505,22295,1686,22,25-06-2026 21:54
+1750,USER001,1,The cat sat on the mat.,chat sat on the mat,1.705094096,0.983,200,200,0,0,,0,1,200,1,1,25-06-2026 12:48
+1751,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,6633,1047,3165,2085,I enjoy doctiog drawing flohfackji,52.12804882,0.479,34619,2599,40,29-06-2026 11:55
+1752,USER001,1,The cat sat on the mat.,the cake set on the mat,60.14113385,0.399,9398,566,3030,1937,ett ston ~e mat The,18.95526507,0.81,28394,1620,28,29-06-2026 11:23
+1753,USER001,2,I like to play outside.,i like to play outside,98.39811117,0.016,8225,744,3082,1969,Ilke+ Hot ouf side,0.635219138,0.994,18612,1519,36,29-06-2026 11:24
+1754,USER001,12,Children enjoy cartoons.,,0,1,4517515010,1858,2906,1998,Chilbsen erjy Coxtaon],0,1,15240,1343,21,25-06-2026 21:59
+1755,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,43.36018087,0.566,4185,931,3152,2636,@e Imre- 1S dsinbng ~l bouy,0,1,22199,1705,24,29-06-2026 11:29
+1756,USER001,6,We drink clean water.,we drink clean water,100,0,6109,464,3053,1730,we dsmk clean Wuate-,53.52939565,0.465,19818,1695,16,25-06-2026 21:56
+1757,USER001,3,The sun rises in the east.,the sun rises in the east,97.6607778,0.023,3886,4883,2909,1772,TFe Sun in the Jises ea st _,16.76231985,0.832,36758,1864,27,28-06-2026 21:17
+1758,USER001,6,I like reading books.,i like reading books,100,0,7587,385,2910,1929,Like Jeading booksi,99.37385839,0.006,29099,2005,23,25-06-2026 13:09
+1759,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,85.20571081,0.148,4519,1526,3165,2273,My Father dsrs  uk every K9zinng,41.19533954,0.588,54868,3402,31,29-06-2026 12:08
+1760,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,7.493824911,0.925,6051,789,3114,2081,Fnesh-fvui an Veaekok MS heahrd Keer,1.900200629,0.981,32970,3052,47,29-06-2026 12:17
+1761,USER001,1,The cat sat on the mat.,chat sat on the mat,1.74878312,0.983,200,200,0,0,,0,1,200,1,1,25-06-2026 12:48
+1762,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,71.02118629,0.29,3797,1161,3100,2036,The Jankod & the stranger d_,52.53380807,0.475,18393,2103,36,29-06-2026 11:54
+1763,USER001,4,She is reading a story book.,is reading a storybook,0,1,4243,767,3026,2365,Sheis 4 story bsdk recding,0,1,21863,2071,33,29-06-2026 11:51
+1764,USER001,3,The sun rises in the east.,re theun rises in the east,67.57402706,0.324,3724,1050,3254,2313,The suh Bses in -he east,51.29734379,0.487,23530,1822,26,29-06-2026 11:50
+1765,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3800,2070,2999,1692,sat on met ,27.31824371,0.727,18942,1144,15,25-06-2026 14:59
+1766,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0,1,4378,788,3118,2190,My molee coks delitious food,40.10154626,0.599,25106,2240,34,29-06-2026 11:52
+1767,USER001,6,My mother cooks delicious food., My mother cooks delicious food,99.80673958,0.002,6551,1094,3059,2094,My mothen Coolcs delcivos Food,40.62118683,0.594,20921,2119,26,28-06-2026 22:45
+1768,USER001,15,Please close the window gently.,please close the window gently ,100,0,4392,200,3263,1877,please close wednsoa gently ,65.67320983,0.343,20879,2260,34,29-06-2026 12:05
+1769,USER001,15,Please close the window gently.,please close the window gently ,97.93171263,0.021,4715,200,3220,1751,please close wednsoa gently ,53.85748557,0.461,22938,2260,33,29-06-2026 12:05
+1770,USER001,1,The cat sat on the mat.,the cat sat on the mat,95.362027,0.046,11934,200,3010,2070,Fe Cat Sat m the mot,54.79499397,0.452,35886,2401,20,26-06-2026 22:31
+1771,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3510,2215,3061,1854,sat on met ,29.48966999,0.705,21025,1144,19,25-06-2026 14:59
+1772,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,3835,437,3320,2198,ncw 'vneyckyf 4or,0,1,71317,3986,74,29-06-2026 12:15
+1773,USER001,9,My school has a playground.,my school has a playground,100,0,5539,1379,3086,1796,My Sdcal hon & Playgranx .,19.27837585,0.807,20856,1981,25,25-06-2026 21:57
+1774,USER001,17,Books are our best friends.,these are our best friends,76.01653816,0.24,4047,3216,3200,2062,Books & best Fsiiends,18.19457751,0.818,21796,1970,24,29-06-2026 12:09
+1775,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3853,1543,2992,1893,The cat Sat on the Matt,84.65693551,0.153,26675,1819,17,28-06-2026 21:14
+1776,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,97.48933738,0.025,13160,408,3017,1943,hhe sum siiSes in te eost,20.76511317,0.792,26379,2026,22,25-06-2026 21:55
+1777,USER001,17,Books help us learn.,books helps us lrean,52.89406272,0.471,3968871820,200,2982,1669,Bools hel? us leam,32.17176519,0.678,13202,1261,17,25-06-2026 22:02
+1778,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,4606,1347,3262,2105,Iha is {x ulosthil Howevs Jrden,0,1,36773,2569,36,29-06-2026 12:11
+1779,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,4496,2557,3160,2031,hhe cdt Sat 0 mat #he,17.96198912,0.82,28595,1843,21,28-06-2026 22:41
+1780,USER001,8,We should brush our teeth twice a day.,sounds of shooting,1.520891446,0.985,5233,1246,3284,2418,63 sevj bs *un teekv ~xe 0 8ay,0,1,56045,2043,23,29-06-2026 11:30
+1781,USER001,7,The boy plays football.,the boys play football,46.64057845,0.534,4935,414,3091,1898,le clay Bofbalt by,5.605344029,0.944,15900,1462,17,25-06-2026 21:56
+1782,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,100,0,11502,464,2964,1877,hhe sum siiSes in te eost,13.61419707,0.864,29330,2028,24,25-06-2026 21:55
+1783,USER001,8,She likes to draw flowers.,she likes to draw flowers,98.11802803,0.019,8086,1371,2994,1984,She likes to draw flwers,81.82174104,0.182,15219,1768,20,25-06-2026 21:57
+1784,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,63.17622546,0.368,4061,910,3260,2142,The Jankod & the stranger d_,39.82254445,0.602,17433,2100,35,29-06-2026 11:54
+1785,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,3554,789,3164,2350,the cat sat in theugdj mette,68.54879943,0.315,30032,2060,42,29-06-2026 11:49
+1786,USER001,14,Fish swim in the river.,fish swim in the river ,100,0,4198,654,3006,1961,Fish Smm in me 5(18,41.03394852,0.59,16680,1391,17,25-06-2026 22:01
+1787,USER001,2,The cat sat on the mat.,,12.20703678,0.878,2013,200,2636,1654,he &t_ on} tbe mt Sat,0,1,25714,1365,24,25-06-2026 13:04
+1788,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,4.144457984,0.959,5364,727,3087,1938,The teachez Sled Happily,50.34314697,0.497,18131,1678,29,25-06-2026 22:02
+1789,USER001,14,Fish swim in the river.,fish swim in the river ,100,0,3758,584,3076,1986,Fish Smm in me 5(18,47.61234955,0.524,17303,1390,18,25-06-2026 22:01
+1790,USER001,5,Dogs are loyal animals.,dogs are loyal animals,98.88736651,0.011,11540,200,2834,1579,a2 Joyat Anrmals Dogs,0,1,21417,1710,17,25-06-2026 21:55
+1791,USER001,3,I like reading books.,,5.597662389,0.944,4918235455,1365,3111,1697,I Like 7eading OOlcs,53.83837479,0.462,21984,1683,20,25-06-2026 21:54
+1792,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,98.149013,0.019,5349,1170,3227,2064,I enjoy drawing beafifu} pickovoi,62.86236062,0.371,18900,2153,34,28-06-2026 22:47
+1793,USER001,2,I like to play outside.,i like to play outside,100,0,4281,2769,2931,1909,I Liketo Play Outside,15.17666316,0.848,29615,1763,23,28-06-2026 21:16
+1794,USER001,7,The boy plays football.,the boys play football,40.43880454,0.596,5023,511,2969,2107,le clay Bofbalt by,0,1,15298,1462,19,25-06-2026 21:56
+1795,USER001,1,The cat sat on the mat.,the cat sat on the mat,96.02811367,0.04,3739,1013,3286,2343,the cat sat in theugdj mette,71.0130636,0.29,21667,2063,40,29-06-2026 11:49
+1796,USER001,18,He bought a brand new bicycle yesterday.,he got a brand new bicycle yesterday,79.82839929,0.202,4062,1264,3461,2241,#He bochk & band nel bicsle Sest das,10.37981965,0.896,33976,3157,40,29-06-2026 12:10
+1797,USER001,6,My mother cooks delicious food.,,0,1,4398580020,200,2959,2449,"""b1achlftpk deieiuus fd coks",1.112829809,0.989,39116,3352,43,29-06-2026 11:28
+1798,USER001,12,Children enjoy cartoons.,,0,1,4085638236,2019,2980,1991,Chilbsen erjy Coxtaon],0,1,16329,1342,20,25-06-2026 21:59
+1799,USER001,6,My mother cooks delicious food., My mother cooks delicious food,99.65205232,0.003,5952,1218,3080,2030,My mothen Coolcs delcivos Food,33.56727436,0.664,19897,2122,32,28-06-2026 22:45
+1800,USER001,12,Children enjoy cartoons.,,0,1,4379619557,2041,2942,2036,Chilbsen erjy Coxtaon],1.457827714,0.985,19371,1342,21,25-06-2026 21:59
+1801,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,91.50728213,0.085,4175,1764,3368,2100,My Father dsrs  uk every K9zinng,45.2420786,0.548,54609,3400,30,29-06-2026 12:08
+1802,USER001,1,,,0,1,5045683371,200,2979,1834,Brrds Fly High 'n the sky,0,1,32030,2229,28,25-06-2026 13:36
+1803,USER001,17,Books help us learn.,books helps us lrean,50.30344461,0.497,4685642337,200,2981,1911,Bools hel? us leam,32.89219232,0.671,14152,1260,13,25-06-2026 22:02
+1804,USER001,17,Books help us learn.,books helps us lrean,64.01953522,0.36,4689045815,200,2865,1805,Bools hel? us leam,27.39759498,0.726,11576,1259,14,25-06-2026 22:02
+1805,USER001,8,She likes to draw flowers.,she likes to draw flowers,94.53224937,0.055,7842,1221,3007,1881,She likes to draw flwers,82.13126826,0.179,18533,1764,19,25-06-2026 21:57
+1806,USER001,4,She is reading a story book.,is reading a storybook,0,1,3654,793,3253,2259,Sheis 4 story bsdk recding,0,1,18658,2071,36,29-06-2026 11:51
+1807,USER001,1,The cat sat on the mat.,the cat sat on the mat,93.4458252,0.066,6451,259,2971,1968,cat sat en mat ,50.29266731,0.497,21289,1473,19,25-06-2026 13:39
+1808,USER001,1,The cat sat on the mat.,the cat sat on the mat,99.93840122,0.001,4500,2549,3134,1992,hhe cdt Sat 0 mat #he,17.13233437,0.829,29298,1845,22,28-06-2026 22:41
+1809,USER001,15,Please close the window gently.,please close the window gently ,94.92771786,0.051,4627,200,3158,2022,please close wednsoa gently ,66.91723006,0.331,21267,2260,37,29-06-2026 12:05
+1810,USER001,2,I like to play outside.,as efe to play outside,68.38670646,0.316,3260,919,3218,2032,Tlke+o pby Dutside,0,1,20305,1713,24,29-06-2026 11:49
+1811,USER001,22,My sister enjoys singing beautiful songs.,my is enjoy singing beautiful songs,63.34668642,0.367,5615,1061,3180,2224,My -islera lgecdf Sngng _ sond?,11.92567663,0.881,27434,3054,42,29-06-2026 12:16
+1812,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,67.64701263,0.324,3945,769,3265,2324,Birds &pe #liggh bhe sKa ~e,8.513991849,0.915,25542,2677,36,29-06-2026 11:52
+1813,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,61.21416831,0.388,4024,515,3130,1979,the moon kcokdd bnianlt 1ight,41.54831444,0.585,21670,2048,34,29-06-2026 12:02
+1814,USER001,5,Dogs are loyal animals.,dogs are loyal animals,92.95233092,0.07,9956,200,3088,1763,a2 Joyat Anrmals Dogs,2.723598002,0.973,17248,1713,22,25-06-2026 21:55
+1815,USER001,2,I like to play outside.,i like to play outside,96.42536608,0.036,8461,715,3181,1915,Ilke+ Hot ouf side,2.327713793,0.977,19719,1519,36,29-06-2026 11:24
+1816,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,96.27881066,0.037,5483,935,3184,2101,I enjoy doctiog drawing flohfackji,55.31726552,0.447,34951,2595,39,29-06-2026 11:55
+1817,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,0,1,7165,2300,3200,1730,be shbold bwsh &rv teeth ~ice a dy,24.04673142,0.76,17566,2203,28,28-06-2026 22:46
+1818,USER001,3,The sun rises in the east.,the sun rises in the east,100,0,5662,680,3108,2388,The Sun rises i east- #he,50.93485999,0.491,23019,1951,34,29-06-2026 11:25
+1819,USER001,17,Books help us learn.,books helps us lrean,51.46191362,0.485,4259585435,200,2938,1758,Bools hel? us leam,27.06404918,0.729,13456,1257,17,25-06-2026 22:02
+1820,USER001,17,Books are our best friends.,these are our best friends,74.02190317,0.26,3503,3075,3228,2166,Books & best Fsiiends,12.02383777,0.88,25159,1970,22,29-06-2026 12:09
+1821,USER001,17,Books help us learn.,books helps us lrean,50.48223104,0.495,4139040756,200,3098,1859,Bools hel? us leam,24.05943774,0.759,12426,1259,14,25-06-2026 22:02
+1822,USER001,5,Dogs are loyal animals.,dogs are loyal animals,95.57167301,0.044,10229,200,3037,1788,a2 Joyat Anrmals Dogs,0.611972376,0.994,19818,1715,22,25-06-2026 21:55
+1823,USER001,3,The sun rises in the east.,re theun rises in the east,67.50556642,0.325,3536,985,3317,2283,The suh Bses in -he east,46.04465439,0.54,26102,1819,24,29-06-2026 11:50
+1824,USER001,3,I like reading books.,,0,1,4219246747,1081,2888,1765,I Like 7eading OOlcs,53.55921745,0.464,22460,1683,17,25-06-2026 21:54
+1825,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,67.9007373,0.321,4226,1019,3124,2140,The Jankod & the stranger d_,51.32514651,0.487,20267,2100,31,29-06-2026 11:54
+1826,USER001,15,Please close the window gently.,please close the window gently ,98.87266695,0.011,4693,200,3329,1884,please close wednsoa gently ,66.88264946,0.331,20165,2259,38,29-06-2026 12:05
+1827,USER001,3,I like reading books.,,0,1,4410665765,1238,3117,1628,I Like 7eading OOlcs,50.38736867,0.496,25473,1686,22,25-06-2026 21:54
+1828,USER001,17,Books are our best friends.,these are our best friends,73.92073297,0.261,3619,2615,3138,1985,Books & best Fsiiends,21.05385138,0.789,20382,1973,25,29-06-2026 12:09
+1829,USER001,10,Apples are good for health.,apples are good for health,94.45149247,0.055,14345,1357,2971,1896,axe Fon headtb AGxes Id,0.528456069,0.995,20694,1861,25,25-06-2026 21:58
+1830,USER001,2,Birds fly high in the sky.,birds fly high in the sky,99.95039485,0,11633,1294,3124,1853,Birls Fly ligh m the sty,30.03401994,0.7,27730,2055,30,25-06-2026 21:53
+1831,USER001,6,I like reading books.,i like reading books,100,0,7559,441,2932,2232,Like Jeading booksi,95.55671949,0.044,27534,2003,20,25-06-2026 13:09
+1832,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,12674,1375,2877,2056,Birls Fly ligh m the sty,33.09222707,0.669,26151,2058,26,25-06-2026 21:53
+1833,USER001,1,The cat sat on the mat.,the cake set on the mat,65.41512627,0.346,8895,551,3249,2054,ett ston ~e mat The,13.58415153,0.864,26427,1625,26,29-06-2026 11:23
+1834,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,98.37134484,0.016,6048,1243,3108,1962,I enjoy drawing beafifu} pickovoi,58.5811861,0.414,20833,2153,31,28-06-2026 22:47
+1835,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,6.09940717,0.939,4156,741,3043,2234,My molee coks delitious food,46.55051127,0.534,22365,2234,36,29-06-2026 11:52
+1836,USER001,6,My mother cooks delicious food.,,2.023941045,0.98,5117550687,200,3086,2376,"""b1achlftpk deieiuus fd coks",0,1,43680,3351,43,29-06-2026 11:28
+1837,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,64.11976589,0.359,4363,794,3302,2288,Birds &pe #liggh bhe sKa ~e,14.27829332,0.857,25411,2680,41,29-06-2026 11:52
+1838,USER001,15,Please close the window gently.,please close the window gently ,94.16300662,0.058,4752,200,3315,1981,please close wednsoa gently ,56.7478794,0.433,19785,2259,37,29-06-2026 12:05
+1839,USER001,4,She is reading a story book.,is reading a storybook,2.757721111,0.972,3426,833,3134,2080,Sheis 4 story bsdk recding,0,1,22558,2069,33,29-06-2026 11:51
+1840,USER001,2,Birds fly high in the sky.,birds fly high in the sky,100,0,9997,1567,2985,1862,Birls Fly ligh m the sty,35.06492152,0.649,28485,2053,30,25-06-2026 21:53
+1841,USER001,3,The sun rises in the east.,the sun rises in the east,92.93352038,0.071,3750,5111,2985,1870,TFe Sun in the Jises ea st _,18.92673909,0.811,31960,1869,24,28-06-2026 21:17
+1842,USER001,2,I like to play outside.,wefe like to play outside,73.44252334,0.266,5422,1305,2989,1945,I Like k oufsde Play,45.71489419,0.543,42348,1622,25,28-06-2026 22:42
+1843,USER001,3,The sun rises in the east.,the sun rises in the east,100,0,5877,600,3129,2505,The Sun rises i east- #he,49.24513878,0.508,24177,1955,32,29-06-2026 11:25
+1844,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,5264,1418,3213,2158,Iha is {x ulosthil Howevs Jrden,4.574369173,0.954,40486,2572,33,29-06-2026 12:11
+1845,USER001,13,The moon shines at night.,the moon shines at the night,85.72156397,0.143,4730,1654,3036,1919,lhe moo szines at {6e w8xt,20.41294117,0.796,17391,1647,26,25-06-2026 22:00
+1846,USER001,6,My mother cooks delicious food.,,0,1,4722206500,200,3178,2612,"""b1achlftpk deieiuus fd coks",0.008600923,1,43033,3354,47,29-06-2026 11:28
+1847,USER001,17,Books help us learn.,books helps us lrean,54.57286967,0.454,3912087035,200,3031,1885,Bools hel? us leam,15.16799476,0.848,15733,1262,13,25-06-2026 22:02
+1848,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,0,1,5801,1455,3178,2205,Birds te Flyng (n blue the su8,14.76801077,0.852,19586,2136,33,28-06-2026 22:44
+1849,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0.1655191,0.998,4070,1209,3118,2444,63 sevj bs *un teekv ~xe 0 8ay,4.151892727,0.958,53425,2037,26,29-06-2026 11:30
+1850,USER001,1,,,0.909501185,0.991,4395620204,200,3013,1762,Brrds Fly High 'n the sky,2.868772437,0.971,34189,2233,26,25-06-2026 13:36
+1851,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3632,1349,2880,1852,The cat Sat on the Matt,92.38224622,0.076,28116,1816,20,28-06-2026 21:14
+1852,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,65.15669566,0.348,3688,956,3244,2259,The Jankod & the stranger d_,51.5710085,0.484,18364,2101,31,29-06-2026 11:54
+1853,USER001,10,Apples are good for health.,apples are good for health,98.3896983,0.016,11227,1309,2962,1848,axe Fon headtb AGxes Id,1.268131139,0.987,21913,1862,24,25-06-2026 21:58
+1854,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,11430,200,3102,1949,he Sat 0n Mat cc (ne,1.869267568,0.981,18590,1771,16,25-06-2026 21:52
+1855,USER001,4,She is reading a story book.,she is reading a storybook,65.03488698,0.35,4458,200,3222,2352,'c 4 bok She paudina sbrd,1.462097515,0.985,33675,2160,33,29-06-2026 11:26
+1856,USER001,11,The teacher explained the lesson clearly.,,2.187022844,0.978,4305,668,3214,2215,Relate oat #e pEeon clea},1.63932768,0.984,344925,5880,115,29-06-2026 12:00
+1857,USER001,4,She is reading a story book.,is reading a storybook,0,1,3367,619,3212,2203,Sheis 4 story bsdk recding,2.974349894,0.97,20205,2069,30,29-06-2026 11:51
+1858,USER001,11,The train arrived on time.,the train arrived in time,83.95862376,0.16,3872,200,2925,1977,the train arrived en tame,52.38735425,0.476,22149,1641,20,25-06-2026 21:59
+1859,USER001,4,She is reading a story book.,is reading a storybook,0,1,3596,682,3164,2210,Sheis 4 story bsdk recding,0,1,20252,2072,31,29-06-2026 11:51
+1860,USER001,9,The dog barked at the stranger.,dog bird and the stranger,7.039827891,0.93,5216,1939,3232,2017,Dog barked a Che  Stvango Fe,31.08508902,0.689,17720,1997,25,28-06-2026 22:47
+1861,USER001,3,The sun rises in the east.,the sun rises in the east,89.94362408,0.101,4930,595,3152,2253,The Sun rises i east- #he,47.52394588,0.525,25260,1954,30,29-06-2026 11:25
+1862,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,4107,2011,3264,1909,hhe cdt Sat 0 mat #he,17.64285066,0.824,24288,1842,21,28-06-2026 22:41
+1863,USER001,14,Fish swim happily in clean water.,swine happily in clear water,7.970074915,0.92,6849,567,3401,2093,Fc sic hefy m club euate,0,1,39278,3023,69,29-06-2026 12:03
+1864,USER001,4,Birds fly high in the sky.,birds fly in the sky,31.05753924,0.689,13643,314,2917,1962,Birb Fly High in the sky,39.10612509,0.609,37647,2438,24,25-06-2026 13:08
+1865,USER001,2,The cat sat on the mat.,,0,1,2068,200,2405,1595,he &t_ on} tbe mt Sat,6.401349183,0.936,28728,1363,23,25-06-2026 13:04
+1866,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,96.41677478,0.036,6780,1124,3253,2137,I enjoy doctiog drawing flohfackji,56.48196019,0.435,33800,2596,43,29-06-2026 11:55
+1867,USER001,1,The cat sat on the mat.,the cat sat on the mat,96.02201951,0.04,4074,912,3098,2178,the cat sat in theugdj mette,63.85868288,0.361,24058,2063,38,29-06-2026 11:49
+1868,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,4208,2346,3025,2150,hhe cdt Sat 0 mat #he,15.61224456,0.844,29595,1845,20,28-06-2026 22:41
+1869,USER001,2,I like to play outside.,as efe to play outside,66.67644752,0.333,3748,961,3228,1901,Tlke+o pby Dutside,2.211796643,0.978,20955,1714,26,29-06-2026 11:49
+1870,USER001,10,Apples are good for health.,apples are good for health,100,0,14215,1114,3058,1812,axe Fon headtb AGxes Id,0,1,22199,1864,23,25-06-2026 21:58
+1871,USER001,1,The cat sat on the mat.,the cat sat on the mat,98.93373606,0.011,4277,2283,3159,2077,hhe cdt Sat 0 mat #he,18.447616,0.816,27719,1840,18,28-06-2026 22:41
+1872,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0,1,3873,776,3252,2247,My molee coks delitious food,32.57811698,0.674,21197,2239,34,29-06-2026 11:52
+1873,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,0,1,5763,800,3233,2182,Fnesh-fvui an Veaekok MS heahrd Keer,4.508381457,0.955,30088,3057,46,29-06-2026 12:17
+1874,USER001,2,The cat sat on the mat.,,0,1,2093,200,2594,1476,he &t_ on} tbe mt Sat,0,1,24143,1367,18,25-06-2026 13:04
+1875,USER001,15,Open the window slowly.,open the window slowly,96.69868343,0.033,6005,652,2986,2162,Open the window swloy,78.97740263,0.21,18076,1404,19,25-06-2026 22:01
+1876,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,59.18252783,0.408,4575,630,3146,2359,Ne shoul bouch o7 teelh twice & dx,14.22081284,0.858,19445,2285,37,29-06-2026 11:53
+1877,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,83.50562707,0.165,3869,1403,3288,2155,My Father dsrs  uk every K9zinng,42.41444129,0.576,47963,3402,34,29-06-2026 12:08
+1878,USER001,8,She likes to draw flowers.,she likes to draw flowers,98.71905248,0.013,7588,1067,3115,1931,She likes to draw flwers,80.81349315,0.192,16052,1765,21,25-06-2026 21:57
+1879,USER001,3,The sun rises in the east.,the sun rises in the east,94.093609,0.059,5844,537,3075,2304,The Sun rises i east- #he,47.12777457,0.529,23813,1954,29,29-06-2026 11:25
+1880,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,100,0,5547,200,3179,2275,The dog barked at the stranger.,96.03660263,0.04,39979,2161,38,29-06-2026 11:32
+1881,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,56.30718507,0.437,4171,932,3133,2185,The Jankod & the stranger d_,41.74282709,0.583,21543,2100,33,29-06-2026 11:54
+1882,USER001,4,She is reading a story book.,is reading a storybook,0,1,4172,729,3198,2297,Sheis 4 story bsdk recding,0,1,20100,2072,32,29-06-2026 11:51
+1883,USER001,12,Children enjoy cartoons.,,0,1,4400301640,2061,3107,2091,Chilbsen erjy Coxtaon],3.885553274,0.961,17733,1341,20,25-06-2026 21:59
+1884,USER001,6,We drink clean water.,we drink clean water,99.91674589,0.001,6500,431,3026,1617,we dsmk clean Wuate-,41.07407914,0.589,16851,1698,14,25-06-2026 21:56
+1885,USER001,2,The cat sat on the mat.,,0,1,1925,200,2684,1668,he &t_ on} tbe mt Sat,0,1,27584,1367,24,25-06-2026 13:04
+1886,USER001,3,The sun rises in the east.,the sun rises in the east,98.02788369,0.02,3376,5769,3137,1707,TFe Sun in the Jises ea st _,20.29608748,0.797,36971,1868,26,28-06-2026 21:17
+1887,USER001,3,The sun rises in the east., there sun rises in the east,78.18628605,0.218,4522,2323,3170,2120,hhe Sam Sises M lhe easb,1.70012231,0.983,27477,1913,26,28-06-2026 22:43
+1888,USER001,16,The teacher smiled happily.,that is your my that is your my my my my my my my my,2.537223588,0.975,5403,637,2956,1967,The teachez Sled Happily,48.32398975,0.517,19188,1679,24,25-06-2026 22:02
+1889,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,5.946422728,0.941,5457,666,3196,2103,Te Jued oven-he` len fente palsit Lvce,1.91334596,0.981,23721,2648,44,29-06-2026 12:15
+1890,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,6429,948,3302,2125,I enjoy doctiog drawing flohfackji,60.8910826,0.391,36183,2595,40,29-06-2026 11:55
+1891,USER001,4,She is reading a story book.,she is reading a story book,96.47355515,0.035,4528,1622,3123,2273, She is geadvg & stry book,47.92253727,0.521,26592,1907,26,28-06-2026 22:44
+1892,USER001,10,Apples are good for health.,apples are good for health,100,0,13363,1411,2985,1963,axe Fon headtb AGxes Id,3.754856448,0.962,21698,1859,24,25-06-2026 21:58
+1893,USER001,2,I like to play outside.,as efe to play outside,56.42891744,0.436,3144,890,3136,1994,Tlke+o pby Dutside,0,1,19245,1714,28,29-06-2026 11:49
+1894,USER001,4,Birds fly high in the sky.,birds fly in the sky,40.05608676,0.599,14325,358,2935,1845,Birb Fly High in the sky,31.06673294,0.689,42586,2437,26,25-06-2026 13:08
+1895,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3137,2030,3107,1668,@e ct sct m the mat,36.43212708,0.636,24334,1627,17,25-06-2026 15:25
+1896,USER001,2,Birds fly high in the sky.,birds fly high in the sky,98.61212552,0.014,3908,1217,3075,2213,kxkz',0,1,22373,987,18,25-06-2026 15:00
+1897,USER001,4,She is reading a story book.,she is reading a story book,100,0,4849,1531,2909,2004, She is geadvg & stry book,51.24865021,0.488,25463,1907,25,28-06-2026 22:44
+1898,USER001,14,Fish swim happily in clean water.,swine happily in clear water,0,1,8189,701,3313,2154,Fc sic hefy m club euate,0.1150659,0.999,40568,3027,65,29-06-2026 12:03
+1899,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,1.154300299,0.988,3972,808,3195,2174,My molee coks delitious food,46.59751932,0.534,19358,2235,31,29-06-2026 11:52
+1900,USER001,1,The cat sat on the mat.,the cat sat on the mat,98.36855995,0.016,6107,248,3045,2126,cat sat en mat ,51.65129248,0.483,26459,1472,16,25-06-2026 13:39
+1901,USER001,11,The train arrived on time.,the train arrived in time,86.69671106,0.133,4168,200,2963,1920,the train arrived en tame,59.44656303,0.406,21150,1641,22,25-06-2026 21:59
+1902,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,69.78215383,0.302,4662,716,3150,2231,Birds &pe #liggh bhe sKa ~e,12.63394466,0.874,28365,2675,35,29-06-2026 11:52
+1903,USER001,1,The cat sat on the mat.,the cake set on the mat,67.00311892,0.33,9250,479,3053,1960,ett ston ~e mat The,18.41145544,0.816,26095,1619,26,29-06-2026 11:23
+1904,USER001,6,I like reading books.,i like reading books,98.41374404,0.016,8017,392,2903,2009,Like Jeading booksi,100,0,22749,2009,18,25-06-2026 13:09
+1905,USER001,21,The rabbit jumped over the wooden fence.,we need to jump over the wooden fence,5.334937395,0.947,4587,816,3176,2240,Te Jued oven-he` len fente palsit Lvce,4.651335011,0.953,23971,2643,44,29-06-2026 12:15
+1906,USER001,1,The cat sat on the mat.,chat sat on the mat,0,1,200,200,0,0,,0,1,200,1,1,25-06-2026 12:48
+1907,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,54.84989356,0.452,4526,589,3057,2149,The cbildnehWou Icugr7d ~he dwi Penic,14.31544458,0.857,39945,3123,46,29-06-2026 12:18
+1908,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,86.88703772,0.131,4083,758,3133,2223,The Iilte ic erk chinldng,15.84029129,0.842,19068,2016,37,29-06-2026 11:53
+1909,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3220,1826,3058,1642,sat on met ,29.99635523,0.7,19410,1143,13,25-06-2026 14:59
+1910,USER001,8,She likes to draw flowers.,she likes to draw flowers,100,0,7686,1450,2989,1961,She likes to draw flwers,83.34127499,0.167,19553,1769,21,25-06-2026 21:57
+1911,USER001,3,The sun rises in the east.,the sun rises in the east,99.88732283,0.001,3281,5670,3068,1841,TFe Sun in the Jises ea st _,11.77238014,0.882,34034,1865,28,28-06-2026 21:17
+1912,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0,1,4986,1378,3317,2487,63 sevj bs *un teekv ~xe 0 8ay,0,1,60006,2037,23,29-06-2026 11:30
+1913,USER001,3,The sun rises in the east.,the sun rises in the east,91.84987889,0.082,3458,4929,3116,1900,TFe Sun in the Jises ea st _,21.37035184,0.786,36576,1865,24,28-06-2026 21:17
+1914,USER001,5,Birds are flying in the blue sky.,are flying in the blue sky blrds,2.279575857,0.977,5782,1653,3116,2113,Birds te Flyng (n blue the su8,15.23213767,0.848,22772,2141,29,28-06-2026 22:44
+1915,USER001,13,The moon shines at night.,the moon shines at the night,80.63930771,0.194,4760,1809,3041,1981,lhe moo szines at {6e w8xt,19.76286367,0.802,17767,1648,27,25-06-2026 22:00
+1916,USER001,1,The cat sat on the mat.,sat on the mat,1.274159153,0.987,3155,1292,3003,1899,The cat Sat on the Matt,80.82736168,0.192,29620,1820,18,28-06-2026 21:14
+1917,USER001,14,Fish swim in the river.,fish swim in the river ,89.78873901,0.102,3513,663,2957,1885,Fish Smm in me 5(18,37.33818766,0.627,19297,1391,22,25-06-2026 22:01
+1918,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,82.75124757,0.172,3797,998,3207,2179,The Iilte ic erk chinldng,10.90260895,0.891,19877,2018,37,29-06-2026 11:53
+1919,USER001,9,The dog barked at the stranger.,The dog barked at the stranger.,96.89745416,0.031,4644,200,3302,2235,The dog barked at the stranger.,100,0,33002,2158,43,29-06-2026 11:32
+1920,USER001,6,We drink clean water.,we drink clean water,100,0,4759,427,2926,1717,we dsmk clean Wuate-,44.81954128,0.552,17051,1695,14,25-06-2026 21:56
+1921,USER001,2,I like to play outside.,i like to play outside,95.96042473,0.04,6925,789,3220,1960,Ilke+ Hot ouf side,0,1,20615,1515,33,29-06-2026 11:24
+1922,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,50.15649448,0.498,5194,673,3140,2309,The cbildnehWou Icugr7d ~he dwi Penic,14.68624924,0.853,37515,3121,46,29-06-2026 12:18
+1923,USER001,5,Dogs are loyal animals.,dogs are loyal animals,100,0,10220,200,2973,1805,a2 Joyat Anrmals Dogs,1.045058452,0.99,15876,1712,19,25-06-2026 21:55
+1924,USER001,5,Dogs are loyal animals.,dogs are loyal animals,99.36932156,0.006,12979,200,3086,1678,a2 Joyat Anrmals Dogs,0,1,20294,1710,17,25-06-2026 21:55
+1925,USER001,15,Open the window slowly.,open the window slowly,100,0,6948,704,3006,1968,Open the window swloy,75.13754967,0.249,16226,1404,18,25-06-2026 22:01
+1926,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,0,1,4133,1241,3245,2293,Iha is {x ulosthil Howevs Jrden,0,1,36181,2572,34,29-06-2026 12:11
+1927,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,7191,899,3179,2136,I enjoy doctiog drawing flohfackji,59.44656023,0.406,33962,2595,45,29-06-2026 11:55
+1928,USER001,13,The moon shines at night.,the moon shines at the night,78.6156259,0.214,4717,1781,3092,2011,lhe moo szines at {6e w8xt,17.2076845,0.828,16171,1649,27,25-06-2026 22:00
+1929,USER001,8,We should brush our teeth twice a day.,should brush or heat twice a day,0,1,7554,2142,3217,1889,be shbold bwsh &rv teeth ~ice a dy,20.9668796,0.79,18129,2206,29,28-06-2026 22:46
+1930,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,90.39918155,0.096,3708,1622,3146,2097,My Father dsrs  uk every K9zinng,49.93764878,0.501,51125,3400,31,29-06-2026 12:08
+1931,USER001,13,The moon shines at night.,the moon shines at the night,78.04158195,0.22,4831,1861,2996,2044,lhe moo szines at {6e w8xt,22.82566566,0.772,18535,1646,27,25-06-2026 22:00
+1932,USER001,13,The moon shines at night.,the moon shines at the night,82.79700164,0.172,4902,2058,3151,1870,lhe moo szines at {6e w8xt,20.78734455,0.792,17852,1650,23,25-06-2026 22:00
+1933,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0.093045478,0.999,5275,1150,3169,2278,63 sevj bs *un teekv ~xe 0 8ay,0,1,56454,2041,28,29-06-2026 11:30
+1934,USER001,12,Children enjoy cartoons.,,0,1,4301718939,2182,3066,1987,Chilbsen erjy Coxtaon],0.727235252,0.993,17464,1340,22,25-06-2026 21:59
+1935,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,68.7547262,0.312,3984,709,3090,2349,Birds &pe #liggh bhe sKa ~e,17.20736394,0.828,26508,2675,37,29-06-2026 11:52
+1936,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,6245,1256,3192,2006,I enjoy drawing beafifu} pickovoi,56.48368113,0.435,22361,2149,36,28-06-2026 22:47
+1937,USER001,2,Birds fly high in the sky.,birds fly high in the sky,97.88133149,0.021,10163,1495,3007,1687,Birls Fly ligh m the sty,34.12860126,0.659,23354,2056,25,25-06-2026 21:53
+1938,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,55.42637012,0.446,4490,879,3176,2676,@e Imre- 1S dsinbng ~l bouy,0,1,19768,1703,29,29-06-2026 11:29
+1939,USER001,3,The sun rises in the east.,the sun rises in the east,100,0,4809,574,3165,2256,The Sun rises i east- #he,49.67914744,0.503,26638,1953,33,29-06-2026 11:25
+1940,USER001,13,The moon shines at night.,the moon shines at the night,78.0302223,0.22,4508,1782,3122,1948,lhe moo szines at {6e w8xt,25.24907236,0.748,17202,1650,27,25-06-2026 22:00
+1941,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,4.513232353,0.955,4954,1180,3380,2123,Iha is {x ulosthil Howevs Jrden,0.958265616,0.99,39595,2573,34,29-06-2026 12:11
+1942,USER001,13,The moon shines at night.,the moon shines at the night,74.8081775,0.252,4777,2208,3021,1885,lhe moo szines at {6e w8xt,18.19124596,0.818,17725,1649,24,25-06-2026 22:00
+1943,USER001,19,The garden is full of colorful flowers.,then is full of colorful flowers,2.683084268,0.973,5292,1500,3264,2160,Iha is {x ulosthil Howevs Jrden,2.336915491,0.977,35531,2573,35,29-06-2026 12:11
+1944,USER001,12,Children enjoy cartoons.,,0,1,4378586876,1960,2883,1939,Chilbsen erjy Coxtaon],0,1,18372,1343,22,25-06-2026 21:59
+1945,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,48.98245215,0.51,3991,848,3352,2829,@e Imre- 1S dsinbng ~l bouy,0,1,22240,1706,27,29-06-2026 11:29
+1946,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,70.81167563,0.292,4605,770,3175,2107,Birds &pe #liggh bhe sKa ~e,12.5789883,0.874,26262,2677,37,29-06-2026 11:52
+1947,USER001,1,The cat sat on the mat.,sat on the mat,0,1,3339,2094,2788,1695,sat on met ,29.53855786,0.705,19307,1145,13,25-06-2026 14:59
+1948,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,59.94212606,0.401,3856,612,3163,2305,The cbildnehWou Icugr7d ~he dwi Penic,19.5327925,0.805,35572,3121,43,29-06-2026 12:18
+1949,USER001,3,I like reading books.,,0,1,4527022059,1146,2977,1617,I Like 7eading OOlcs,53.34948136,0.467,22287,1687,19,25-06-2026 21:54
+1950,USER001,7,The little boy is drinking milk.,the little bauys is drinking milk,78.34792862,0.217,4178,825,3282,2205,The Iilte ic erk chinldng,19.43544643,0.806,18166,2015,39,29-06-2026 11:53
+1951,USER001,9,My school has a playground.,my school has a playground,98.15453524,0.018,4741,1319,2971,1904,My Sdcal hon & Playgranx .,19.54379232,0.805,22870,1981,22,25-06-2026 21:57
+1952,USER001,1,The cat sat on the mat.,chat sat on the mat,2.986278213,0.97,200,200,0,0,,0,1,200,1,1,25-06-2026 12:48
+1953,USER001,6,My mother cooks delicious food.,theyre ghost delicious food,0.922392134,0.991,4234,806,3338,2168,My molee coks delitious food,44.97117166,0.55,22130,2238,35,29-06-2026 11:52
+1954,USER001,12,Children enjoy cartoons.,,1.439828336,0.986,4606752088,2091,3020,1901,Chilbsen erjy Coxtaon],0,1,20553,1337,23,25-06-2026 21:59
+1955,USER001,23,Fresh fruits and vegetables keep us healthy.,keep us healthy,3.161140525,0.968,5698,822,3177,2284,Fnesh-fvui an Veaekok MS heahrd Keer,0,1,28041,3058,46,29-06-2026 12:17
+1956,USER001,1,The cat sat on the mat.,the cake set on the mat,70.84926493,0.292,9597,516,3059,2100,ett ston ~e mat The,30.29658346,0.697,27866,1620,30,29-06-2026 11:23
+1957,USER001,12,Children love playing in the park.,house playing in the park,0.694842188,0.993,4772,903,3192,2024,Chiltren ke playra _ ih #he Fuk:,0,1,30375,2151,40,29-06-2026 12:01
+1958,USER001,7,The little boy is drinking milk.,we little boy isijf drinking weaterieq,49.77709669,0.502,4295,874,3211,2618,@e Imre- 1S dsinbng ~l bouy,0,1,22319,1709,25,29-06-2026 11:29
+1959,USER001,4,She is reading a story book.,she is reading a story book,97.42192471,0.026,4112,1404,3247,2202, She is geadvg & stry book,53.13906334,0.469,29745,1902,20,28-06-2026 22:44
+1960,USER001,4,She is reading a story book.,she is reading a storybook,63.49674787,0.365,4574,200,3266,2341,'c 4 bok She paudina sbrd,0,1,36056,2160,32,29-06-2026 11:26
+1961,USER001,4,The sun rises in the east.,the sun rises in the east the sun rises in the east,97.53074312,0.025,13155,394,2982,1779,hhe sum siiSes in te eost,20.98710149,0.79,28407,2030,24,25-06-2026 21:55
+1962,USER001,1,The cat sat on the mat.,the cat sat on the mat,99.91267743,0.001,3739,1918,3056,1924,hhe cdt Sat 0 mat #he,24.28961905,0.757,28977,1845,23,28-06-2026 22:41
+1963,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,66.86007497,0.331,4003,792,3414,2354,Birds &pe #liggh bhe sKa ~e,17.65449915,0.823,28105,2678,36,29-06-2026 11:52
+1964,USER001,16,My father drives to work every morning.,my fethear drives to work every morning,83.78341365,0.162,4247,1574,3207,2330,My Father dsrs  uk every K9zinng,41.58647501,0.584,39299,3403,30,29-06-2026 12:08
+1965,USER001,3,I like reading books.,,0,1,4683465728,1239,2953,1594,I Like 7eading OOlcs,50.8847795,0.491,23228,1684,22,25-06-2026 21:54
+1966,USER001,7,The little boy is drinking milk.,little boy is drinking milk,0.22746452,0.998,5435,1240,3165,2161,FFe liute by is dsinkig milk,34.36966783,0.656,22461,2095,28,28-06-2026 22:45
+1967,USER001,13,The moon looked bright tonight.,the moon loukeed  write tonight,54.74416708,0.453,5177,538,3217,2009,the moon kcokdd bnianlt 1ight,42.96062058,0.57,19813,2054,37,29-06-2026 12:02
+1968,USER001,1,The cat sat on the mat.,the cat sat on the mat,100,0,6344,328,3019,2091,cat sat en mat ,52.14657594,0.479,24397,1473,16,25-06-2026 13:39
+1969,USER001,6,My mother cooks delicious food., My mother cooks delicious food,100,0,6534,1036,3133,2047,My mothen Coolcs delcivos Food,37.07520097,0.629,23534,2122,28,28-06-2026 22:45
+1970,USER001,1,The cat sat on the mat.,the cat sat on the mat,99.0716807,0.009,3555,925,3139,2087,the cat sat in theugdj mette,74.83544118,0.252,26715,2061,37,29-06-2026 11:49
+1971,USER001,4,She is reading a story book.,she is reading a storybook,64.30805107,0.357,5147,200,3118,2348,'c 4 bok She paudina sbrd,0,1,32824,2161,34,29-06-2026 11:26
+1972,USER001,1,,,5.610344059,0.944,4095812378,208,2945,1662,Brrds Fly High 'n the sky,0,1,30410,2228,28,25-06-2026 13:36
+1973,USER001,6,I like reading books.,i like reading books,100,0,8607,377,3029,2201,Like Jeading booksi,99.4584894,0.005,21674,2009,20,25-06-2026 13:09
+1974,USER001,9,The dog barked at the stranger.,dog bird and the stranger,0,1,5406,1753,3280,2049,Dog barked a Che  Stvango Fe,29.31926024,0.707,17560,1999,29,28-06-2026 22:47
+1975,USER001,8,We should brush our teeth twice a day.,sounds of shooting,0,1,4591,1144,3159,2451,63 sevj bs *un teekv ~xe 0 8ay,2.166617433,0.978,57140,2037,24,29-06-2026 11:30
+1976,USER001,6,I like reading books.,i like reading books,99.99706204,0,9204,445,2985,2152,Like Jeading booksi,98.81526751,0.012,22692,2005,24,25-06-2026 13:09
+1977,USER001,24,The children were laughing during the picnic., the chuldiren while laughing during the picnic,60.2400703,0.398,4162,618,3060,2183,The cbildnehWou Icugr7d ~he dwi Penic,20.83932595,0.792,37025,3122,47,29-06-2026 12:18
+1978,USER001,6,My mother cooks delicious food., My mother cooks delicious food,100,0,6193,1329,3182,1946,My mothen Coolcs delcivos Food,37.90310009,0.621,21180,2122,29,28-06-2026 22:45
+1979,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,93.97887587,0.06,5757,1169,3238,1949,I enjoy drawing beafifu} pickovoi,62.15849441,0.378,20072,2148,36,28-06-2026 22:47
+1980,USER001,3,I like reading books.,,0,1,4379511948,1152,3001,1605,I Like 7eading OOlcs,42.99564565,0.57,23027,1682,21,25-06-2026 21:54
+1981,USER001,7,The boy plays football.,the boys play football,52.24795964,0.478,5607,501,2927,1929,le clay Bofbalt by,0,1,16513,1463,16,25-06-2026 21:56
+1982,USER001,1,The cat sat on the mat.,sat on the mat,3.185281106,0.968,3668,1286,3121,1779,The cat Sat on the Matt,81.89362994,0.181,31479,1816,22,28-06-2026 21:14
+1983,USER001,6,We drink clean water.,we drink clean water,100,0,5489,486,2933,1901,we dsmk clean Wuate-,47.98108043,0.52,20167,1699,15,25-06-2026 21:56
+1984,USER001,17,Books help us learn.,books helps us lrean,49.81009504,0.502,4557265211,200,3071,1759,Bools hel? us leam,24.00726653,0.76,16199,1262,16,25-06-2026 22:02
+1985,USER001,4,Birds fly high in the sky.,birds fly in the sky,32.28218944,0.677,14326,312,2907,2014,Birb Fly High in the sky,36.67021258,0.633,41081,2434,28,25-06-2026 13:08
+1986,USER001,6,My mother cooks delicious food.,,6.138852028,0.939,4827636401,200,3086,2460,"""b1achlftpk deieiuus fd coks",2.783395025,0.972,45059,3348,44,29-06-2026 11:28
+1987,USER001,5,Birds are flying in the blue sky.,I m flying in the blue sky,72.60839288,0.274,3895,700,3165,2405,Birds &pe #liggh bhe sKa ~e,13.2484464,0.868,28844,2677,35,29-06-2026 11:52
+1988,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,3904,455,3142,2164,ncw 'vneyckyf 4or,5.699465252,0.943,69385,3982,77,29-06-2026 12:15
+1989,USER001,9,The dog barked at the stranger.,the dog burked at ehst stranger ,72.89429003,0.271,3589,1025,3178,2200,The Jankod & the stranger d_,50.04694197,0.5,19718,2100,35,29-06-2026 11:54
+1990,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,100,0,5725,1224,3135,2178,I enjoy drawing beafifu} pickovoi,65.27540618,0.347,23166,2150,35,28-06-2026 22:47
+1991,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,95.89219554,0.041,5267,1265,3231,2052,I enjoy drawing beafifu} pickovoi,56.17096555,0.438,23396,2151,31,28-06-2026 22:47
+1992,USER001,2,The cat sat on the mat.,,1.747014383,0.983,2112,200,2565,1436,he &t_ on} tbe mt Sat,1.508272905,0.985,24909,1363,22,25-06-2026 13:04
+1993,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,4161,480,3158,2099,ncw 'vneyckyf 4or,3.573612983,0.964,67156,3983,79,29-06-2026 12:15
+1994,USER001,6,My mother cooks delicious food., My mother cooks delicious food,100,0,6308,1156,3268,1822,My mothen Coolcs delcivos Food,39.87424617,0.601,22982,2119,31,28-06-2026 22:45
+1995,USER001,8,We should brush our teeth twice a day.,we should brush hisdw etrats twice a duye,66.15500328,0.338,4435,592,3188,2310,Ne shoul bouch o7 teelh twice & dx,18.87856986,0.811,27341,2284,39,29-06-2026 11:53
+1996,USER001,1,The cat sat on the mat.,the cake set on the mat,57.13907195,0.429,8637,536,3238,2073,ett ston ~e mat The,14.0384144,0.86,28808,1622,32,29-06-2026 11:23
+1997,USER001,10,I enjoy drawing beautiful pictures.,I enjoy drawing beautiful pictures,98.08421675,0.019,5758,1142,3003,1881,I enjoy drawing beafifu} pickovoi,59.46600315,0.405,23116,2150,36,28-06-2026 22:47
+1998,USER001,14,Fish swim in the river.,fish swim in the river ,96.57680776,0.034,3811,746,2940,2014,Fish Smm in me 5(18,38.08389666,0.619,16283,1390,18,25-06-2026 22:01
+1999,USER001,20,Learning new things every day is exciting.,learning new things every day is exciting,100,0,3974,480,3182,2199,ncw 'vneyckyf 4or,0.361117245,0.996,71434,3988,74,29-06-2026 12:15

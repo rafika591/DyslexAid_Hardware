@@ -1,7 +1,12 @@
+from feature_modules.dataset_utils import (
+    safe_divide,
+)
+
+
 def add_timing_features(df):
-    
+
     # ---------------------------------------
-    # Total Assessment Time
+    # Total Assessment Time (ms)
     # ---------------------------------------
 
     df["Total_Time"] = (
@@ -15,38 +20,87 @@ def add_timing_features(df):
     )
 
     # ---------------------------------------
-    # Reading Ratio
+    # Reading Time Ratio
     # ---------------------------------------
 
-    df["Reading_Ratio"] = (
+    df["Reading_Ratio"] = df.apply(
 
-        df["Reading_Delay_ms"]
+        lambda row: safe_divide(
 
-        / df["Total_Time"]
+            row["Reading_Delay_ms"],
+
+            row["Total_Time"]
+
+        ),
+
+        axis=1
 
     )
 
     # ---------------------------------------
-    # Speaking Ratio
+    # Speaking Time Ratio
     # ---------------------------------------
 
-    df["Speaking_Ratio"] = (
+    df["Speaking_Ratio"] = df.apply(
+
+        lambda row: safe_divide(
+
+            row["Voice_Duration_ms"],
+
+            row["Total_Time"]
+
+        ),
+
+        axis=1
+
+    )
+
+    # ---------------------------------------
+    # Writing Time Ratio
+    # ---------------------------------------
+
+    df["Writing_Ratio"] = df.apply(
+
+        lambda row: safe_divide(
+
+            row["Writing_Duration_ms"],
+
+            row["Total_Time"]
+
+        ),
+
+        axis=1
+
+    )
+
+    # ---------------------------------------
+    # Active Time
+    # (Speaking + Writing)
+    # ---------------------------------------
+
+    df["Active_Time"] = (
 
         df["Voice_Duration_ms"]
 
-        / df["Total_Time"]
+        + df["Writing_Duration_ms"]
 
     )
 
     # ---------------------------------------
-    # Writing Ratio
+    # Active Time Ratio
     # ---------------------------------------
 
-    df["Writing_Ratio"] = (
+    df["Active_Time_Ratio"] = df.apply(
 
-        df["Writing_Duration_ms"]
+        lambda row: safe_divide(
 
-        / df["Total_Time"]
+            row["Active_Time"],
+
+            row["Total_Time"]
+
+        ),
+
+        axis=1
 
     )
 

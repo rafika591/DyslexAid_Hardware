@@ -7,15 +7,17 @@ from feature_modules.dataset_utils import (
 def add_speech_features(df):
 
     # ---------------------------------------
-    # Speech Error Rate
+    # Speech Error Rate (%)
     # ---------------------------------------
 
     df["Speech_Error_Rate"] = (
+
         100 - df["Speech_Accuracy"]
+
     )
 
     # ---------------------------------------
-    # Speech Time Per Word
+    # Speech Time Per Word (sec/word)
     # ---------------------------------------
 
     df["Speech_Time_Per_Word"] = df.apply(
@@ -23,20 +25,21 @@ def add_speech_features(df):
         lambda row: safe_divide(
 
             ms_to_seconds(
+
                 row["Voice_Duration_ms"]
+
             ),
 
-            row["Word_Count"],
+            row["Word_Count"]
 
         ),
 
-        axis=1,
+        axis=1
 
     )
 
     # ---------------------------------------
-    # Speech Speed
-    # Words Per Second
+    # Speech Speed (words/sec)
     # ---------------------------------------
 
     df["Speech_Speed"] = df.apply(
@@ -46,50 +49,49 @@ def add_speech_features(df):
             row["Word_Count"],
 
             ms_to_seconds(
+
                 row["Voice_Duration_ms"]
-            ),
+
+            )
 
         ),
 
-        axis=1,
+        axis=1
 
     )
 
     # ---------------------------------------
     # Speech Efficiency
+    #
+    # Fast + Accurate = High
+    # Slow + Accurate = Medium
+    # Fast + Wrong = Medium
+    # Slow + Wrong = Low
     # ---------------------------------------
 
-    df["Speech_Efficiency"] = df.apply(
+    df["Speech_Efficiency"] = (
 
-        lambda row: safe_divide(
+        df["Speech_Speed"]
 
-            row["Speech_Accuracy"],
+        *
 
-            ms_to_seconds(
-                row["Voice_Duration_ms"]
-            ),
-
-        ),
-
-        axis=1,
+        (df["Speech_Accuracy"] / 100)
 
     )
 
     # ---------------------------------------
     # Speech Confidence
+    #
+    # Accuracy weighted by WER
     # ---------------------------------------
 
-    df["Speech_Confidence"] = df.apply(
+    df["Speech_Confidence"] = (
 
-        lambda row: safe_divide(
+        df["Speech_Accuracy"]
 
-            row["Speech_Accuracy"],
+        *
 
-            row["Speech_WER"] + 1,
-
-        ),
-
-        axis=1,
+        (1 - df["Speech_WER"])
 
     )
 
@@ -101,25 +103,25 @@ def add_speech_features(df):
 
         df["Speech_Error_Rate"]
 
-        * df["Speech_Time_Per_Word"]
+        *
+
+        df["Speech_Time_Per_Word"]
 
     )
 
     # ---------------------------------------
     # Speech Fluency Index
+    #
+    # Fast speech with low WER
     # ---------------------------------------
 
-    df["Speech_Fluency_Index"] = df.apply(
+    df["Speech_Fluency_Index"] = (
 
-        lambda row: safe_divide(
+        df["Speech_Speed"]
 
-            row["Speech_Speed"],
+        *
 
-            row["Speech_WER"] + 1,
-
-        ),
-
-        axis=1,
+        (1 - df["Speech_WER"])
 
     )
 

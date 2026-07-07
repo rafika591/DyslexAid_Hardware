@@ -6,8 +6,7 @@ from feature_modules.dataset_utils import (
 def add_reading_features(df):
 
     # ---------------------------------------
-    # Reading Speed
-    # Words per Second
+    # Reading Speed (words/sec)
     # ---------------------------------------
 
     df["Reading_Speed"] = df.apply(
@@ -16,16 +15,16 @@ def add_reading_features(df):
 
             row["Word_Count"],
 
-            row["Reading_Delay_ms"] / 1000,
+            row["Reading_Delay_ms"] / 1000
 
         ),
 
-        axis=1,
+        axis=1
 
     )
 
     # ---------------------------------------
-    # Reading Delay Per Word
+    # Reading Delay Per Word (ms/word)
     # ---------------------------------------
 
     df["Reading_Delay_Per_Word"] = df.apply(
@@ -34,29 +33,75 @@ def add_reading_features(df):
 
             row["Reading_Delay_ms"],
 
-            row["Word_Count"],
+            row["Word_Count"]
 
         ),
 
-        axis=1,
+        axis=1
 
     )
 
     # ---------------------------------------
     # Reading Efficiency
+    #
+    # Fast Reading + Accurate Speech
     # ---------------------------------------
 
-    df["Reading_Efficiency"] = df.apply(
+    df["Reading_Efficiency"] = (
 
-        lambda row: safe_divide(
+        df["Reading_Speed"]
 
-            row["Speech_Accuracy"],
+        *
 
-            row["Reading_Delay_ms"] / 1000,
+        (df["Speech_Accuracy"] / 100)
 
-        ),
+    )
 
-        axis=1,
+    # ---------------------------------------
+    # Reading Fluency
+    #
+    # Fast Reading + Low WER
+    # ---------------------------------------
+
+    df["Reading_Fluency"] = (
+
+        df["Reading_Speed"]
+
+        *
+
+        (1 - df["Speech_WER"])
+
+    )
+
+    # ---------------------------------------
+    # Reading Difficulty
+    #
+    # Long delay + Errors
+    # ---------------------------------------
+
+    df["Reading_Difficulty"] = (
+
+        df["Reading_Delay_Per_Word"]
+
+        *
+
+        (df["Speech_Error_Rate"] / 100)
+
+    )
+
+    # ---------------------------------------
+    # Reading Confidence
+    #
+    # Accuracy weighted by WER
+    # ---------------------------------------
+
+    df["Reading_Confidence"] = (
+
+        df["Speech_Accuracy"]
+
+        *
+
+        (1 - df["Speech_WER"])
 
     )
 

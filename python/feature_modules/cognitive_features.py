@@ -13,7 +13,9 @@ def add_cognitive_features(df):
 
         df["Speech_Accuracy"]
 
-        + df["Handwriting_Accuracy"]
+        +
+
+        df["Handwriting_Accuracy"]
 
     ) / 2
 
@@ -25,7 +27,9 @@ def add_cognitive_features(df):
 
         df["Speech_WER"]
 
-        + df["Handwriting_WER"]
+        +
+
+        df["Handwriting_WER"]
 
     ) / 2
 
@@ -66,20 +70,54 @@ def add_cognitive_features(df):
     )
 
     # ---------------------------------------
-    # Speech / Handwriting Ratio
+    # Modality Consistency
+    #
+    # Higher is better
     # ---------------------------------------
 
-    df["Speech_to_Handwriting"] = df.apply(
+    df["Modality_Consistency"] = (
 
-        lambda row: safe_divide(
+        100
 
-            row["Speech_Accuracy"],
+        -
 
-            row["Handwriting_Accuracy"],
+        df["Accuracy_Gap"]
 
-        ),
+    )
 
-        axis=1,
+    # ---------------------------------------
+    # Error Consistency
+    #
+    # Lower WER gap = better
+    # ---------------------------------------
+
+    df["Error_Consistency"] = (
+
+        1
+
+        -
+
+        df["WER_Gap"]
+
+    )
+
+    # ---------------------------------------
+    # Speech Advantage
+    #
+    # Positive:
+    # Speech better
+    #
+    # Negative:
+    # Handwriting better
+    # ---------------------------------------
+
+    df["Speech_Advantage"] = (
+
+        df["Speech_Accuracy"]
+
+        -
+
+        df["Handwriting_Accuracy"]
 
     )
 

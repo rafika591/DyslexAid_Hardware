@@ -16,11 +16,11 @@ def add_motor_features(df):
 
             row["Touch_Count"],
 
-            row["Stroke_Count"],
+            row["Stroke_Count"]
 
         ),
 
-        axis=1,
+        axis=1
 
     )
 
@@ -35,12 +35,14 @@ def add_motor_features(df):
             row["Touch_Count"],
 
             ms_to_seconds(
+
                 row["Writing_Duration_ms"]
-            ),
+
+            )
 
         ),
 
-        axis=1,
+        axis=1
 
     )
 
@@ -55,12 +57,14 @@ def add_motor_features(df):
             row["Stroke_Count"],
 
             ms_to_seconds(
+
                 row["Writing_Duration_ms"]
-            ),
+
+            )
 
         ),
 
-        axis=1,
+        axis=1
 
     )
 
@@ -74,11 +78,11 @@ def add_motor_features(df):
 
             row["Stroke_Count"],
 
-            row["Touch_Count"] + 1,
+            row["Touch_Count"]
 
         ),
 
-        axis=1,
+        axis=1
 
     )
 
@@ -90,43 +94,9 @@ def add_motor_features(df):
 
         df["Motor_Stability_Index"]
 
-        * df["Handwriting_Accuracy"]
+        *
 
-    )
-
-    # ---------------------------------------
-    # Stroke Density
-    # ---------------------------------------
-
-    df["Stroke_Density"] = df.apply(
-
-        lambda row: safe_divide(
-
-            row["Stroke_Count"],
-
-            row["Word_Count"],
-
-        ),
-
-        axis=1,
-
-    )
-
-    # ---------------------------------------
-    # Touch Density
-    # ---------------------------------------
-
-    df["Touch_Density"] = df.apply(
-
-        lambda row: safe_divide(
-
-            row["Touch_Count"],
-
-            row["Word_Count"],
-
-        ),
-
-        axis=1,
+        (df["Handwriting_Accuracy"] / 100)
 
     )
 
@@ -134,41 +104,41 @@ def add_motor_features(df):
     # Motor Efficiency
     # ---------------------------------------
 
-    df["Motor_Efficiency"] = df.apply(
+    df["Motor_Efficiency"] = (
 
-        lambda row: safe_divide(
+        df["Motor_Control_Score"]
 
-            df.loc[row.name, "Handwriting_Accuracy"],
+        *
 
-            row["Touch_Count"],
-
-        ),
-
-        axis=1,
+        df["Writing_Speed"]
 
     )
 
     # ---------------------------------------
-    # Motor Load Index
+    # Motor Load
     # ---------------------------------------
 
     df["Motor_Load_Index"] = (
 
         df["Touches_Per_Stroke"]
 
-        * df["Writing_Time_Per_Word"]
+        *
+
+        df["Writing_Time_Per_Word"]
 
     )
 
     # ---------------------------------------
-    # Graphomotor Difficulty Index
+    # Graphomotor Difficulty
     # ---------------------------------------
 
     df["Graphomotor_Difficulty"] = (
 
         df["Motor_Load_Index"]
 
-        * df["Handwriting_Error_Rate"]
+        *
+
+        (df["Handwriting_Error_Rate"] / 100)
 
     )
 
